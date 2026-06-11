@@ -1,0 +1,866 @@
+[
+  {
+    "id": "AM10_yeghegis_aghnjadzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aghnjadzor",
+      "en": "Aghnjadzor",
+      "slug": "aghnjadzor"
+    },
+    "code": {
+      "id": "AM10_yeghegis_aghnjadzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_yeghegis",
+      "level": 2,
+      "name": {
+        "local": "Yeghegis",
+        "en": "Yeghegis",
+        "slug": "yeghegis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_yeghegis",
+        "level": 2,
+        "name": {
+          "local": "Yeghegis",
+          "en": "Yeghegis",
+          "slug": "yeghegis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.902",
+      "lon": "45.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_yeghegis_arates",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Arates",
+      "en": "Arates",
+      "slug": "arates"
+    },
+    "code": {
+      "id": "AM10_yeghegis_arates",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_yeghegis",
+      "level": 2,
+      "name": {
+        "local": "Yeghegis",
+        "en": "Yeghegis",
+        "slug": "yeghegis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_yeghegis",
+        "level": 2,
+        "name": {
+          "local": "Yeghegis",
+          "en": "Yeghegis",
+          "slug": "yeghegis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.753",
+      "lon": "45.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_yeghegis_artabuynk",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Artabuynk",
+      "en": "Artabuynk",
+      "slug": "artabuynk"
+    },
+    "code": {
+      "id": "AM10_yeghegis_artabuynk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_yeghegis",
+      "level": 2,
+      "name": {
+        "local": "Yeghegis",
+        "en": "Yeghegis",
+        "slug": "yeghegis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_yeghegis",
+        "level": 2,
+        "name": {
+          "local": "Yeghegis",
+          "en": "Yeghegis",
+          "slug": "yeghegis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.865",
+      "lon": "45.326"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_yeghegis_getikvank",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Getikvank",
+      "en": "Getikvank",
+      "slug": "getikvank"
+    },
+    "code": {
+      "id": "AM10_yeghegis_getikvank",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_yeghegis",
+      "level": 2,
+      "name": {
+        "local": "Yeghegis",
+        "en": "Yeghegis",
+        "slug": "yeghegis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_yeghegis",
+        "level": 2,
+        "name": {
+          "local": "Yeghegis",
+          "en": "Yeghegis",
+          "slug": "yeghegis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.753",
+      "lon": "45.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_yeghegis_goghtanik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Goghtanik",
+      "en": "Goghtanik",
+      "slug": "goghtanik"
+    },
+    "code": {
+      "id": "AM10_yeghegis_goghtanik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_yeghegis",
+      "level": 2,
+      "name": {
+        "local": "Yeghegis",
+        "en": "Yeghegis",
+        "slug": "yeghegis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_yeghegis",
+        "level": 2,
+        "name": {
+          "local": "Yeghegis",
+          "en": "Yeghegis",
+          "slug": "yeghegis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.867",
+      "lon": "45.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_yeghegis_hermon",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hermon",
+      "en": "Hermon",
+      "slug": "hermon"
+    },
+    "code": {
+      "id": "AM10_yeghegis_hermon",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_yeghegis",
+      "level": 2,
+      "name": {
+        "local": "Yeghegis",
+        "en": "Yeghegis",
+        "slug": "yeghegis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_yeghegis",
+        "level": 2,
+        "name": {
+          "local": "Yeghegis",
+          "en": "Yeghegis",
+          "slug": "yeghegis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.879",
+      "lon": "45.426"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_yeghegis_horbategh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Horbategh",
+      "en": "Horbategh",
+      "slug": "horbategh"
+    },
+    "code": {
+      "id": "AM10_yeghegis_horbategh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_yeghegis",
+      "level": 2,
+      "name": {
+        "local": "Yeghegis",
+        "en": "Yeghegis",
+        "slug": "yeghegis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_yeghegis",
+        "level": 2,
+        "name": {
+          "local": "Yeghegis",
+          "en": "Yeghegis",
+          "slug": "yeghegis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.895",
+      "lon": "45.336"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_yeghegis_hors",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hors",
+      "en": "Hors",
+      "slug": "hors"
+    },
+    "code": {
+      "id": "AM10_yeghegis_hors",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_yeghegis",
+      "level": 2,
+      "name": {
+        "local": "Yeghegis",
+        "en": "Yeghegis",
+        "slug": "yeghegis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_yeghegis",
+        "level": 2,
+        "name": {
+          "local": "Yeghegis",
+          "en": "Yeghegis",
+          "slug": "yeghegis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.862",
+      "lon": "45.23"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_yeghegis_kalasar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kalasar",
+      "en": "Kalasar",
+      "slug": "kalasar"
+    },
+    "code": {
+      "id": "AM10_yeghegis_kalasar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_yeghegis",
+      "level": 2,
+      "name": {
+        "local": "Yeghegis",
+        "en": "Yeghegis",
+        "slug": "yeghegis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_yeghegis",
+        "level": 2,
+        "name": {
+          "local": "Yeghegis",
+          "en": "Yeghegis",
+          "slug": "yeghegis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.753",
+      "lon": "45.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_yeghegis_karaglukh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Karaglukh",
+      "en": "Karaglukh",
+      "slug": "karaglukh"
+    },
+    "code": {
+      "id": "AM10_yeghegis_karaglukh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_yeghegis",
+      "level": 2,
+      "name": {
+        "local": "Yeghegis",
+        "en": "Yeghegis",
+        "slug": "yeghegis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_yeghegis",
+        "level": 2,
+        "name": {
+          "local": "Yeghegis",
+          "en": "Yeghegis",
+          "slug": "yeghegis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.896",
+      "lon": "45.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_yeghegis_salli",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Salli",
+      "en": "Salli",
+      "slug": "salli"
+    },
+    "code": {
+      "id": "AM10_yeghegis_salli",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_yeghegis",
+      "level": 2,
+      "name": {
+        "local": "Yeghegis",
+        "en": "Yeghegis",
+        "slug": "yeghegis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_yeghegis",
+        "level": 2,
+        "name": {
+          "local": "Yeghegis",
+          "en": "Yeghegis",
+          "slug": "yeghegis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.874",
+      "lon": "45.277"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_yeghegis_sevazhayr",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Sevazhayr",
+      "en": "Sevazhayr",
+      "slug": "sevazhayr"
+    },
+    "code": {
+      "id": "AM10_yeghegis_sevazhayr",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_yeghegis",
+      "level": 2,
+      "name": {
+        "local": "Yeghegis",
+        "en": "Yeghegis",
+        "slug": "yeghegis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_yeghegis",
+        "level": 2,
+        "name": {
+          "local": "Yeghegis",
+          "en": "Yeghegis",
+          "slug": "yeghegis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.753",
+      "lon": "45.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_yeghegis_shatin",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shatin",
+      "en": "Shatin",
+      "slug": "shatin"
+    },
+    "code": {
+      "id": "AM10_yeghegis_shatin",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_yeghegis",
+      "level": 2,
+      "name": {
+        "local": "Yeghegis",
+        "en": "Yeghegis",
+        "slug": "yeghegis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_yeghegis",
+        "level": 2,
+        "name": {
+          "local": "Yeghegis",
+          "en": "Yeghegis",
+          "slug": "yeghegis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.833",
+      "lon": "45.302"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_yeghegis_taratumb",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Taratumb",
+      "en": "Taratumb",
+      "slug": "taratumb"
+    },
+    "code": {
+      "id": "AM10_yeghegis_taratumb",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_yeghegis",
+      "level": 2,
+      "name": {
+        "local": "Yeghegis",
+        "en": "Yeghegis",
+        "slug": "yeghegis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_yeghegis",
+        "level": 2,
+        "name": {
+          "local": "Yeghegis",
+          "en": "Yeghegis",
+          "slug": "yeghegis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.753",
+      "lon": "45.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_yeghegis_vardahovit",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vardahovit",
+      "en": "Vardahovit",
+      "slug": "vardahovit"
+    },
+    "code": {
+      "id": "AM10_yeghegis_vardahovit",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_yeghegis",
+      "level": 2,
+      "name": {
+        "local": "Yeghegis",
+        "en": "Yeghegis",
+        "slug": "yeghegis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_yeghegis",
+        "level": 2,
+        "name": {
+          "local": "Yeghegis",
+          "en": "Yeghegis",
+          "slug": "yeghegis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.899",
+      "lon": "45.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_yeghegis_yeghegis",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Yeghegis",
+      "en": "Yeghegis",
+      "slug": "yeghegis"
+    },
+    "code": {
+      "id": "AM10_yeghegis_yeghegis",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_yeghegis",
+      "level": 2,
+      "name": {
+        "local": "Yeghegis",
+        "en": "Yeghegis",
+        "slug": "yeghegis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_yeghegis",
+        "level": 2,
+        "name": {
+          "local": "Yeghegis",
+          "en": "Yeghegis",
+          "slug": "yeghegis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.872",
+      "lon": "45.36"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

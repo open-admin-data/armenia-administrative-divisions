@@ -1,0 +1,322 @@
+# Lori — Armenia Administrative Divisions
+
+> 9 communitys, 67 settlements
+> Code: AM06
+> Coordinates: 40.96, 44.467
+> Last updated: 2026-06-11. License: CC-BY-4.0.
+
+## Communitys
+
+### Alaverdi
+
+Code: AM06_alaverdi, Coordinates: 41.133, 44.65
+Settlements: 7
+
+#### Akner
+
+Code: AM06_alaverdi_akner, Coordinates: 39.507, 46.309
+
+#### Akori
+
+Code: AM06_alaverdi_akori, Coordinates: 41.092, 44.616
+
+#### Alaverdi
+
+Code: AM06_alaverdi_alaverdi, Coordinates: 41.098, 44.673
+
+#### Haghpat
+
+Code: AM06_alaverdi_haghpat, Coordinates: 41.095, 44.71
+
+#### Jiliza
+
+Code: AM06_alaverdi_jiliza, Coordinates: 41.216, 44.67
+
+#### Kachachkut
+
+Code: AM06_alaverdi_kachachkut, Coordinates: 41.117, 44.6
+
+#### Tsaghkashat
+
+Code: AM06_alaverdi_tsaghkashat, Coordinates: 41.077, 44.74
+
+### Fioletovo
+
+Code: AM06_fioletovo, Coordinates: 40.725, 44.714
+Settlements: 1
+
+#### Fioletovo
+
+Code: AM06_fioletovo_fioletovo, Coordinates: 40.722, 44.718
+
+### Gyulagarak
+
+Code: AM06_gyulagarak, Coordinates: 40.965, 44.47
+Settlements: 7
+
+#### Amrakits
+
+Code: AM06_gyulagarak_amrakits, Coordinates: 40.997, 44.427
+
+#### Gargar
+
+Code: AM06_gyulagarak_gargar, Coordinates: 40.96, 44.467
+
+#### Gyulagarak
+
+Code: AM06_gyulagarak_gyulagarak, Coordinates: 40.967, 44.471
+
+#### Hobardzi
+
+Code: AM06_gyulagarak_hobardzi, Coordinates: 40.96, 44.494
+
+#### Kurtan
+
+Code: AM06_gyulagarak_kurtan, Coordinates: 40.962, 44.566
+
+#### Pushkino
+
+Code: AM06_gyulagarak_pushkino, Coordinates: 40.958, 44.409
+
+#### Vardablur
+
+Code: AM06_gyulagarak_vardablur, Coordinates: 40.696, 44.23
+
+### Lermontovo
+
+Code: AM06_lermontovo, Coordinates: 40.765, 44.63
+Settlements: 2
+
+#### Antarashen
+
+Code: AM06_lermontovo_antarashen, Coordinates: 40.96, 44.467
+
+#### Lermontovo
+
+Code: AM06_lermontovo_lermontovo, Coordinates: 40.765, 44.63
+
+### Spitak
+
+Code: AM06_spitak, Coordinates: 40.837, 44.267
+Settlements: 21
+
+#### Arevashogh
+
+Code: AM06_spitak_arevashogh, Coordinates: 40.861, 44.273
+
+#### Arjhovit
+
+Code: AM06_spitak_arjhovit, Coordinates: 40.96, 44.467
+
+#### Geghasar
+
+Code: AM06_spitak_geghasar, Coordinates: 40.849, 44.184
+
+#### Gogaran
+
+Code: AM06_spitak_gogaran, Coordinates: 40.896, 44.199
+
+#### Hartagyugh
+
+Code: AM06_spitak_hartagyugh, Coordinates: 40.836, 44.047
+
+#### Jrashen
+
+Code: AM06_spitak_jrashen, Coordinates: 40.083, 44.017
+
+#### Karadzor
+
+Code: AM06_spitak_karadzor, Coordinates: 40.847, 44.317
+
+#### Katnajur
+
+Code: AM06_spitak_katnajur, Coordinates: 40.825, 44.141
+
+#### Khnkoyan
+
+Code: AM06_spitak_khnkoyan, Coordinates: 40.84, 44.02
+
+#### Lernantsk
+
+Code: AM06_spitak_lernantsk, Coordinates: 40.96, 44.467
+
+#### Lernavan
+
+Code: AM06_spitak_lernavan, Coordinates: 40.96, 44.467
+
+#### Lusaghbyur
+
+Code: AM06_spitak_lusaghbyur, Coordinates: 40.646, 43.749
+
+#### Mets Parni
+
+Code: AM06_spitak_mets-parni, Coordinates: 40.835, 44.111
+
+#### Nor Khachakap
+
+Code: AM06_spitak_nor-khachakap, Coordinates: 40.96, 44.467
+
+#### Sarahart
+
+Code: AM06_spitak_sarahart, Coordinates: 40.874, 44.21
+
+#### Saralanj
+
+Code: AM06_spitak_saralanj, Coordinates: 40.603, 44.393
+
+#### Saramej
+
+Code: AM06_spitak_saramej, Coordinates: 40.773, 44.219
+
+#### Shenavan
+
+Code: AM06_spitak_shenavan, Coordinates: 40.867, 44.233
+
+#### Shirakamut
+
+Code: AM06_spitak_shirakamut, Coordinates: 40.858, 44.161
+
+#### Spitak
+
+Code: AM06_spitak_spitak, Coordinates: 40.832, 44.267
+
+#### Tsaghkaber
+
+Code: AM06_spitak_tsaghkaber, Coordinates: 40.799, 44.107
+
+### Stepanavan
+
+Code: AM06_stepanavan, Coordinates: 41.01, 44.384
+Settlements: 4
+
+#### Armanis
+
+Code: AM06_stepanavan_armanis, Coordinates: 41.008, 44.329
+
+#### Katnaghbyur
+
+Code: AM06_stepanavan_katnaghbyur, Coordinates: 40.256, 44.677
+
+#### Stepanavan
+
+Code: AM06_stepanavan_stepanavan, Coordinates: 41.01, 44.385
+
+#### Urasar
+
+Code: AM06_stepanavan_urasar, Coordinates: 41.015, 44.28
+
+### Tashir
+
+Code: AM06_tashir, Coordinates: 41.124, 44.282
+Settlements: 12
+
+#### Blagodarnoye
+
+Code: AM06_tashir_blagodarnoye, Coordinates: 41.083, 44.183
+
+#### Dashtadem
+
+Code: AM06_tashir_dashtadem, Coordinates: 41.137, 44.175
+
+#### Getavan
+
+Code: AM06_tashir_getavan, Coordinates: 41.05, 44.333
+
+#### Katnarat
+
+Code: AM06_tashir_katnarat, Coordinates: 40.96, 44.467
+
+#### Kruglaya shishka
+
+Code: AM06_tashir_kruglaya-shishka, Coordinates: 41.144, 44.346
+
+#### Lernahovit
+
+Code: AM06_tashir_lernahovit, Coordinates: 40.96, 44.467
+
+#### Medovka
+
+Code: AM06_tashir_medovka, Coordinates: 41.123, 44.346
+
+#### Meghvahovit
+
+Code: AM06_tashir_meghvahovit, Coordinates: 41.117, 44.154
+
+#### Noramut
+
+Code: AM06_tashir_noramut, Coordinates: 41.11, 44.142
+
+#### Novoseltsovo
+
+Code: AM06_tashir_novoseltsovo, Coordinates: 41.067, 44.267
+
+#### Saratovka
+
+Code: AM06_tashir_saratovka, Coordinates: 41.078, 44.316
+
+#### Tashir
+
+Code: AM06_tashir_tashir, Coordinates: 41.121, 44.285
+
+### Tumanyan
+
+Code: AM06_tumanyan, Coordinates: 40.987, 44.656
+Settlements: 10
+
+#### Ahnidzor
+
+Code: AM06_tumanyan_ahnidzor, Coordinates: 40.91, 44.821
+
+#### Atan
+
+Code: AM06_tumanyan_atan, Coordinates: 40.934, 44.849
+
+#### Chkalov
+
+Code: AM06_tumanyan_chkalov, Coordinates: 40.934, 44.653
+
+#### Dsegh
+
+Code: AM06_tumanyan_dsegh, Coordinates: 40.963, 44.652
+
+#### Karinj
+
+Code: AM06_tumanyan_karinj, Coordinates: 40.973, 44.689
+
+#### Kobayr
+
+Code: AM06_tumanyan_kobayr, Coordinates: 40.96, 44.467
+
+#### Lorut
+
+Code: AM06_tumanyan_lorut, Coordinates: 40.939, 44.773
+
+#### Marts
+
+Code: AM06_tumanyan_marts, Coordinates: 40.957, 44.704
+
+#### Shamut
+
+Code: AM06_tumanyan_shamut, Coordinates: 40.933, 44.783
+
+#### Tumanyan
+
+Code: AM06_tumanyan_tumanyan, Coordinates: 41.002, 44.649
+
+### Vanadzor
+
+Code: AM06_vanadzor, Coordinates: 40.813, 44.488
+Settlements: 3
+
+#### Darpas
+
+Code: AM06_vanadzor_darpas, Coordinates: 40.838, 44.423
+
+#### Gugark
+
+Code: AM06_vanadzor_gugark, Coordinates: 40.807, 44.538
+
+#### Shahumyan
+
+Code: AM06_vanadzor_shahumyan, Coordinates: 39.931, 44.578
+

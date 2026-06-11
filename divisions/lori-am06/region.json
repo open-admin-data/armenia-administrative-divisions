@@ -1,0 +1,34 @@
+{
+  "id": "AM06",
+  "level": 1,
+  "level_name": {
+    "local": "Մարզ",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Լոռի",
+    "en": "Lori",
+    "slug": "lori-am06"
+  },
+  "code": {
+    "id": "AM06",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "community": 9,
+    "settlement": 67
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.96",
+    "lon": "44.467"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/am/regions/lori-am06/",
+    "api": "https://openadmindata.org/api/am/"
+  }
+}

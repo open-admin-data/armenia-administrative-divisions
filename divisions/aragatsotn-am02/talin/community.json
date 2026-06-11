@@ -1,0 +1,47 @@
+{
+  "id": "AM02_talin",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Talin",
+    "en": "Talin",
+    "slug": "talin"
+  },
+  "code": {
+    "id": "AM02_talin",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM02",
+    "level": 1,
+    "name": {
+      "local": "Արագածոտն",
+      "en": "Aragatsotn",
+      "slug": "aragatsotn-am02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM02",
+      "level": 1,
+      "name": {
+        "local": "Արագածոտն",
+        "en": "Aragatsotn",
+        "slug": "aragatsotn-am02"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 29
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.384",
+    "lon": "43.876"
+  },
+  "metadata": {},
+  "source": {}
+}

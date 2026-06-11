@@ -1,0 +1,47 @@
+{
+  "id": "AM05_sevan",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Sevan",
+    "en": "Sevan",
+    "slug": "sevan"
+  },
+  "code": {
+    "id": "AM05_sevan",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM05",
+    "level": 1,
+    "name": {
+      "local": "Գեղարքունիք",
+      "en": "Gegharkunik",
+      "slug": "gegharkunik-am05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM05",
+      "level": 1,
+      "name": {
+        "local": "Գեղարքունիք",
+        "en": "Gegharkunik",
+        "slug": "gegharkunik-am05"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.555",
+    "lon": "44.954"
+  },
+  "metadata": {},
+  "source": {}
+}

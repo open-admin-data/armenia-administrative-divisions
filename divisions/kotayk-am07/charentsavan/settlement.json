@@ -1,0 +1,272 @@
+[
+  {
+    "id": "AM07_charentsavan_alapars",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Alapars",
+      "en": "Alapars",
+      "slug": "alapars"
+    },
+    "code": {
+      "id": "AM07_charentsavan_alapars",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_charentsavan",
+      "level": 2,
+      "name": {
+        "local": "Charentsavan",
+        "en": "Charentsavan",
+        "slug": "charentsavan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_charentsavan",
+        "level": 2,
+        "name": {
+          "local": "Charentsavan",
+          "en": "Charentsavan",
+          "slug": "charentsavan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.421",
+      "lon": "44.635"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_charentsavan_arzakan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Arzakan",
+      "en": "Arzakan",
+      "slug": "arzakan"
+    },
+    "code": {
+      "id": "AM07_charentsavan_arzakan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_charentsavan",
+      "level": 2,
+      "name": {
+        "local": "Charentsavan",
+        "en": "Charentsavan",
+        "slug": "charentsavan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_charentsavan",
+        "level": 2,
+        "name": {
+          "local": "Charentsavan",
+          "en": "Charentsavan",
+          "slug": "charentsavan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.449",
+      "lon": "44.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_charentsavan_bjni",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Bjni",
+      "en": "Bjni",
+      "slug": "bjni"
+    },
+    "code": {
+      "id": "AM07_charentsavan_bjni",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_charentsavan",
+      "level": 2,
+      "name": {
+        "local": "Charentsavan",
+        "en": "Charentsavan",
+        "slug": "charentsavan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_charentsavan",
+        "level": 2,
+        "name": {
+          "local": "Charentsavan",
+          "en": "Charentsavan",
+          "slug": "charentsavan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.459",
+      "lon": "44.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_charentsavan_fantan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Fantan",
+      "en": "Fantan",
+      "slug": "fantan"
+    },
+    "code": {
+      "id": "AM07_charentsavan_fantan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_charentsavan",
+      "level": 2,
+      "name": {
+        "local": "Charentsavan",
+        "en": "Charentsavan",
+        "slug": "charentsavan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_charentsavan",
+        "level": 2,
+        "name": {
+          "local": "Charentsavan",
+          "en": "Charentsavan",
+          "slug": "charentsavan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.394",
+      "lon": "44.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_charentsavan_karenis",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Karenis",
+      "en": "Karenis",
+      "slug": "karenis"
+    },
+    "code": {
+      "id": "AM07_charentsavan_karenis",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_charentsavan",
+      "level": 2,
+      "name": {
+        "local": "Charentsavan",
+        "en": "Charentsavan",
+        "slug": "charentsavan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_charentsavan",
+        "level": 2,
+        "name": {
+          "local": "Charentsavan",
+          "en": "Charentsavan",
+          "slug": "charentsavan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.392",
+      "lon": "44.607"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,704 @@
+[
+  {
+    "id": "AM04_araks_aknashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aknashen",
+      "en": "Aknashen",
+      "slug": "aknashen"
+    },
+    "code": {
+      "id": "AM04_araks_aknashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_araks",
+      "level": 2,
+      "name": {
+        "local": "Araks",
+        "en": "Araks",
+        "slug": "araks"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_araks",
+        "level": 2,
+        "name": {
+          "local": "Araks",
+          "en": "Araks",
+          "slug": "araks"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.096",
+      "lon": "44.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_araks_apaga",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Apaga",
+      "en": "Apaga",
+      "slug": "apaga"
+    },
+    "code": {
+      "id": "AM04_araks_apaga",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_araks",
+      "level": 2,
+      "name": {
+        "local": "Araks",
+        "en": "Araks",
+        "slug": "araks"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_araks",
+        "level": 2,
+        "name": {
+          "local": "Araks",
+          "en": "Araks",
+          "slug": "araks"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.096",
+      "lon": "44.251"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_araks_araks",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Araks",
+      "en": "Araks",
+      "slug": "araks"
+    },
+    "code": {
+      "id": "AM04_araks_araks",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_araks",
+      "level": 2,
+      "name": {
+        "local": "Araks",
+        "en": "Araks",
+        "slug": "araks"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_araks",
+        "level": 2,
+        "name": {
+          "local": "Araks",
+          "en": "Araks",
+          "slug": "araks"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.097",
+      "lon": "43.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_araks_aratashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aratashen",
+      "en": "Aratashen",
+      "slug": "aratashen"
+    },
+    "code": {
+      "id": "AM04_araks_aratashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_araks",
+      "level": 2,
+      "name": {
+        "local": "Araks",
+        "en": "Araks",
+        "slug": "araks"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_araks",
+        "level": 2,
+        "name": {
+          "local": "Araks",
+          "en": "Araks",
+          "slug": "araks"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.154",
+      "lon": "44.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_araks_artimet",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Artimet",
+      "en": "Artimet",
+      "slug": "artimet"
+    },
+    "code": {
+      "id": "AM04_araks_artimet",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_araks",
+      "level": 2,
+      "name": {
+        "local": "Araks",
+        "en": "Araks",
+        "slug": "araks"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_araks",
+        "level": 2,
+        "name": {
+          "local": "Araks",
+          "en": "Araks",
+          "slug": "araks"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.151",
+      "lon": "44.266"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_araks_gay",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Gay",
+      "en": "Gay",
+      "slug": "gay"
+    },
+    "code": {
+      "id": "AM04_araks_gay",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_araks",
+      "level": 2,
+      "name": {
+        "local": "Araks",
+        "en": "Araks",
+        "slug": "araks"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_araks",
+        "level": 2,
+        "name": {
+          "local": "Araks",
+          "en": "Araks",
+          "slug": "araks"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.084",
+      "lon": "44.306"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_araks_griboyedov",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Griboyedov",
+      "en": "Griboyedov",
+      "slug": "griboyedov"
+    },
+    "code": {
+      "id": "AM04_araks_griboyedov",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_araks",
+      "level": 2,
+      "name": {
+        "local": "Araks",
+        "en": "Araks",
+        "slug": "araks"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_araks",
+        "level": 2,
+        "name": {
+          "local": "Araks",
+          "en": "Araks",
+          "slug": "araks"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.113",
+      "lon": "44.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_araks_haykashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Haykashen",
+      "en": "Haykashen",
+      "slug": "haykashen"
+    },
+    "code": {
+      "id": "AM04_araks_haykashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_araks",
+      "level": 2,
+      "name": {
+        "local": "Araks",
+        "en": "Araks",
+        "slug": "araks"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_araks",
+        "level": 2,
+        "name": {
+          "local": "Araks",
+          "en": "Araks",
+          "slug": "araks"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.073",
+      "lon": "44.307"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_araks_jrarat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Jrarat",
+      "en": "Jrarat",
+      "slug": "jrarat"
+    },
+    "code": {
+      "id": "AM04_araks_jrarat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_araks",
+      "level": 2,
+      "name": {
+        "local": "Araks",
+        "en": "Araks",
+        "slug": "araks"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_araks",
+        "level": 2,
+        "name": {
+          "local": "Araks",
+          "en": "Araks",
+          "slug": "araks"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.154",
+      "lon": "44.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_araks_jrarbi",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Jrarbi",
+      "en": "Jrarbi",
+      "slug": "jrarbi"
+    },
+    "code": {
+      "id": "AM04_araks_jrarbi",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_araks",
+      "level": 2,
+      "name": {
+        "local": "Araks",
+        "en": "Araks",
+        "slug": "araks"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_araks",
+        "level": 2,
+        "name": {
+          "local": "Araks",
+          "en": "Araks",
+          "slug": "araks"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.092",
+      "lon": "44.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_araks_khoronk",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Khoronk",
+      "en": "Khoronk",
+      "slug": "khoronk"
+    },
+    "code": {
+      "id": "AM04_araks_khoronk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_araks",
+      "level": 2,
+      "name": {
+        "local": "Araks",
+        "en": "Araks",
+        "slug": "araks"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_araks",
+        "level": 2,
+        "name": {
+          "local": "Araks",
+          "en": "Araks",
+          "slug": "araks"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.136",
+      "lon": "44.244"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_araks_lusagyugh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lusagyugh",
+      "en": "Lusagyugh",
+      "slug": "lusagyugh"
+    },
+    "code": {
+      "id": "AM04_araks_lusagyugh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_araks",
+      "level": 2,
+      "name": {
+        "local": "Araks",
+        "en": "Araks",
+        "slug": "araks"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_araks",
+        "level": 2,
+        "name": {
+          "local": "Araks",
+          "en": "Araks",
+          "slug": "araks"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.609",
+      "lon": "44.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_araks_metsamor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Metsamor",
+      "en": "Metsamor",
+      "slug": "metsamor"
+    },
+    "code": {
+      "id": "AM04_araks_metsamor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_araks",
+      "level": 2,
+      "name": {
+        "local": "Araks",
+        "en": "Araks",
+        "slug": "araks"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_araks",
+        "level": 2,
+        "name": {
+          "local": "Araks",
+          "en": "Araks",
+          "slug": "araks"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.071",
+      "lon": "44.289"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "id": "AM05",
+  "level": 1,
+  "level_name": {
+    "local": "Մարզ",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Գեղարքունիք",
+    "en": "Gegharkunik",
+    "slug": "gegharkunik-am05"
+  },
+  "code": {
+    "id": "AM05",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "community": 4,
+    "settlement": 75
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.307",
+    "lon": "45.406"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/am/regions/gegharkunik-am05/",
+    "api": "https://openadmindata.org/api/am/"
+  }
+}

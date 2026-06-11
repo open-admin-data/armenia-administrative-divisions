@@ -1,0 +1,326 @@
+[
+  {
+    "id": "AM02_arevut_arevut",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Arevut",
+      "en": "Arevut",
+      "slug": "arevut"
+    },
+    "code": {
+      "id": "AM02_arevut_arevut",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_arevut",
+      "level": 2,
+      "name": {
+        "local": "Arevut",
+        "en": "Arevut",
+        "slug": "arevut"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_arevut",
+        "level": 2,
+        "name": {
+          "local": "Arevut",
+          "en": "Arevut",
+          "slug": "arevut"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.364",
+      "lon": "43.809"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_arevut_ddmasar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Ddmasar",
+      "en": "Ddmasar",
+      "slug": "ddmasar"
+    },
+    "code": {
+      "id": "AM02_arevut_ddmasar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_arevut",
+      "level": 2,
+      "name": {
+        "local": "Arevut",
+        "en": "Arevut",
+        "slug": "arevut"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_arevut",
+        "level": 2,
+        "name": {
+          "local": "Arevut",
+          "en": "Arevut",
+          "slug": "arevut"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.35",
+      "lon": "43.833"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_arevut_hako",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hako",
+      "en": "Hako",
+      "slug": "hako"
+    },
+    "code": {
+      "id": "AM02_arevut_hako",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_arevut",
+      "level": 2,
+      "name": {
+        "local": "Arevut",
+        "en": "Arevut",
+        "slug": "arevut"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_arevut",
+        "level": 2,
+        "name": {
+          "local": "Arevut",
+          "en": "Arevut",
+          "slug": "arevut"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.384",
+      "lon": "43.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_arevut_kanch",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kanch",
+      "en": "Kanch",
+      "slug": "kanch"
+    },
+    "code": {
+      "id": "AM02_arevut_kanch",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_arevut",
+      "level": 2,
+      "name": {
+        "local": "Arevut",
+        "en": "Arevut",
+        "slug": "arevut"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_arevut",
+        "level": 2,
+        "name": {
+          "local": "Arevut",
+          "en": "Arevut",
+          "slug": "arevut"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.382",
+      "lon": "43.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_arevut_sorik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Sorik",
+      "en": "Sorik",
+      "slug": "sorik"
+    },
+    "code": {
+      "id": "AM02_arevut_sorik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_arevut",
+      "level": 2,
+      "name": {
+        "local": "Arevut",
+        "en": "Arevut",
+        "slug": "arevut"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_arevut",
+        "level": 2,
+        "name": {
+          "local": "Arevut",
+          "en": "Arevut",
+          "slug": "arevut"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.4",
+      "lon": "43.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_arevut_tlik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tlik",
+      "en": "Tlik",
+      "slug": "tlik"
+    },
+    "code": {
+      "id": "AM02_arevut_tlik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_arevut",
+      "level": 2,
+      "name": {
+        "local": "Arevut",
+        "en": "Arevut",
+        "slug": "arevut"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_arevut",
+        "level": 2,
+        "name": {
+          "local": "Arevut",
+          "en": "Arevut",
+          "slug": "arevut"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.4",
+      "lon": "43.617"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

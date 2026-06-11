@@ -1,0 +1,380 @@
+[
+  {
+    "id": "AM09_tegh_aravus",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aravus",
+      "en": "Aravus",
+      "slug": "aravus"
+    },
+    "code": {
+      "id": "AM09_tegh_aravus",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_tegh",
+      "level": 2,
+      "name": {
+        "local": "Tegh",
+        "en": "Tegh",
+        "slug": "tegh"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_tegh",
+        "level": 2,
+        "name": {
+          "local": "Tegh",
+          "en": "Tegh",
+          "slug": "tegh"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.563",
+      "lon": "46.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_tegh_karashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Karashen",
+      "en": "Karashen",
+      "slug": "karashen"
+    },
+    "code": {
+      "id": "AM09_tegh_karashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_tegh",
+      "level": 2,
+      "name": {
+        "local": "Tegh",
+        "en": "Tegh",
+        "slug": "tegh"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_tegh",
+        "level": 2,
+        "name": {
+          "local": "Tegh",
+          "en": "Tegh",
+          "slug": "tegh"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.54",
+      "lon": "46.408"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_tegh_khnatsakh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Khnatsakh",
+      "en": "Khnatsakh",
+      "slug": "khnatsakh"
+    },
+    "code": {
+      "id": "AM09_tegh_khnatsakh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_tegh",
+      "level": 2,
+      "name": {
+        "local": "Tegh",
+        "en": "Tegh",
+        "slug": "tegh"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_tegh",
+        "level": 2,
+        "name": {
+          "local": "Tegh",
+          "en": "Tegh",
+          "slug": "tegh"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.604",
+      "lon": "46.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_tegh_khoznavar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Khoznavar",
+      "en": "Khoznavar",
+      "slug": "khoznavar"
+    },
+    "code": {
+      "id": "AM09_tegh_khoznavar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_tegh",
+      "level": 2,
+      "name": {
+        "local": "Tegh",
+        "en": "Tegh",
+        "slug": "tegh"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_tegh",
+        "level": 2,
+        "name": {
+          "local": "Tegh",
+          "en": "Tegh",
+          "slug": "tegh"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.621",
+      "lon": "46.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_tegh_kornidzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kornidzor",
+      "en": "Kornidzor",
+      "slug": "kornidzor"
+    },
+    "code": {
+      "id": "AM09_tegh_kornidzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_tegh",
+      "level": 2,
+      "name": {
+        "local": "Tegh",
+        "en": "Tegh",
+        "slug": "tegh"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_tegh",
+        "level": 2,
+        "name": {
+          "local": "Tegh",
+          "en": "Tegh",
+          "slug": "tegh"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.353",
+      "lon": "46.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_tegh_tegh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tegh",
+      "en": "Tegh",
+      "slug": "tegh"
+    },
+    "code": {
+      "id": "AM09_tegh_tegh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_tegh",
+      "level": 2,
+      "name": {
+        "local": "Tegh",
+        "en": "Tegh",
+        "slug": "tegh"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_tegh",
+        "level": 2,
+        "name": {
+          "local": "Tegh",
+          "en": "Tegh",
+          "slug": "tegh"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.558",
+      "lon": "46.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_tegh_vaghatur",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vaghatur",
+      "en": "Vaghatur",
+      "slug": "vaghatur"
+    },
+    "code": {
+      "id": "AM09_tegh_vaghatur",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_tegh",
+      "level": 2,
+      "name": {
+        "local": "Tegh",
+        "en": "Tegh",
+        "slug": "tegh"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_tegh",
+        "level": 2,
+        "name": {
+          "local": "Tegh",
+          "en": "Tegh",
+          "slug": "tegh"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.603",
+      "lon": "46.368"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

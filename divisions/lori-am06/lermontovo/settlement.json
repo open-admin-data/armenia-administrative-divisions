@@ -1,0 +1,110 @@
+[
+  {
+    "id": "AM06_lermontovo_antarashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Antarashen",
+      "en": "Antarashen",
+      "slug": "antarashen"
+    },
+    "code": {
+      "id": "AM06_lermontovo_antarashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_lermontovo",
+      "level": 2,
+      "name": {
+        "local": "Lermontovo",
+        "en": "Lermontovo",
+        "slug": "lermontovo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_lermontovo",
+        "level": 2,
+        "name": {
+          "local": "Lermontovo",
+          "en": "Lermontovo",
+          "slug": "lermontovo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.96",
+      "lon": "44.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_lermontovo_lermontovo",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lermontovo",
+      "en": "Lermontovo",
+      "slug": "lermontovo"
+    },
+    "code": {
+      "id": "AM06_lermontovo_lermontovo",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_lermontovo",
+      "level": 2,
+      "name": {
+        "local": "Lermontovo",
+        "en": "Lermontovo",
+        "slug": "lermontovo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_lermontovo",
+        "level": 2,
+        "name": {
+          "local": "Lermontovo",
+          "en": "Lermontovo",
+          "slug": "lermontovo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.765",
+      "lon": "44.63"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

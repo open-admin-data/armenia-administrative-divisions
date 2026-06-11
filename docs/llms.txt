@@ -1,0 +1,74 @@
+# Armenia Administrative Divisions
+
+> Open dataset of Armenia's administrative hierarchy:
+> 11 regions, 71 communitys, 767 settlements.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total regions: 11
+- Total communitys: 71
+- Total settlements: 767
+- Coordinates: included (all levels)
+- Last updated: 2026-06-11
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All regions (JSON)](https://raw.githubusercontent.com/open-admin-data/armenia-administrative-divisions/main/data/all-region.json)
+- [All communitys (JSON)](https://raw.githubusercontent.com/open-admin-data/armenia-administrative-divisions/main/data/all-community.json)
+- [All settlements (JSON)](https://raw.githubusercontent.com/open-admin-data/armenia-administrative-divisions/main/data/all-settlement.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/armenia-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/armenia-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/armenia-administrative-divisions/main/data/schema.json)
+
+## Browse by Region
+
+- [Aragatsotn](https://github.com/open-admin-data/armenia-administrative-divisions/tree/main/divisions/aragatsotn-am02/) — 7 communitys, 80 settlements
+- [Ararat](https://github.com/open-admin-data/armenia-administrative-divisions/tree/main/divisions/ararat-am03/) — 5 communitys, 95 settlements
+- [Armavir](https://github.com/open-admin-data/armenia-administrative-divisions/tree/main/divisions/armavir-am04/) — 6 communitys, 85 settlements
+- [Gegharkunik](https://github.com/open-admin-data/armenia-administrative-divisions/tree/main/divisions/gegharkunik-am05/) — 4 communitys, 75 settlements
+- [Kotayk](https://github.com/open-admin-data/armenia-administrative-divisions/tree/main/divisions/kotayk-am07/) — 9 communitys, 53 settlements
+- [Lori](https://github.com/open-admin-data/armenia-administrative-divisions/tree/main/divisions/lori-am06/) — 9 communitys, 67 settlements
+- [Shirak](https://github.com/open-admin-data/armenia-administrative-divisions/tree/main/divisions/shirak-am08/) — 5 communitys, 105 settlements
+- [Syunik](https://github.com/open-admin-data/armenia-administrative-divisions/tree/main/divisions/syunik-am09/) — 6 communitys, 111 settlements
+- [Tavush](https://github.com/open-admin-data/armenia-administrative-divisions/tree/main/divisions/tavush-am11/) — 4 communitys, 61 settlements
+- [Vayots Dzor](https://github.com/open-admin-data/armenia-administrative-divisions/tree/main/divisions/vayots-dzor-am10/) — 4 communitys, 35 settlements
+- [Yerevan](https://github.com/open-admin-data/armenia-administrative-divisions/tree/main/divisions/yerevan-am01/) — 12 communitys, 0 settlements
+
+## Per-Region Full Data
+
+- [Aragatsotn](https://raw.githubusercontent.com/open-admin-data/armenia-administrative-divisions/main/docs/llms-full/aragatsotn-am02.txt)
+- [Ararat](https://raw.githubusercontent.com/open-admin-data/armenia-administrative-divisions/main/docs/llms-full/ararat-am03.txt)
+- [Armavir](https://raw.githubusercontent.com/open-admin-data/armenia-administrative-divisions/main/docs/llms-full/armavir-am04.txt)
+- [Gegharkunik](https://raw.githubusercontent.com/open-admin-data/armenia-administrative-divisions/main/docs/llms-full/gegharkunik-am05.txt)
+- [Kotayk](https://raw.githubusercontent.com/open-admin-data/armenia-administrative-divisions/main/docs/llms-full/kotayk-am07.txt)
+- [Lori](https://raw.githubusercontent.com/open-admin-data/armenia-administrative-divisions/main/docs/llms-full/lori-am06.txt)
+- [Shirak](https://raw.githubusercontent.com/open-admin-data/armenia-administrative-divisions/main/docs/llms-full/shirak-am08.txt)
+- [Syunik](https://raw.githubusercontent.com/open-admin-data/armenia-administrative-divisions/main/docs/llms-full/syunik-am09.txt)
+- [Tavush](https://raw.githubusercontent.com/open-admin-data/armenia-administrative-divisions/main/docs/llms-full/tavush-am11.txt)
+- [Vayots Dzor](https://raw.githubusercontent.com/open-admin-data/armenia-administrative-divisions/main/docs/llms-full/vayots-dzor-am10.txt)
+- [Yerevan](https://raw.githubusercontent.com/open-admin-data/armenia-administrative-divisions/main/docs/llms-full/yerevan-am01.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (region), 2 (community), 3 (settlement)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+Armenia Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/armenia-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

@@ -1,0 +1,650 @@
+[
+  {
+    "id": "AM09_goris_aghbulagh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aghbulagh",
+      "en": "Aghbulagh",
+      "slug": "aghbulagh"
+    },
+    "code": {
+      "id": "AM09_goris_aghbulagh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_goris",
+      "level": 2,
+      "name": {
+        "local": "Goris",
+        "en": "Goris",
+        "slug": "goris"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_goris",
+        "level": 2,
+        "name": {
+          "local": "Goris",
+          "en": "Goris",
+          "slug": "goris"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.353",
+      "lon": "46.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_goris_akner",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Akner",
+      "en": "Akner",
+      "slug": "akner"
+    },
+    "code": {
+      "id": "AM09_goris_akner",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_goris",
+      "level": 2,
+      "name": {
+        "local": "Goris",
+        "en": "Goris",
+        "slug": "goris"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_goris",
+        "level": 2,
+        "name": {
+          "local": "Goris",
+          "en": "Goris",
+          "slug": "goris"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.507",
+      "lon": "46.309"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_goris_bardzravan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Bardzravan",
+      "en": "Bardzravan",
+      "slug": "bardzravan"
+    },
+    "code": {
+      "id": "AM09_goris_bardzravan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_goris",
+      "level": 2,
+      "name": {
+        "local": "Goris",
+        "en": "Goris",
+        "slug": "goris"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_goris",
+        "level": 2,
+        "name": {
+          "local": "Goris",
+          "en": "Goris",
+          "slug": "goris"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.398",
+      "lon": "46.33"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_goris_dzorak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Dzorak",
+      "en": "Dzorak",
+      "slug": "dzorak"
+    },
+    "code": {
+      "id": "AM09_goris_dzorak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_goris",
+      "level": 2,
+      "name": {
+        "local": "Goris",
+        "en": "Goris",
+        "slug": "goris"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_goris",
+        "level": 2,
+        "name": {
+          "local": "Goris",
+          "en": "Goris",
+          "slug": "goris"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.353",
+      "lon": "46.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_goris_hartashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hartashen",
+      "en": "Hartashen",
+      "slug": "hartashen"
+    },
+    "code": {
+      "id": "AM09_goris_hartashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_goris",
+      "level": 2,
+      "name": {
+        "local": "Goris",
+        "en": "Goris",
+        "slug": "goris"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_goris",
+        "level": 2,
+        "name": {
+          "local": "Goris",
+          "en": "Goris",
+          "slug": "goris"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.009",
+      "lon": "43.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_goris_karahunj",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Karahunj",
+      "en": "Karahunj",
+      "slug": "karahunj"
+    },
+    "code": {
+      "id": "AM09_goris_karahunj",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_goris",
+      "level": 2,
+      "name": {
+        "local": "Goris",
+        "en": "Goris",
+        "slug": "goris"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_goris",
+        "level": 2,
+        "name": {
+          "local": "Goris",
+          "en": "Goris",
+          "slug": "goris"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.479",
+      "lon": "46.359"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_goris_khndzoresk",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Khndzoresk",
+      "en": "Khndzoresk",
+      "slug": "khndzoresk"
+    },
+    "code": {
+      "id": "AM09_goris_khndzoresk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_goris",
+      "level": 2,
+      "name": {
+        "local": "Goris",
+        "en": "Goris",
+        "slug": "goris"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_goris",
+        "level": 2,
+        "name": {
+          "local": "Goris",
+          "en": "Goris",
+          "slug": "goris"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.512",
+      "lon": "46.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_goris_nerkin-khndzoresk",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nerkin Khndzoresk",
+      "en": "Nerkin Khndzoresk",
+      "slug": "nerkin-khndzoresk"
+    },
+    "code": {
+      "id": "AM09_goris_nerkin-khndzoresk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_goris",
+      "level": 2,
+      "name": {
+        "local": "Goris",
+        "en": "Goris",
+        "slug": "goris"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_goris",
+        "level": 2,
+        "name": {
+          "local": "Goris",
+          "en": "Goris",
+          "slug": "goris"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.353",
+      "lon": "46.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_goris_shurnukh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shurnukh",
+      "en": "Shurnukh",
+      "slug": "shurnukh"
+    },
+    "code": {
+      "id": "AM09_goris_shurnukh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_goris",
+      "level": 2,
+      "name": {
+        "local": "Goris",
+        "en": "Goris",
+        "slug": "goris"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_goris",
+        "level": 2,
+        "name": {
+          "local": "Goris",
+          "en": "Goris",
+          "slug": "goris"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.353",
+      "lon": "46.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_goris_vanand",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vanand",
+      "en": "Vanand",
+      "slug": "vanand"
+    },
+    "code": {
+      "id": "AM09_goris_vanand",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_goris",
+      "level": 2,
+      "name": {
+        "local": "Goris",
+        "en": "Goris",
+        "slug": "goris"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_goris",
+        "level": 2,
+        "name": {
+          "local": "Goris",
+          "en": "Goris",
+          "slug": "goris"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.133",
+      "lon": "43.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_goris_verishen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Verishen",
+      "en": "Verishen",
+      "slug": "verishen"
+    },
+    "code": {
+      "id": "AM09_goris_verishen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_goris",
+      "level": 2,
+      "name": {
+        "local": "Goris",
+        "en": "Goris",
+        "slug": "goris"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_goris",
+        "level": 2,
+        "name": {
+          "local": "Goris",
+          "en": "Goris",
+          "slug": "goris"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.536",
+      "lon": "46.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_goris_vorotan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vorotan",
+      "en": "Vorotan",
+      "slug": "vorotan"
+    },
+    "code": {
+      "id": "AM09_goris_vorotan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_goris",
+      "level": 2,
+      "name": {
+        "local": "Goris",
+        "en": "Goris",
+        "slug": "goris"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_goris",
+        "level": 2,
+        "name": {
+          "local": "Goris",
+          "en": "Goris",
+          "slug": "goris"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.489",
+      "lon": "46.141"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

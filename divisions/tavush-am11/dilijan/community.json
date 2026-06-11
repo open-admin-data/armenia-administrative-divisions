@@ -1,0 +1,47 @@
+{
+  "id": "AM11_dilijan",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Dilijan",
+    "en": "Dilijan",
+    "slug": "dilijan"
+  },
+  "code": {
+    "id": "AM11_dilijan",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM11",
+    "level": 1,
+    "name": {
+      "local": "Տավուշ",
+      "en": "Tavush",
+      "slug": "tavush-am11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM11",
+      "level": 1,
+      "name": {
+        "local": "Տավուշ",
+        "en": "Tavush",
+        "slug": "tavush-am11"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.741",
+    "lon": "44.863"
+  },
+  "metadata": {},
+  "source": {}
+}

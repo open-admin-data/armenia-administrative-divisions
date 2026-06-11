@@ -1,0 +1,47 @@
+{
+  "id": "AM01_nork-marash",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Nork-Marash",
+    "en": "Nork-Marash",
+    "slug": "nork-marash"
+  },
+  "code": {
+    "id": "AM01_nork-marash",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM01",
+    "level": 1,
+    "name": {
+      "local": "Երևան",
+      "en": "Yerevan",
+      "slug": "yerevan-am01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM01",
+      "level": 1,
+      "name": {
+        "local": "Երևան",
+        "en": "Yerevan",
+        "slug": "yerevan-am01"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.174",
+    "lon": "44.541"
+  },
+  "metadata": {},
+  "source": {}
+}

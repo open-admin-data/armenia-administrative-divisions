@@ -1,0 +1,1676 @@
+[
+  {
+    "id": "AM09_sisian_aghitu",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aghitu",
+      "en": "Aghitu",
+      "slug": "aghitu"
+    },
+    "code": {
+      "id": "AM09_sisian_aghitu",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.515",
+      "lon": "46.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_akhlatyan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Akhlatyan",
+      "en": "Akhlatyan",
+      "slug": "akhlatyan"
+    },
+    "code": {
+      "id": "AM09_sisian_akhlatyan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.442",
+      "lon": "46.035"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_angeghakot",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Angeghakot",
+      "en": "Angeghakot",
+      "slug": "angeghakot"
+    },
+    "code": {
+      "id": "AM09_sisian_angeghakot",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.568",
+      "lon": "45.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_arevis",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Arevis",
+      "en": "Arevis",
+      "slug": "arevis"
+    },
+    "code": {
+      "id": "AM09_sisian_arevis",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.405",
+      "lon": "45.901"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_ashotavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Ashotavan",
+      "en": "Ashotavan",
+      "slug": "ashotavan"
+    },
+    "code": {
+      "id": "AM09_sisian_ashotavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.476",
+      "lon": "45.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_balak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Balak",
+      "en": "Balak",
+      "slug": "balak"
+    },
+    "code": {
+      "id": "AM09_sisian_balak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.54",
+      "lon": "45.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_bnunis",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Bnunis",
+      "en": "Bnunis",
+      "slug": "bnunis"
+    },
+    "code": {
+      "id": "AM09_sisian_bnunis",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.444",
+      "lon": "46.006"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_brnakot",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Brnakot",
+      "en": "Brnakot",
+      "slug": "brnakot"
+    },
+    "code": {
+      "id": "AM09_sisian_brnakot",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.353",
+      "lon": "46.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_darbas",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Darbas",
+      "en": "Darbas",
+      "slug": "darbas"
+    },
+    "code": {
+      "id": "AM09_sisian_darbas",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.44",
+      "lon": "46.122"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_dastakert",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Dastakert",
+      "en": "Dastakert",
+      "slug": "dastakert"
+    },
+    "code": {
+      "id": "AM09_sisian_dastakert",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.368",
+      "lon": "46.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_getatagh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Getatagh",
+      "en": "Getatagh",
+      "slug": "getatagh"
+    },
+    "code": {
+      "id": "AM09_sisian_getatagh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.425",
+      "lon": "46.121"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_hatsavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hatsavan",
+      "en": "Hatsavan",
+      "slug": "hatsavan"
+    },
+    "code": {
+      "id": "AM09_sisian_hatsavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.463",
+      "lon": "45.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_ishkhanasar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Ishkhanasar",
+      "en": "Ishkhanasar",
+      "slug": "ishkhanasar"
+    },
+    "code": {
+      "id": "AM09_sisian_ishkhanasar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.56",
+      "lon": "46.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_lor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lor",
+      "en": "Lor",
+      "slug": "lor"
+    },
+    "code": {
+      "id": "AM09_sisian_lor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.413",
+      "lon": "46.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_ltsen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Ltsen",
+      "en": "Ltsen",
+      "slug": "ltsen"
+    },
+    "code": {
+      "id": "AM09_sisian_ltsen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.45",
+      "lon": "46.16"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_mutsk",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Mutsk",
+      "en": "Mutsk",
+      "slug": "mutsk"
+    },
+    "code": {
+      "id": "AM09_sisian_mutsk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.532",
+      "lon": "45.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_noravan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Noravan",
+      "en": "Noravan",
+      "slug": "noravan"
+    },
+    "code": {
+      "id": "AM09_sisian_noravan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.167",
+      "lon": "44.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_nzhdeh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nzhdeh",
+      "en": "Nzhdeh",
+      "slug": "nzhdeh"
+    },
+    "code": {
+      "id": "AM09_sisian_nzhdeh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.375",
+      "lon": "45.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_salvard",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Salvard",
+      "en": "Salvard",
+      "slug": "salvard"
+    },
+    "code": {
+      "id": "AM09_sisian_salvard",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.464",
+      "lon": "45.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_shaghat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shaghat",
+      "en": "Shaghat",
+      "slug": "shaghat"
+    },
+    "code": {
+      "id": "AM09_sisian_shaghat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.562",
+      "lon": "45.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_shaki",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shaki",
+      "en": "Shaki",
+      "slug": "shaki"
+    },
+    "code": {
+      "id": "AM09_sisian_shaki",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.564",
+      "lon": "45.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_shamb",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shamb",
+      "en": "Shamb",
+      "slug": "shamb"
+    },
+    "code": {
+      "id": "AM09_sisian_shamb",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.468",
+      "lon": "46.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_shenatagh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shenatagh",
+      "en": "Shenatagh",
+      "slug": "shenatagh"
+    },
+    "code": {
+      "id": "AM09_sisian_shenatagh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.38",
+      "lon": "46.132"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_tanahat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tanahat",
+      "en": "Tanahat",
+      "slug": "tanahat"
+    },
+    "code": {
+      "id": "AM09_sisian_tanahat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.434",
+      "lon": "45.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_tasik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tasik",
+      "en": "Tasik",
+      "slug": "tasik"
+    },
+    "code": {
+      "id": "AM09_sisian_tasik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.45",
+      "lon": "45.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_tolors",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tolors",
+      "en": "Tolors",
+      "slug": "tolors"
+    },
+    "code": {
+      "id": "AM09_sisian_tolors",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.461",
+      "lon": "46.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_torunik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Torunik",
+      "en": "Torunik",
+      "slug": "torunik"
+    },
+    "code": {
+      "id": "AM09_sisian_torunik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.411",
+      "lon": "46.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_tsghuni",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tsghuni",
+      "en": "Tsghuni",
+      "slug": "tsghuni"
+    },
+    "code": {
+      "id": "AM09_sisian_tsghuni",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.364",
+      "lon": "45.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_uyts",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Uyts",
+      "en": "Uyts",
+      "slug": "uyts"
+    },
+    "code": {
+      "id": "AM09_sisian_uyts",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.517",
+      "lon": "46.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_vaghatin",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vaghatin",
+      "en": "Vaghatin",
+      "slug": "vaghatin"
+    },
+    "code": {
+      "id": "AM09_sisian_vaghatin",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.505",
+      "lon": "46.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian_vorotnavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vorotnavan",
+      "en": "Vorotnavan",
+      "slug": "vorotnavan"
+    },
+    "code": {
+      "id": "AM09_sisian_vorotnavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_sisian",
+      "level": 2,
+      "name": {
+        "local": "Sisian",
+        "en": "Sisian",
+        "slug": "sisian"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_sisian",
+        "level": 2,
+        "name": {
+          "local": "Sisian",
+          "en": "Sisian",
+          "slug": "sisian"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.353",
+      "lon": "46.151"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

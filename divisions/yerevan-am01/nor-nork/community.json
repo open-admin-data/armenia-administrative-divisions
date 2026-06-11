@@ -1,0 +1,47 @@
+{
+  "id": "AM01_nor-nork",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Nor Nork",
+    "en": "Nor Nork",
+    "slug": "nor-nork"
+  },
+  "code": {
+    "id": "AM01_nor-nork",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM01",
+    "level": 1,
+    "name": {
+      "local": "Երևան",
+      "en": "Yerevan",
+      "slug": "yerevan-am01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM01",
+      "level": 1,
+      "name": {
+        "local": "Երևան",
+        "en": "Yerevan",
+        "slug": "yerevan-am01"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.197",
+    "lon": "44.567"
+  },
+  "metadata": {},
+  "source": {}
+}

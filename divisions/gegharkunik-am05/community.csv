@@ -1,0 +1,5 @@
+id,name.local,name.en,name.slug,code.id,children_count.settlement,geo.lat,geo.lon
+AM05_gavar,Gavar,Gavar,gavar,AM05_gavar,11,40.354,45.124
+AM05_martuni,Martuni,Martuni,martuni,AM05_martuni,18,40.667,45.254
+AM05_sevan,Sevan,Sevan,sevan,AM05_sevan,11,40.555,44.954
+AM05_vardenis,Vardenis,Vardenis,vardenis,AM05_vardenis,35,40.572,44.403

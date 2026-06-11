@@ -1,0 +1,272 @@
+[
+  {
+    "id": "AM10_yeghegnadzor_getap",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Getap",
+      "en": "Getap",
+      "slug": "getap"
+    },
+    "code": {
+      "id": "AM10_yeghegnadzor_getap",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_yeghegnadzor",
+      "level": 2,
+      "name": {
+        "local": "Yeghegnadzor",
+        "en": "Yeghegnadzor",
+        "slug": "yeghegnadzor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_yeghegnadzor",
+        "level": 2,
+        "name": {
+          "local": "Yeghegnadzor",
+          "en": "Yeghegnadzor",
+          "slug": "yeghegnadzor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.387",
+      "lon": "43.622"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_yeghegnadzor_gladzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Gladzor",
+      "en": "Gladzor",
+      "slug": "gladzor"
+    },
+    "code": {
+      "id": "AM10_yeghegnadzor_gladzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_yeghegnadzor",
+      "level": 2,
+      "name": {
+        "local": "Yeghegnadzor",
+        "en": "Yeghegnadzor",
+        "slug": "yeghegnadzor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_yeghegnadzor",
+        "level": 2,
+        "name": {
+          "local": "Yeghegnadzor",
+          "en": "Yeghegnadzor",
+          "slug": "yeghegnadzor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.778",
+      "lon": "45.348"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_yeghegnadzor_malishka",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Malishka",
+      "en": "Malishka",
+      "slug": "malishka"
+    },
+    "code": {
+      "id": "AM10_yeghegnadzor_malishka",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_yeghegnadzor",
+      "level": 2,
+      "name": {
+        "local": "Yeghegnadzor",
+        "en": "Yeghegnadzor",
+        "slug": "yeghegnadzor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_yeghegnadzor",
+        "level": 2,
+        "name": {
+          "local": "Yeghegnadzor",
+          "en": "Yeghegnadzor",
+          "slug": "yeghegnadzor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.737",
+      "lon": "45.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_yeghegnadzor_vernashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vernashen",
+      "en": "Vernashen",
+      "slug": "vernashen"
+    },
+    "code": {
+      "id": "AM10_yeghegnadzor_vernashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_yeghegnadzor",
+      "level": 2,
+      "name": {
+        "local": "Yeghegnadzor",
+        "en": "Yeghegnadzor",
+        "slug": "yeghegnadzor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_yeghegnadzor",
+        "level": 2,
+        "name": {
+          "local": "Yeghegnadzor",
+          "en": "Yeghegnadzor",
+          "slug": "yeghegnadzor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.794",
+      "lon": "45.363"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_yeghegnadzor_yeghegnadzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Yeghegnadzor",
+      "en": "Yeghegnadzor",
+      "slug": "yeghegnadzor"
+    },
+    "code": {
+      "id": "AM10_yeghegnadzor_yeghegnadzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_yeghegnadzor",
+      "level": 2,
+      "name": {
+        "local": "Yeghegnadzor",
+        "en": "Yeghegnadzor",
+        "slug": "yeghegnadzor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_yeghegnadzor",
+        "level": 2,
+        "name": {
+          "local": "Yeghegnadzor",
+          "en": "Yeghegnadzor",
+          "slug": "yeghegnadzor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.764",
+      "lon": "45.332"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

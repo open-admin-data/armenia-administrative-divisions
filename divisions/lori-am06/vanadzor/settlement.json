@@ -1,0 +1,164 @@
+[
+  {
+    "id": "AM06_vanadzor_darpas",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Darpas",
+      "en": "Darpas",
+      "slug": "darpas"
+    },
+    "code": {
+      "id": "AM06_vanadzor_darpas",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_vanadzor",
+      "level": 2,
+      "name": {
+        "local": "Vanadzor",
+        "en": "Vanadzor",
+        "slug": "vanadzor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_vanadzor",
+        "level": 2,
+        "name": {
+          "local": "Vanadzor",
+          "en": "Vanadzor",
+          "slug": "vanadzor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.838",
+      "lon": "44.423"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_vanadzor_gugark",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Gugark",
+      "en": "Gugark",
+      "slug": "gugark"
+    },
+    "code": {
+      "id": "AM06_vanadzor_gugark",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_vanadzor",
+      "level": 2,
+      "name": {
+        "local": "Vanadzor",
+        "en": "Vanadzor",
+        "slug": "vanadzor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_vanadzor",
+        "level": 2,
+        "name": {
+          "local": "Vanadzor",
+          "en": "Vanadzor",
+          "slug": "vanadzor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.807",
+      "lon": "44.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_vanadzor_shahumyan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shahumyan",
+      "en": "Shahumyan",
+      "slug": "shahumyan"
+    },
+    "code": {
+      "id": "AM06_vanadzor_shahumyan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_vanadzor",
+      "level": 2,
+      "name": {
+        "local": "Vanadzor",
+        "en": "Vanadzor",
+        "slug": "vanadzor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_vanadzor",
+        "level": 2,
+        "name": {
+          "local": "Vanadzor",
+          "en": "Vanadzor",
+          "slug": "vanadzor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.931",
+      "lon": "44.578"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

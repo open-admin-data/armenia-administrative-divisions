@@ -1,0 +1,10 @@
+id,name.local,name.en,name.slug,code.id,children_count.settlement,geo.lat,geo.lon
+AM06_alaverdi,Alaverdi,Alaverdi,alaverdi,AM06_alaverdi,7,41.133,44.65
+AM06_fioletovo,Fioletovo,Fioletovo,fioletovo,AM06_fioletovo,1,40.725,44.714
+AM06_gyulagarak,Gyulagarak,Gyulagarak,gyulagarak,AM06_gyulagarak,7,40.965,44.47
+AM06_lermontovo,Lermontovo,Lermontovo,lermontovo,AM06_lermontovo,2,40.765,44.63
+AM06_spitak,Spitak,Spitak,spitak,AM06_spitak,21,40.837,44.267
+AM06_stepanavan,Stepanavan,Stepanavan,stepanavan,AM06_stepanavan,4,41.01,44.384
+AM06_tashir,Tashir,Tashir,tashir,AM06_tashir,12,41.124,44.282
+AM06_tumanyan,Tumanyan,Tumanyan,tumanyan,AM06_tumanyan,10,40.987,44.656
+AM06_vanadzor,Vanadzor,Vanadzor,vanadzor,AM06_vanadzor,3,40.813,44.488

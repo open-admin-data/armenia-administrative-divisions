@@ -1,0 +1,434 @@
+[
+  {
+    "id": "AM11_dilijan_aghavnavank",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aghavnavank",
+      "en": "Aghavnavank",
+      "slug": "aghavnavank"
+    },
+    "code": {
+      "id": "AM11_dilijan_aghavnavank",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_dilijan",
+      "level": 2,
+      "name": {
+        "local": "Dilijan",
+        "en": "Dilijan",
+        "slug": "dilijan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_dilijan",
+        "level": 2,
+        "name": {
+          "local": "Dilijan",
+          "en": "Dilijan",
+          "slug": "dilijan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.731",
+      "lon": "45.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_dilijan_chermakavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Chermakavan",
+      "en": "Chermakavan",
+      "slug": "chermakavan"
+    },
+    "code": {
+      "id": "AM11_dilijan_chermakavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_dilijan",
+      "level": 2,
+      "name": {
+        "local": "Dilijan",
+        "en": "Dilijan",
+        "slug": "dilijan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_dilijan",
+        "level": 2,
+        "name": {
+          "local": "Dilijan",
+          "en": "Dilijan",
+          "slug": "dilijan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.97",
+      "lon": "45.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_dilijan_geghatap",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Geghatap",
+      "en": "Geghatap",
+      "slug": "geghatap"
+    },
+    "code": {
+      "id": "AM11_dilijan_geghatap",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_dilijan",
+      "level": 2,
+      "name": {
+        "local": "Dilijan",
+        "en": "Dilijan",
+        "slug": "dilijan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_dilijan",
+        "level": 2,
+        "name": {
+          "local": "Dilijan",
+          "en": "Dilijan",
+          "slug": "dilijan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.97",
+      "lon": "45.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_dilijan_gosh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Gosh",
+      "en": "Gosh",
+      "slug": "gosh"
+    },
+    "code": {
+      "id": "AM11_dilijan_gosh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_dilijan",
+      "level": 2,
+      "name": {
+        "local": "Dilijan",
+        "en": "Dilijan",
+        "slug": "dilijan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_dilijan",
+        "level": 2,
+        "name": {
+          "local": "Dilijan",
+          "en": "Dilijan",
+          "slug": "dilijan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.729",
+      "lon": "44.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_dilijan_haghartsin",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Haghartsin",
+      "en": "Haghartsin",
+      "slug": "haghartsin"
+    },
+    "code": {
+      "id": "AM11_dilijan_haghartsin",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_dilijan",
+      "level": 2,
+      "name": {
+        "local": "Dilijan",
+        "en": "Dilijan",
+        "slug": "dilijan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_dilijan",
+        "level": 2,
+        "name": {
+          "local": "Dilijan",
+          "en": "Dilijan",
+          "slug": "dilijan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.778",
+      "lon": "44.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_dilijan_hovk",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hovk",
+      "en": "Hovk",
+      "slug": "hovk"
+    },
+    "code": {
+      "id": "AM11_dilijan_hovk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_dilijan",
+      "level": 2,
+      "name": {
+        "local": "Dilijan",
+        "en": "Dilijan",
+        "slug": "dilijan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_dilijan",
+        "level": 2,
+        "name": {
+          "local": "Dilijan",
+          "en": "Dilijan",
+          "slug": "dilijan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.97",
+      "lon": "45.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_dilijan_khachardzan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Khachardzan",
+      "en": "Khachardzan",
+      "slug": "khachardzan"
+    },
+    "code": {
+      "id": "AM11_dilijan_khachardzan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_dilijan",
+      "level": 2,
+      "name": {
+        "local": "Dilijan",
+        "en": "Dilijan",
+        "slug": "dilijan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_dilijan",
+        "level": 2,
+        "name": {
+          "local": "Dilijan",
+          "en": "Dilijan",
+          "slug": "dilijan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.719",
+      "lon": "45.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_dilijan_teghut",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Teghut",
+      "en": "Teghut",
+      "slug": "teghut"
+    },
+    "code": {
+      "id": "AM11_dilijan_teghut",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_dilijan",
+      "level": 2,
+      "name": {
+        "local": "Dilijan",
+        "en": "Dilijan",
+        "slug": "dilijan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_dilijan",
+        "level": 2,
+        "name": {
+          "local": "Dilijan",
+          "en": "Dilijan",
+          "slug": "dilijan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.118",
+      "lon": "44.846"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,812 @@
+[
+  {
+    "id": "AM09_meghri_agarak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Agarak",
+      "en": "Agarak",
+      "slug": "agarak"
+    },
+    "code": {
+      "id": "AM09_meghri_agarak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_meghri",
+      "level": 2,
+      "name": {
+        "local": "Meghri",
+        "en": "Meghri",
+        "slug": "meghri"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_meghri",
+        "level": 2,
+        "name": {
+          "local": "Meghri",
+          "en": "Meghri",
+          "slug": "meghri"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.204",
+      "lon": "46.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_meghri_alvank",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Alvank",
+      "en": "Alvank",
+      "slug": "alvank"
+    },
+    "code": {
+      "id": "AM09_meghri_alvank",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_meghri",
+      "level": 2,
+      "name": {
+        "local": "Meghri",
+        "en": "Meghri",
+        "slug": "meghri"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_meghri",
+        "level": 2,
+        "name": {
+          "local": "Meghri",
+          "en": "Meghri",
+          "slug": "meghri"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.938",
+      "lon": "46.345"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_meghri_aygedzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aygedzor",
+      "en": "Aygedzor",
+      "slug": "aygedzor"
+    },
+    "code": {
+      "id": "AM09_meghri_aygedzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_meghri",
+      "level": 2,
+      "name": {
+        "local": "Meghri",
+        "en": "Meghri",
+        "slug": "meghri"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_meghri",
+        "level": 2,
+        "name": {
+          "local": "Meghri",
+          "en": "Meghri",
+          "slug": "meghri"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.979",
+      "lon": "46.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_meghri_gudemnis",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Gudemnis",
+      "en": "Gudemnis",
+      "slug": "gudemnis"
+    },
+    "code": {
+      "id": "AM09_meghri_gudemnis",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_meghri",
+      "level": 2,
+      "name": {
+        "local": "Meghri",
+        "en": "Meghri",
+        "slug": "meghri"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_meghri",
+        "level": 2,
+        "name": {
+          "local": "Meghri",
+          "en": "Meghri",
+          "slug": "meghri"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.933",
+      "lon": "46.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_meghri_karchevan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Karchevan",
+      "en": "Karchevan",
+      "slug": "karchevan"
+    },
+    "code": {
+      "id": "AM09_meghri_karchevan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_meghri",
+      "level": 2,
+      "name": {
+        "local": "Meghri",
+        "en": "Meghri",
+        "slug": "meghri"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_meghri",
+        "level": 2,
+        "name": {
+          "local": "Meghri",
+          "en": "Meghri",
+          "slug": "meghri"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.896",
+      "lon": "46.179"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_meghri_kuris",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kuris",
+      "en": "Kuris",
+      "slug": "kuris"
+    },
+    "code": {
+      "id": "AM09_meghri_kuris",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_meghri",
+      "level": 2,
+      "name": {
+        "local": "Meghri",
+        "en": "Meghri",
+        "slug": "meghri"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_meghri",
+        "level": 2,
+        "name": {
+          "local": "Meghri",
+          "en": "Meghri",
+          "slug": "meghri"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.924",
+      "lon": "46.18"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_meghri_lehvaz",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lehvaz",
+      "en": "Lehvaz",
+      "slug": "lehvaz"
+    },
+    "code": {
+      "id": "AM09_meghri_lehvaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_meghri",
+      "level": 2,
+      "name": {
+        "local": "Meghri",
+        "en": "Meghri",
+        "slug": "meghri"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_meghri",
+        "level": 2,
+        "name": {
+          "local": "Meghri",
+          "en": "Meghri",
+          "slug": "meghri"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.945",
+      "lon": "46.21"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_meghri_lichk",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lichk",
+      "en": "Lichk",
+      "slug": "lichk"
+    },
+    "code": {
+      "id": "AM09_meghri_lichk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_meghri",
+      "level": 2,
+      "name": {
+        "local": "Meghri",
+        "en": "Meghri",
+        "slug": "meghri"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_meghri",
+        "level": 2,
+        "name": {
+          "local": "Meghri",
+          "en": "Meghri",
+          "slug": "meghri"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.056",
+      "lon": "46.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_meghri_meghri",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Meghri",
+      "en": "Meghri",
+      "slug": "meghri"
+    },
+    "code": {
+      "id": "AM09_meghri_meghri",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_meghri",
+      "level": 2,
+      "name": {
+        "local": "Meghri",
+        "en": "Meghri",
+        "slug": "meghri"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_meghri",
+        "level": 2,
+        "name": {
+          "local": "Meghri",
+          "en": "Meghri",
+          "slug": "meghri"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.903",
+      "lon": "46.245"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_meghri_nrnadzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nrnadzor",
+      "en": "Nrnadzor",
+      "slug": "nrnadzor"
+    },
+    "code": {
+      "id": "AM09_meghri_nrnadzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_meghri",
+      "level": 2,
+      "name": {
+        "local": "Meghri",
+        "en": "Meghri",
+        "slug": "meghri"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_meghri",
+        "level": 2,
+        "name": {
+          "local": "Meghri",
+          "en": "Meghri",
+          "slug": "meghri"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.353",
+      "lon": "46.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_meghri_shvanidzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shvanidzor",
+      "en": "Shvanidzor",
+      "slug": "shvanidzor"
+    },
+    "code": {
+      "id": "AM09_meghri_shvanidzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_meghri",
+      "level": 2,
+      "name": {
+        "local": "Meghri",
+        "en": "Meghri",
+        "slug": "meghri"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_meghri",
+        "level": 2,
+        "name": {
+          "local": "Meghri",
+          "en": "Meghri",
+          "slug": "meghri"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.943",
+      "lon": "46.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_meghri_tashtun",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tashtun",
+      "en": "Tashtun",
+      "slug": "tashtun"
+    },
+    "code": {
+      "id": "AM09_meghri_tashtun",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_meghri",
+      "level": 2,
+      "name": {
+        "local": "Meghri",
+        "en": "Meghri",
+        "slug": "meghri"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_meghri",
+        "level": 2,
+        "name": {
+          "local": "Meghri",
+          "en": "Meghri",
+          "slug": "meghri"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.065",
+      "lon": "46.172"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_meghri_tkhkut",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tkhkut",
+      "en": "Tkhkut",
+      "slug": "tkhkut"
+    },
+    "code": {
+      "id": "AM09_meghri_tkhkut",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_meghri",
+      "level": 2,
+      "name": {
+        "local": "Meghri",
+        "en": "Meghri",
+        "slug": "meghri"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_meghri",
+        "level": 2,
+        "name": {
+          "local": "Meghri",
+          "en": "Meghri",
+          "slug": "meghri"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.984",
+      "lon": "46.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_meghri_vahravar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vahravar",
+      "en": "Vahravar",
+      "slug": "vahravar"
+    },
+    "code": {
+      "id": "AM09_meghri_vahravar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_meghri",
+      "level": 2,
+      "name": {
+        "local": "Meghri",
+        "en": "Meghri",
+        "slug": "meghri"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_meghri",
+        "level": 2,
+        "name": {
+          "local": "Meghri",
+          "en": "Meghri",
+          "slug": "meghri"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.95",
+      "lon": "46.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_meghri_vardanidzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vardanidzor",
+      "en": "Vardanidzor",
+      "slug": "vardanidzor"
+    },
+    "code": {
+      "id": "AM09_meghri_vardanidzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_meghri",
+      "level": 2,
+      "name": {
+        "local": "Meghri",
+        "en": "Meghri",
+        "slug": "meghri"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_meghri",
+        "level": 2,
+        "name": {
+          "local": "Meghri",
+          "en": "Meghri",
+          "slug": "meghri"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.969",
+      "lon": "46.214"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

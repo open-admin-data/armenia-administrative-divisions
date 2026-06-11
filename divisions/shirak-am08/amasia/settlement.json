@@ -1,0 +1,1406 @@
+[
+  {
+    "id": "AM08_amasia_aghvorik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aghvorik",
+      "en": "Aghvorik",
+      "slug": "aghvorik"
+    },
+    "code": {
+      "id": "AM08_amasia_aghvorik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.076",
+      "lon": "43.755"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_amasia_alvar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Alvar",
+      "en": "Alvar",
+      "slug": "alvar"
+    },
+    "code": {
+      "id": "AM08_amasia_alvar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.051",
+      "lon": "43.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_amasia_amasia",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Amasia",
+      "en": "Amasia",
+      "slug": "amasia"
+    },
+    "code": {
+      "id": "AM08_amasia_amasia",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.954",
+      "lon": "43.787"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_amasia_aravet",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aravet",
+      "en": "Aravet",
+      "slug": "aravet"
+    },
+    "code": {
+      "id": "AM08_amasia_aravet",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.797",
+      "lon": "43.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_amasia_ardenis",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Ardenis",
+      "en": "Ardenis",
+      "slug": "ardenis"
+    },
+    "code": {
+      "id": "AM08_amasia_ardenis",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.079",
+      "lon": "43.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_amasia_aregnadem",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aregnadem",
+      "en": "Aregnadem",
+      "slug": "aregnadem"
+    },
+    "code": {
+      "id": "AM08_amasia_aregnadem",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.929",
+      "lon": "43.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_amasia_bandivan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Bandivan",
+      "en": "Bandivan",
+      "slug": "bandivan"
+    },
+    "code": {
+      "id": "AM08_amasia_bandivan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.956",
+      "lon": "43.803"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_amasia_berdashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Berdashen",
+      "en": "Berdashen",
+      "slug": "berdashen"
+    },
+    "code": {
+      "id": "AM08_amasia_berdashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.054",
+      "lon": "43.669"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_amasia_byurakn",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Byurakn",
+      "en": "Byurakn",
+      "slug": "byurakn"
+    },
+    "code": {
+      "id": "AM08_amasia_byurakn",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.869",
+      "lon": "43.707"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_amasia_darik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Darik",
+      "en": "Darik",
+      "slug": "darik"
+    },
+    "code": {
+      "id": "AM08_amasia_darik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.123",
+      "lon": "43.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_amasia_garnarich",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Garnarich",
+      "en": "Garnarich",
+      "slug": "garnarich"
+    },
+    "code": {
+      "id": "AM08_amasia_garnarich",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.797",
+      "lon": "43.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_amasia_gtashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Gtashen",
+      "en": "Gtashen",
+      "slug": "gtashen"
+    },
+    "code": {
+      "id": "AM08_amasia_gtashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.919",
+      "lon": "43.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_amasia_hoghmik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hoghmik",
+      "en": "Hoghmik",
+      "slug": "hoghmik"
+    },
+    "code": {
+      "id": "AM08_amasia_hoghmik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.917",
+      "lon": "43.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_amasia_hovtun",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hovtun",
+      "en": "Hovtun",
+      "slug": "hovtun"
+    },
+    "code": {
+      "id": "AM08_amasia_hovtun",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.967",
+      "lon": "43.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_amasia_jradzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Jradzor",
+      "en": "Jradzor",
+      "slug": "jradzor"
+    },
+    "code": {
+      "id": "AM08_amasia_jradzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.915",
+      "lon": "43.772"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_amasia_kamkhut",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kamkhut",
+      "en": "Kamkhut",
+      "slug": "kamkhut"
+    },
+    "code": {
+      "id": "AM08_amasia_kamkhut",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.9",
+      "lon": "43.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_amasia_lorasar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lorasar",
+      "en": "Lorasar",
+      "slug": "lorasar"
+    },
+    "code": {
+      "id": "AM08_amasia_lorasar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.797",
+      "lon": "43.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_amasia_meghrashat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Meghrashat",
+      "en": "Meghrashat",
+      "slug": "meghrashat"
+    },
+    "code": {
+      "id": "AM08_amasia_meghrashat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.85",
+      "lon": "43.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_amasia_paghakn",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Paghakn",
+      "en": "Paghakn",
+      "slug": "paghakn"
+    },
+    "code": {
+      "id": "AM08_amasia_paghakn",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.067",
+      "lon": "43.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_amasia_shaghik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shaghik",
+      "en": "Shaghik",
+      "slug": "shaghik"
+    },
+    "code": {
+      "id": "AM08_amasia_shaghik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.048",
+      "lon": "43.586"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_amasia_tsaghkut",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tsaghkut",
+      "en": "Tsaghkut",
+      "slug": "tsaghkut"
+    },
+    "code": {
+      "id": "AM08_amasia_tsaghkut",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.097",
+      "lon": "43.616"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_amasia_voghji",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Voghji",
+      "en": "Voghji",
+      "slug": "voghji"
+    },
+    "code": {
+      "id": "AM08_amasia_voghji",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.797",
+      "lon": "43.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_amasia_yeghnajur",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Yeghnajur",
+      "en": "Yeghnajur",
+      "slug": "yeghnajur"
+    },
+    "code": {
+      "id": "AM08_amasia_yeghnajur",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.089",
+      "lon": "43.561"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_amasia_yerizak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Yerizak",
+      "en": "Yerizak",
+      "slug": "yerizak"
+    },
+    "code": {
+      "id": "AM08_amasia_yerizak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.797",
+      "lon": "43.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_amasia_zarishat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Zarishat",
+      "en": "Zarishat",
+      "slug": "zarishat"
+    },
+    "code": {
+      "id": "AM08_amasia_zarishat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.002",
+      "lon": "43.659"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_amasia_zorakert",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Zorakert",
+      "en": "Zorakert",
+      "slug": "zorakert"
+    },
+    "code": {
+      "id": "AM08_amasia_zorakert",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_amasia",
+      "level": 2,
+      "name": {
+        "local": "Amasia",
+        "en": "Amasia",
+        "slug": "amasia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_amasia",
+        "level": 2,
+        "name": {
+          "local": "Amasia",
+          "en": "Amasia",
+          "slug": "amasia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.093",
+      "lon": "43.66"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

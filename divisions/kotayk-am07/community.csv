@@ -1,0 +1,10 @@
+id,name.local,name.en,name.slug,code.id,children_count.settlement,geo.lat,geo.lon
+AM07_abovyan,Abovyan,Abovyan,abovyan,AM07_abovyan,10,40.049,44.547
+AM07_arzni,Arzni,Arzni,arzni,AM07_arzni,1,40.296,44.596
+AM07_byureghavan,Byureghavan,Byureghavan,byureghavan,AM07_byureghavan,3,40.315,44.594
+AM07_charentsavan,Charentsavan,Charentsavan,charentsavan,AM07_charentsavan,5,40.41,44.643
+AM07_garni,Garni,Garni,garni,AM07_garni,6,40.119,44.734
+AM07_hrazdan,Hrazdan,Hrazdan,hrazdan,AM07_hrazdan,4,40.5,44.767
+AM07_nairi,Nairi,Nairi,nairi,AM07_nairi,7,40.154,44.477
+AM07_nor-hachn,Nor Hachn,Nor Hachn,nor-hachn,AM07_nor-hachn,9,40.302,44.583
+AM07_tsaghkadzor,Tsaghkadzor,Tsaghkadzor,tsaghkadzor,AM07_tsaghkadzor,8,40.531,44.725

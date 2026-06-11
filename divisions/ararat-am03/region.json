@@ -1,0 +1,34 @@
+{
+  "id": "AM03",
+  "level": 1,
+  "level_name": {
+    "local": "Մարզ",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Արարատ",
+    "en": "Ararat",
+    "slug": "ararat-am03"
+  },
+  "code": {
+    "id": "AM03",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "community": 5,
+    "settlement": 95
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "39.944",
+    "lon": "44.806"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/am/regions/ararat-am03/",
+    "api": "https://openadmindata.org/api/am/"
+  }
+}

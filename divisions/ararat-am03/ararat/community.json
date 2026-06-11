@@ -1,0 +1,47 @@
+{
+  "id": "AM03_ararat",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Ararat",
+    "en": "Ararat",
+    "slug": "ararat"
+  },
+  "code": {
+    "id": "AM03_ararat",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM03",
+    "level": 1,
+    "name": {
+      "local": "Արարատ",
+      "en": "Ararat",
+      "slug": "ararat-am03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM03",
+      "level": 1,
+      "name": {
+        "local": "Արարատ",
+        "en": "Ararat",
+        "slug": "ararat-am03"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "39.83",
+    "lon": "44.703"
+  },
+  "metadata": {},
+  "source": {}
+}

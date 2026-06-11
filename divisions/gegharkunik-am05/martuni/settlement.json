@@ -1,0 +1,974 @@
+[
+  {
+    "id": "AM05_martuni_artsvanist",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Artsvanist",
+      "en": "Artsvanist",
+      "slug": "artsvanist"
+    },
+    "code": {
+      "id": "AM05_martuni_artsvanist",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_martuni",
+      "level": 2,
+      "name": {
+        "local": "Martuni",
+        "en": "Martuni",
+        "slug": "martuni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_martuni",
+        "level": 2,
+        "name": {
+          "local": "Martuni",
+          "en": "Martuni",
+          "slug": "martuni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.155",
+      "lon": "45.508"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_martuni_astghadzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Astghadzor",
+      "en": "Astghadzor",
+      "slug": "astghadzor"
+    },
+    "code": {
+      "id": "AM05_martuni_astghadzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_martuni",
+      "level": 2,
+      "name": {
+        "local": "Martuni",
+        "en": "Martuni",
+        "slug": "martuni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_martuni",
+        "level": 2,
+        "name": {
+          "local": "Martuni",
+          "en": "Martuni",
+          "slug": "martuni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.124",
+      "lon": "45.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_martuni_dzoragyugh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Dzoragyugh",
+      "en": "Dzoragyugh",
+      "slug": "dzoragyugh"
+    },
+    "code": {
+      "id": "AM05_martuni_dzoragyugh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_martuni",
+      "level": 2,
+      "name": {
+        "local": "Martuni",
+        "en": "Martuni",
+        "slug": "martuni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_martuni",
+        "level": 2,
+        "name": {
+          "local": "Martuni",
+          "en": "Martuni",
+          "slug": "martuni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.467",
+      "lon": "43.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_martuni_geghhovit",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Geghhovit",
+      "en": "Geghhovit",
+      "slug": "geghhovit"
+    },
+    "code": {
+      "id": "AM05_martuni_geghhovit",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_martuni",
+      "level": 2,
+      "name": {
+        "local": "Martuni",
+        "en": "Martuni",
+        "slug": "martuni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_martuni",
+        "level": 2,
+        "name": {
+          "local": "Martuni",
+          "en": "Martuni",
+          "slug": "martuni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.307",
+      "lon": "45.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_martuni_lernakert",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lernakert",
+      "en": "Lernakert",
+      "slug": "lernakert"
+    },
+    "code": {
+      "id": "AM05_martuni_lernakert",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_martuni",
+      "level": 2,
+      "name": {
+        "local": "Martuni",
+        "en": "Martuni",
+        "slug": "martuni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_martuni",
+        "level": 2,
+        "name": {
+          "local": "Martuni",
+          "en": "Martuni",
+          "slug": "martuni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.307",
+      "lon": "45.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_martuni_lichk",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lichk",
+      "en": "Lichk",
+      "slug": "lichk"
+    },
+    "code": {
+      "id": "AM05_martuni_lichk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_martuni",
+      "level": 2,
+      "name": {
+        "local": "Martuni",
+        "en": "Martuni",
+        "slug": "martuni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_martuni",
+        "level": 2,
+        "name": {
+          "local": "Martuni",
+          "en": "Martuni",
+          "slug": "martuni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.056",
+      "lon": "46.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_martuni_madina",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Madina",
+      "en": "Madina",
+      "slug": "madina"
+    },
+    "code": {
+      "id": "AM05_martuni_madina",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_martuni",
+      "level": 2,
+      "name": {
+        "local": "Martuni",
+        "en": "Martuni",
+        "slug": "martuni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_martuni",
+        "level": 2,
+        "name": {
+          "local": "Martuni",
+          "en": "Martuni",
+          "slug": "martuni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.08",
+      "lon": "45.251"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_martuni_nerkin-getashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nerkin Getashen",
+      "en": "Nerkin Getashen",
+      "slug": "nerkin-getashen"
+    },
+    "code": {
+      "id": "AM05_martuni_nerkin-getashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_martuni",
+      "level": 2,
+      "name": {
+        "local": "Martuni",
+        "en": "Martuni",
+        "slug": "martuni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_martuni",
+        "level": 2,
+        "name": {
+          "local": "Martuni",
+          "en": "Martuni",
+          "slug": "martuni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.307",
+      "lon": "45.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_martuni_nshkhark",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nshkhark",
+      "en": "Nshkhark",
+      "slug": "nshkhark"
+    },
+    "code": {
+      "id": "AM05_martuni_nshkhark",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_martuni",
+      "level": 2,
+      "name": {
+        "local": "Martuni",
+        "en": "Martuni",
+        "slug": "martuni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_martuni",
+        "level": 2,
+        "name": {
+          "local": "Martuni",
+          "en": "Martuni",
+          "slug": "martuni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.307",
+      "lon": "45.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_martuni_tsakkar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tsakkar",
+      "en": "Tsakkar",
+      "slug": "tsakkar"
+    },
+    "code": {
+      "id": "AM05_martuni_tsakkar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_martuni",
+      "level": 2,
+      "name": {
+        "local": "Martuni",
+        "en": "Martuni",
+        "slug": "martuni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_martuni",
+        "level": 2,
+        "name": {
+          "local": "Martuni",
+          "en": "Martuni",
+          "slug": "martuni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.168",
+      "lon": "45.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_martuni_tsovasar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tsovasar",
+      "en": "Tsovasar",
+      "slug": "tsovasar"
+    },
+    "code": {
+      "id": "AM05_martuni_tsovasar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_martuni",
+      "level": 2,
+      "name": {
+        "local": "Martuni",
+        "en": "Martuni",
+        "slug": "martuni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_martuni",
+        "level": 2,
+        "name": {
+          "local": "Martuni",
+          "en": "Martuni",
+          "slug": "martuni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.14",
+      "lon": "45.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_martuni_tsovinar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tsovinar",
+      "en": "Tsovinar",
+      "slug": "tsovinar"
+    },
+    "code": {
+      "id": "AM05_martuni_tsovinar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_martuni",
+      "level": 2,
+      "name": {
+        "local": "Martuni",
+        "en": "Martuni",
+        "slug": "martuni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_martuni",
+        "level": 2,
+        "name": {
+          "local": "Martuni",
+          "en": "Martuni",
+          "slug": "martuni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.16",
+      "lon": "45.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_martuni_vaghashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vaghashen",
+      "en": "Vaghashen",
+      "slug": "vaghashen"
+    },
+    "code": {
+      "id": "AM05_martuni_vaghashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_martuni",
+      "level": 2,
+      "name": {
+        "local": "Martuni",
+        "en": "Martuni",
+        "slug": "martuni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_martuni",
+        "level": 2,
+        "name": {
+          "local": "Martuni",
+          "en": "Martuni",
+          "slug": "martuni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.135",
+      "lon": "45.329"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_martuni_vardadzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vardadzor",
+      "en": "Vardadzor",
+      "slug": "vardadzor"
+    },
+    "code": {
+      "id": "AM05_martuni_vardadzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_martuni",
+      "level": 2,
+      "name": {
+        "local": "Martuni",
+        "en": "Martuni",
+        "slug": "martuni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_martuni",
+        "level": 2,
+        "name": {
+          "local": "Martuni",
+          "en": "Martuni",
+          "slug": "martuni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.189",
+      "lon": "45.194"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_martuni_vardenik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vardenik",
+      "en": "Vardenik",
+      "slug": "vardenik"
+    },
+    "code": {
+      "id": "AM05_martuni_vardenik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_martuni",
+      "level": 2,
+      "name": {
+        "local": "Martuni",
+        "en": "Martuni",
+        "slug": "martuni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_martuni",
+        "level": 2,
+        "name": {
+          "local": "Martuni",
+          "en": "Martuni",
+          "slug": "martuni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.133",
+      "lon": "45.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_martuni_verin-getashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Verin Getashen",
+      "en": "Verin Getashen",
+      "slug": "verin-getashen"
+    },
+    "code": {
+      "id": "AM05_martuni_verin-getashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_martuni",
+      "level": 2,
+      "name": {
+        "local": "Martuni",
+        "en": "Martuni",
+        "slug": "martuni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_martuni",
+        "level": 2,
+        "name": {
+          "local": "Martuni",
+          "en": "Martuni",
+          "slug": "martuni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.133",
+      "lon": "45.249"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_martuni_yeranos",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Yeranos",
+      "en": "Yeranos",
+      "slug": "yeranos"
+    },
+    "code": {
+      "id": "AM05_martuni_yeranos",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_martuni",
+      "level": 2,
+      "name": {
+        "local": "Martuni",
+        "en": "Martuni",
+        "slug": "martuni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_martuni",
+        "level": 2,
+        "name": {
+          "local": "Martuni",
+          "en": "Martuni",
+          "slug": "martuni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.204",
+      "lon": "45.188"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_martuni_zolakar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Zolakar",
+      "en": "Zolakar",
+      "slug": "zolakar"
+    },
+    "code": {
+      "id": "AM05_martuni_zolakar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_martuni",
+      "level": 2,
+      "name": {
+        "local": "Martuni",
+        "en": "Martuni",
+        "slug": "martuni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_martuni",
+        "level": 2,
+        "name": {
+          "local": "Martuni",
+          "en": "Martuni",
+          "slug": "martuni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.125",
+      "lon": "45.375"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

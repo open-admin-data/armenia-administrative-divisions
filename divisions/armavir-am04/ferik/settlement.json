@@ -1,0 +1,56 @@
+[
+  {
+    "id": "AM04_ferik_ferik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Ferik",
+      "en": "Ferik",
+      "slug": "ferik"
+    },
+    "code": {
+      "id": "AM04_ferik_ferik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_ferik",
+      "level": 2,
+      "name": {
+        "local": "Ferik",
+        "en": "Ferik",
+        "slug": "ferik"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_ferik",
+        "level": 2,
+        "name": {
+          "local": "Ferik",
+          "en": "Ferik",
+          "slug": "ferik"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.186",
+      "lon": "44.209"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

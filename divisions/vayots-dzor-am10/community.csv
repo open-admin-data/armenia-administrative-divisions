@@ -1,0 +1,5 @@
+id,name.local,name.en,name.slug,code.id,children_count.settlement,geo.lat,geo.lon
+AM10_areni,Areni,Areni,areni,AM10_areni,11,39.721,45.184
+AM10_jermuk,Jermuk,Jermuk,jermuk,AM10_jermuk,3,39.842,45.672
+AM10_yeghegis,Yeghegis,Yeghegis,yeghegis,AM10_yeghegis,16,39.872,45.36
+AM10_yeghegnadzor,Yeghegnadzor,Yeghegnadzor,yeghegnadzor,AM10_yeghegnadzor,5,39.761,45.333

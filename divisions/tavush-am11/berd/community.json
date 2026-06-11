@@ -1,0 +1,47 @@
+{
+  "id": "AM11_berd",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Berd",
+    "en": "Berd",
+    "slug": "berd"
+  },
+  "code": {
+    "id": "AM11_berd",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM11",
+    "level": 1,
+    "name": {
+      "local": "Տավուշ",
+      "en": "Tavush",
+      "slug": "tavush-am11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM11",
+      "level": 1,
+      "name": {
+        "local": "Տավուշ",
+        "en": "Tavush",
+        "slug": "tavush-am11"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 16
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.881",
+    "lon": "45.392"
+  },
+  "metadata": {},
+  "source": {}
+}

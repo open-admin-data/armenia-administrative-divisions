@@ -1,0 +1,1028 @@
+[
+  {
+    "id": "AM11_ijevan_achajur",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Achajur",
+      "en": "Achajur",
+      "slug": "achajur"
+    },
+    "code": {
+      "id": "AM11_ijevan_achajur",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_ijevan",
+      "level": 2,
+      "name": {
+        "local": "Ijevan",
+        "en": "Ijevan",
+        "slug": "ijevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_ijevan",
+        "level": 2,
+        "name": {
+          "local": "Ijevan",
+          "en": "Ijevan",
+          "slug": "ijevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.99",
+      "lon": "45.145"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_ijevan_acharkut",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Acharkut",
+      "en": "Acharkut",
+      "slug": "acharkut"
+    },
+    "code": {
+      "id": "AM11_ijevan_acharkut",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_ijevan",
+      "level": 2,
+      "name": {
+        "local": "Ijevan",
+        "en": "Ijevan",
+        "slug": "ijevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_ijevan",
+        "level": 2,
+        "name": {
+          "local": "Ijevan",
+          "en": "Ijevan",
+          "slug": "ijevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.036",
+      "lon": "45.085"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_ijevan_aknaghbyur",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aknaghbyur",
+      "en": "Aknaghbyur",
+      "slug": "aknaghbyur"
+    },
+    "code": {
+      "id": "AM11_ijevan_aknaghbyur",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_ijevan",
+      "level": 2,
+      "name": {
+        "local": "Ijevan",
+        "en": "Ijevan",
+        "slug": "ijevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_ijevan",
+        "level": 2,
+        "name": {
+          "local": "Ijevan",
+          "en": "Ijevan",
+          "slug": "ijevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.958",
+      "lon": "45.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_ijevan_aygehovit",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aygehovit",
+      "en": "Aygehovit",
+      "slug": "aygehovit"
+    },
+    "code": {
+      "id": "AM11_ijevan_aygehovit",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_ijevan",
+      "level": 2,
+      "name": {
+        "local": "Ijevan",
+        "en": "Ijevan",
+        "slug": "ijevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_ijevan",
+        "level": 2,
+        "name": {
+          "local": "Ijevan",
+          "en": "Ijevan",
+          "slug": "ijevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.974",
+      "lon": "45.252"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_ijevan_azatamut",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Azatamut",
+      "en": "Azatamut",
+      "slug": "azatamut"
+    },
+    "code": {
+      "id": "AM11_ijevan_azatamut",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_ijevan",
+      "level": 2,
+      "name": {
+        "local": "Ijevan",
+        "en": "Ijevan",
+        "slug": "ijevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_ijevan",
+        "level": 2,
+        "name": {
+          "local": "Ijevan",
+          "en": "Ijevan",
+          "slug": "ijevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.976",
+      "lon": "45.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_ijevan_berkaber",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Berkaber",
+      "en": "Berkaber",
+      "slug": "berkaber"
+    },
+    "code": {
+      "id": "AM11_ijevan_berkaber",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_ijevan",
+      "level": 2,
+      "name": {
+        "local": "Ijevan",
+        "en": "Ijevan",
+        "slug": "ijevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_ijevan",
+        "level": 2,
+        "name": {
+          "local": "Ijevan",
+          "en": "Ijevan",
+          "slug": "ijevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.067",
+      "lon": "45.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_ijevan_ditavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Ditavan",
+      "en": "Ditavan",
+      "slug": "ditavan"
+    },
+    "code": {
+      "id": "AM11_ijevan_ditavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_ijevan",
+      "level": 2,
+      "name": {
+        "local": "Ijevan",
+        "en": "Ijevan",
+        "slug": "ijevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_ijevan",
+        "level": 2,
+        "name": {
+          "local": "Ijevan",
+          "en": "Ijevan",
+          "slug": "ijevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.959",
+      "lon": "45.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_ijevan_gandzakar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Gandzakar",
+      "en": "Gandzakar",
+      "slug": "gandzakar"
+    },
+    "code": {
+      "id": "AM11_ijevan_gandzakar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_ijevan",
+      "level": 2,
+      "name": {
+        "local": "Ijevan",
+        "en": "Ijevan",
+        "slug": "ijevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_ijevan",
+        "level": 2,
+        "name": {
+          "local": "Ijevan",
+          "en": "Ijevan",
+          "slug": "ijevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.84",
+      "lon": "45.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_ijevan_getahovit",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Getahovit",
+      "en": "Getahovit",
+      "slug": "getahovit"
+    },
+    "code": {
+      "id": "AM11_ijevan_getahovit",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_ijevan",
+      "level": 2,
+      "name": {
+        "local": "Ijevan",
+        "en": "Ijevan",
+        "slug": "ijevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_ijevan",
+        "level": 2,
+        "name": {
+          "local": "Ijevan",
+          "en": "Ijevan",
+          "slug": "ijevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.896",
+      "lon": "45.131"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_ijevan_kayan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kayan",
+      "en": "Kayan",
+      "slug": "kayan"
+    },
+    "code": {
+      "id": "AM11_ijevan_kayan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_ijevan",
+      "level": 2,
+      "name": {
+        "local": "Ijevan",
+        "en": "Ijevan",
+        "slug": "ijevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_ijevan",
+        "level": 2,
+        "name": {
+          "local": "Ijevan",
+          "en": "Ijevan",
+          "slug": "ijevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.983",
+      "lon": "45.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_ijevan_khashtarak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Khashtarak",
+      "en": "Khashtarak",
+      "slug": "khashtarak"
+    },
+    "code": {
+      "id": "AM11_ijevan_khashtarak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_ijevan",
+      "level": 2,
+      "name": {
+        "local": "Ijevan",
+        "en": "Ijevan",
+        "slug": "ijevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_ijevan",
+        "level": 2,
+        "name": {
+          "local": "Ijevan",
+          "en": "Ijevan",
+          "slug": "ijevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.97",
+      "lon": "45.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_ijevan_kirants",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kirants",
+      "en": "Kirants",
+      "slug": "kirants"
+    },
+    "code": {
+      "id": "AM11_ijevan_kirants",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_ijevan",
+      "level": 2,
+      "name": {
+        "local": "Ijevan",
+        "en": "Ijevan",
+        "slug": "ijevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_ijevan",
+        "level": 2,
+        "name": {
+          "local": "Ijevan",
+          "en": "Ijevan",
+          "slug": "ijevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.047",
+      "lon": "45.098"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_ijevan_lusadzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lusadzor",
+      "en": "Lusadzor",
+      "slug": "lusadzor"
+    },
+    "code": {
+      "id": "AM11_ijevan_lusadzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_ijevan",
+      "level": 2,
+      "name": {
+        "local": "Ijevan",
+        "en": "Ijevan",
+        "slug": "ijevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_ijevan",
+        "level": 2,
+        "name": {
+          "local": "Ijevan",
+          "en": "Ijevan",
+          "slug": "ijevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.933",
+      "lon": "45.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_ijevan_lusahovit",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lusahovit",
+      "en": "Lusahovit",
+      "slug": "lusahovit"
+    },
+    "code": {
+      "id": "AM11_ijevan_lusahovit",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_ijevan",
+      "level": 2,
+      "name": {
+        "local": "Ijevan",
+        "en": "Ijevan",
+        "slug": "ijevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_ijevan",
+        "level": 2,
+        "name": {
+          "local": "Ijevan",
+          "en": "Ijevan",
+          "slug": "ijevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.95",
+      "lon": "45.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_ijevan_sarigyugh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Sarigyugh",
+      "en": "Sarigyugh",
+      "slug": "sarigyugh"
+    },
+    "code": {
+      "id": "AM11_ijevan_sarigyugh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_ijevan",
+      "level": 2,
+      "name": {
+        "local": "Ijevan",
+        "en": "Ijevan",
+        "slug": "ijevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_ijevan",
+        "level": 2,
+        "name": {
+          "local": "Ijevan",
+          "en": "Ijevan",
+          "slug": "ijevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.056",
+      "lon": "45.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_ijevan_sevkar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Sevkar",
+      "en": "Sevkar",
+      "slug": "sevkar"
+    },
+    "code": {
+      "id": "AM11_ijevan_sevkar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_ijevan",
+      "level": 2,
+      "name": {
+        "local": "Ijevan",
+        "en": "Ijevan",
+        "slug": "ijevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_ijevan",
+        "level": 2,
+        "name": {
+          "local": "Ijevan",
+          "en": "Ijevan",
+          "slug": "ijevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.02",
+      "lon": "45.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_ijevan_tsaghkavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tsaghkavan",
+      "en": "Tsaghkavan",
+      "slug": "tsaghkavan"
+    },
+    "code": {
+      "id": "AM11_ijevan_tsaghkavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_ijevan",
+      "level": 2,
+      "name": {
+        "local": "Ijevan",
+        "en": "Ijevan",
+        "slug": "ijevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_ijevan",
+        "level": 2,
+        "name": {
+          "local": "Ijevan",
+          "en": "Ijevan",
+          "slug": "ijevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.034",
+      "lon": "45.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_ijevan_vazashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vazashen",
+      "en": "Vazashen",
+      "slug": "vazashen"
+    },
+    "code": {
+      "id": "AM11_ijevan_vazashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_ijevan",
+      "level": 2,
+      "name": {
+        "local": "Ijevan",
+        "en": "Ijevan",
+        "slug": "ijevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_ijevan",
+        "level": 2,
+        "name": {
+          "local": "Ijevan",
+          "en": "Ijevan",
+          "slug": "ijevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.992",
+      "lon": "45.284"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_ijevan_yenokavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Yenokavan",
+      "en": "Yenokavan",
+      "slug": "yenokavan"
+    },
+    "code": {
+      "id": "AM11_ijevan_yenokavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_ijevan",
+      "level": 2,
+      "name": {
+        "local": "Ijevan",
+        "en": "Ijevan",
+        "slug": "ijevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_ijevan",
+        "level": 2,
+        "name": {
+          "local": "Ijevan",
+          "en": "Ijevan",
+          "slug": "ijevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.914",
+      "lon": "45.099"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

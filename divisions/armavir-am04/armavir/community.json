@@ -1,0 +1,47 @@
+{
+  "id": "AM04_armavir",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Armavir",
+    "en": "Armavir",
+    "slug": "armavir"
+  },
+  "code": {
+    "id": "AM04_armavir",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM04",
+    "level": 1,
+    "name": {
+      "local": "Արմավիր",
+      "en": "Armavir",
+      "slug": "armavir-am04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM04",
+      "level": 1,
+      "name": {
+        "local": "Արմավիր",
+        "en": "Armavir",
+        "slug": "armavir-am04"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.09",
+    "lon": "44.048"
+  },
+  "metadata": {},
+  "source": {}
+}

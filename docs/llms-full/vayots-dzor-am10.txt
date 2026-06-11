@@ -1,0 +1,169 @@
+# Vayots Dzor — Armenia Administrative Divisions
+
+> 4 communitys, 35 settlements
+> Code: AM10
+> Coordinates: 39.753, 45.416
+> Last updated: 2026-06-11. License: CC-BY-4.0.
+
+## Communitys
+
+### Areni
+
+Code: AM10_areni, Coordinates: 39.721, 45.184
+Settlements: 11
+
+#### Agarakadzor
+
+Code: AM10_areni_agarakadzor, Coordinates: 39.736, 45.346
+
+#### Aghavnadzor
+
+Code: AM10_areni_aghavnadzor, Coordinates: 40.584, 44.691
+
+#### Amaghu
+
+Code: AM10_areni_amaghu, Coordinates: 39.753, 45.416
+
+#### Areni
+
+Code: AM10_areni_areni, Coordinates: 39.717, 45.183
+
+#### Arpi
+
+Code: AM10_areni_arpi, Coordinates: 39.739, 45.262
+
+#### Chiva
+
+Code: AM10_areni_chiva, Coordinates: 39.767, 45.141
+
+#### Gnishik
+
+Code: AM10_areni_gnishik, Coordinates: 39.656, 45.3
+
+#### Khachik
+
+Code: AM10_areni_khachik, Coordinates: 39.622, 45.206
+
+#### Mozrov
+
+Code: AM10_areni_mozrov, Coordinates: 39.704, 45.292
+
+#### Rind
+
+Code: AM10_areni_rind, Coordinates: 39.753, 45.416
+
+#### Yelpin
+
+Code: AM10_areni_yelpin, Coordinates: 39.806, 45.11
+
+### Jermuk
+
+Code: AM10_jermuk, Coordinates: 39.842, 45.672
+Settlements: 3
+
+#### Gndevaz
+
+Code: AM10_jermuk_gndevaz, Coordinates: 39.759, 45.618
+
+#### Jermuk
+
+Code: AM10_jermuk_jermuk, Coordinates: 39.842, 45.669
+
+#### Kechut
+
+Code: AM10_jermuk_kechut, Coordinates: 39.799, 45.663
+
+### Yeghegis
+
+Code: AM10_yeghegis, Coordinates: 39.872, 45.36
+Settlements: 16
+
+#### Aghnjadzor
+
+Code: AM10_yeghegis_aghnjadzor, Coordinates: 39.902, 45.248
+
+#### Arates
+
+Code: AM10_yeghegis_arates, Coordinates: 39.753, 45.416
+
+#### Artabuynk
+
+Code: AM10_yeghegis_artabuynk, Coordinates: 39.865, 45.326
+
+#### Getikvank
+
+Code: AM10_yeghegis_getikvank, Coordinates: 39.753, 45.416
+
+#### Goghtanik
+
+Code: AM10_yeghegis_goghtanik, Coordinates: 39.867, 45.472
+
+#### Hermon
+
+Code: AM10_yeghegis_hermon, Coordinates: 39.879, 45.426
+
+#### Horbategh
+
+Code: AM10_yeghegis_horbategh, Coordinates: 39.895, 45.336
+
+#### Hors
+
+Code: AM10_yeghegis_hors, Coordinates: 39.862, 45.23
+
+#### Kalasar
+
+Code: AM10_yeghegis_kalasar, Coordinates: 39.753, 45.416
+
+#### Karaglukh
+
+Code: AM10_yeghegis_karaglukh, Coordinates: 39.896, 45.269
+
+#### Salli
+
+Code: AM10_yeghegis_salli, Coordinates: 39.874, 45.277
+
+#### Sevazhayr
+
+Code: AM10_yeghegis_sevazhayr, Coordinates: 39.753, 45.416
+
+#### Shatin
+
+Code: AM10_yeghegis_shatin, Coordinates: 39.833, 45.302
+
+#### Taratumb
+
+Code: AM10_yeghegis_taratumb, Coordinates: 39.753, 45.416
+
+#### Vardahovit
+
+Code: AM10_yeghegis_vardahovit, Coordinates: 39.899, 45.484
+
+#### Yeghegis
+
+Code: AM10_yeghegis_yeghegis, Coordinates: 39.872, 45.36
+
+### Yeghegnadzor
+
+Code: AM10_yeghegnadzor, Coordinates: 39.761, 45.333
+Settlements: 5
+
+#### Getap
+
+Code: AM10_yeghegnadzor_getap, Coordinates: 40.387, 43.622
+
+#### Gladzor
+
+Code: AM10_yeghegnadzor_gladzor, Coordinates: 39.778, 45.348
+
+#### Malishka
+
+Code: AM10_yeghegnadzor_malishka, Coordinates: 39.737, 45.388
+
+#### Vernashen
+
+Code: AM10_yeghegnadzor_vernashen, Coordinates: 39.794, 45.363
+
+#### Yeghegnadzor
+
+Code: AM10_yeghegnadzor_yeghegnadzor, Coordinates: 39.764, 45.332
+

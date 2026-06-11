@@ -1,0 +1,47 @@
+{
+  "id": "AM09_meghri",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Meghri",
+    "en": "Meghri",
+    "slug": "meghri"
+  },
+  "code": {
+    "id": "AM09_meghri",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM09",
+    "level": 1,
+    "name": {
+      "local": "Սյունիք",
+      "en": "Syunik",
+      "slug": "syunik-am09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM09",
+      "level": 1,
+      "name": {
+        "local": "Սյունիք",
+        "en": "Syunik",
+        "slug": "syunik-am09"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "38.903",
+    "lon": "46.246"
+  },
+  "metadata": {},
+  "source": {}
+}

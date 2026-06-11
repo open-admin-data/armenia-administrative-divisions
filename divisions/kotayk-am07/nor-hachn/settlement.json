@@ -1,0 +1,488 @@
+[
+  {
+    "id": "AM07_nor-hachn_argel",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Argel",
+      "en": "Argel",
+      "slug": "argel"
+    },
+    "code": {
+      "id": "AM07_nor-hachn_argel",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_nor-hachn",
+      "level": 2,
+      "name": {
+        "local": "Nor Hachn",
+        "en": "Nor Hachn",
+        "slug": "nor-hachn"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_nor-hachn",
+        "level": 2,
+        "name": {
+          "local": "Nor Hachn",
+          "en": "Nor Hachn",
+          "slug": "nor-hachn"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.379",
+      "lon": "44.599"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_nor-hachn_getamej",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Getamej",
+      "en": "Getamej",
+      "slug": "getamej"
+    },
+    "code": {
+      "id": "AM07_nor-hachn_getamej",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_nor-hachn",
+      "level": 2,
+      "name": {
+        "local": "Nor Hachn",
+        "en": "Nor Hachn",
+        "slug": "nor-hachn"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_nor-hachn",
+        "level": 2,
+        "name": {
+          "local": "Nor Hachn",
+          "en": "Nor Hachn",
+          "slug": "nor-hachn"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.275",
+      "lon": "44.585"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_nor-hachn_kanakeravan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kanakeravan",
+      "en": "Kanakeravan",
+      "slug": "kanakeravan"
+    },
+    "code": {
+      "id": "AM07_nor-hachn_kanakeravan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_nor-hachn",
+      "level": 2,
+      "name": {
+        "local": "Nor Hachn",
+        "en": "Nor Hachn",
+        "slug": "nor-hachn"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_nor-hachn",
+        "level": 2,
+        "name": {
+          "local": "Nor Hachn",
+          "en": "Nor Hachn",
+          "slug": "nor-hachn"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.406",
+      "lon": "44.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_nor-hachn_karashamb",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Karashamb",
+      "en": "Karashamb",
+      "slug": "karashamb"
+    },
+    "code": {
+      "id": "AM07_nor-hachn_karashamb",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_nor-hachn",
+      "level": 2,
+      "name": {
+        "local": "Nor Hachn",
+        "en": "Nor Hachn",
+        "slug": "nor-hachn"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_nor-hachn",
+        "level": 2,
+        "name": {
+          "local": "Nor Hachn",
+          "en": "Nor Hachn",
+          "slug": "nor-hachn"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.405",
+      "lon": "44.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_nor-hachn_mrgashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Mrgashen",
+      "en": "Mrgashen",
+      "slug": "mrgashen"
+    },
+    "code": {
+      "id": "AM07_nor-hachn_mrgashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_nor-hachn",
+      "level": 2,
+      "name": {
+        "local": "Nor Hachn",
+        "en": "Nor Hachn",
+        "slug": "nor-hachn"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_nor-hachn",
+        "level": 2,
+        "name": {
+          "local": "Nor Hachn",
+          "en": "Nor Hachn",
+          "slug": "nor-hachn"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.285",
+      "lon": "44.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_nor-hachn_nor-artamet",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nor Artamet",
+      "en": "Nor Artamet",
+      "slug": "nor-artamet"
+    },
+    "code": {
+      "id": "AM07_nor-hachn_nor-artamet",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_nor-hachn",
+      "level": 2,
+      "name": {
+        "local": "Nor Hachn",
+        "en": "Nor Hachn",
+        "slug": "nor-hachn"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_nor-hachn",
+        "level": 2,
+        "name": {
+          "local": "Nor Hachn",
+          "en": "Nor Hachn",
+          "slug": "nor-hachn"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.299",
+      "lon": "44.554"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_nor-hachn_nor-geghi",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nor Geghi",
+      "en": "Nor Geghi",
+      "slug": "nor-geghi"
+    },
+    "code": {
+      "id": "AM07_nor-hachn_nor-geghi",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_nor-hachn",
+      "level": 2,
+      "name": {
+        "local": "Nor Hachn",
+        "en": "Nor Hachn",
+        "slug": "nor-hachn"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_nor-hachn",
+        "level": 2,
+        "name": {
+          "local": "Nor Hachn",
+          "en": "Nor Hachn",
+          "slug": "nor-hachn"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.321",
+      "lon": "44.58"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_nor-hachn_nor-hachn",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nor Hachn",
+      "en": "Nor Hachn",
+      "slug": "nor-hachn"
+    },
+    "code": {
+      "id": "AM07_nor-hachn_nor-hachn",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_nor-hachn",
+      "level": 2,
+      "name": {
+        "local": "Nor Hachn",
+        "en": "Nor Hachn",
+        "slug": "nor-hachn"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_nor-hachn",
+        "level": 2,
+        "name": {
+          "local": "Nor Hachn",
+          "en": "Nor Hachn",
+          "slug": "nor-hachn"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.302",
+      "lon": "44.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_nor-hachn_teghenik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Teghenik",
+      "en": "Teghenik",
+      "slug": "teghenik"
+    },
+    "code": {
+      "id": "AM07_nor-hachn_teghenik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_nor-hachn",
+      "level": 2,
+      "name": {
+        "local": "Nor Hachn",
+        "en": "Nor Hachn",
+        "slug": "nor-hachn"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_nor-hachn",
+        "level": 2,
+        "name": {
+          "local": "Nor Hachn",
+          "en": "Nor Hachn",
+          "slug": "nor-hachn"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.424",
+      "lon": "44.576"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,650 @@
+[
+  {
+    "id": "AM06_tashir_blagodarnoye",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Blagodarnoye",
+      "en": "Blagodarnoye",
+      "slug": "blagodarnoye"
+    },
+    "code": {
+      "id": "AM06_tashir_blagodarnoye",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_tashir",
+      "level": 2,
+      "name": {
+        "local": "Tashir",
+        "en": "Tashir",
+        "slug": "tashir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_tashir",
+        "level": 2,
+        "name": {
+          "local": "Tashir",
+          "en": "Tashir",
+          "slug": "tashir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.083",
+      "lon": "44.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_tashir_dashtadem",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Dashtadem",
+      "en": "Dashtadem",
+      "slug": "dashtadem"
+    },
+    "code": {
+      "id": "AM06_tashir_dashtadem",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_tashir",
+      "level": 2,
+      "name": {
+        "local": "Tashir",
+        "en": "Tashir",
+        "slug": "tashir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_tashir",
+        "level": 2,
+        "name": {
+          "local": "Tashir",
+          "en": "Tashir",
+          "slug": "tashir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.137",
+      "lon": "44.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_tashir_getavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Getavan",
+      "en": "Getavan",
+      "slug": "getavan"
+    },
+    "code": {
+      "id": "AM06_tashir_getavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_tashir",
+      "level": 2,
+      "name": {
+        "local": "Tashir",
+        "en": "Tashir",
+        "slug": "tashir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_tashir",
+        "level": 2,
+        "name": {
+          "local": "Tashir",
+          "en": "Tashir",
+          "slug": "tashir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.05",
+      "lon": "44.333"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_tashir_katnarat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Katnarat",
+      "en": "Katnarat",
+      "slug": "katnarat"
+    },
+    "code": {
+      "id": "AM06_tashir_katnarat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_tashir",
+      "level": 2,
+      "name": {
+        "local": "Tashir",
+        "en": "Tashir",
+        "slug": "tashir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_tashir",
+        "level": 2,
+        "name": {
+          "local": "Tashir",
+          "en": "Tashir",
+          "slug": "tashir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.96",
+      "lon": "44.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_tashir_kruglaya-shishka",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kruglaya shishka",
+      "en": "Kruglaya shishka",
+      "slug": "kruglaya-shishka"
+    },
+    "code": {
+      "id": "AM06_tashir_kruglaya-shishka",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_tashir",
+      "level": 2,
+      "name": {
+        "local": "Tashir",
+        "en": "Tashir",
+        "slug": "tashir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_tashir",
+        "level": 2,
+        "name": {
+          "local": "Tashir",
+          "en": "Tashir",
+          "slug": "tashir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.144",
+      "lon": "44.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_tashir_lernahovit",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lernahovit",
+      "en": "Lernahovit",
+      "slug": "lernahovit"
+    },
+    "code": {
+      "id": "AM06_tashir_lernahovit",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_tashir",
+      "level": 2,
+      "name": {
+        "local": "Tashir",
+        "en": "Tashir",
+        "slug": "tashir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_tashir",
+        "level": 2,
+        "name": {
+          "local": "Tashir",
+          "en": "Tashir",
+          "slug": "tashir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.96",
+      "lon": "44.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_tashir_medovka",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Medovka",
+      "en": "Medovka",
+      "slug": "medovka"
+    },
+    "code": {
+      "id": "AM06_tashir_medovka",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_tashir",
+      "level": 2,
+      "name": {
+        "local": "Tashir",
+        "en": "Tashir",
+        "slug": "tashir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_tashir",
+        "level": 2,
+        "name": {
+          "local": "Tashir",
+          "en": "Tashir",
+          "slug": "tashir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.123",
+      "lon": "44.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_tashir_meghvahovit",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Meghvahovit",
+      "en": "Meghvahovit",
+      "slug": "meghvahovit"
+    },
+    "code": {
+      "id": "AM06_tashir_meghvahovit",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_tashir",
+      "level": 2,
+      "name": {
+        "local": "Tashir",
+        "en": "Tashir",
+        "slug": "tashir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_tashir",
+        "level": 2,
+        "name": {
+          "local": "Tashir",
+          "en": "Tashir",
+          "slug": "tashir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.117",
+      "lon": "44.154"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_tashir_noramut",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Noramut",
+      "en": "Noramut",
+      "slug": "noramut"
+    },
+    "code": {
+      "id": "AM06_tashir_noramut",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_tashir",
+      "level": 2,
+      "name": {
+        "local": "Tashir",
+        "en": "Tashir",
+        "slug": "tashir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_tashir",
+        "level": 2,
+        "name": {
+          "local": "Tashir",
+          "en": "Tashir",
+          "slug": "tashir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.11",
+      "lon": "44.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_tashir_novoseltsovo",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Novoseltsovo",
+      "en": "Novoseltsovo",
+      "slug": "novoseltsovo"
+    },
+    "code": {
+      "id": "AM06_tashir_novoseltsovo",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_tashir",
+      "level": 2,
+      "name": {
+        "local": "Tashir",
+        "en": "Tashir",
+        "slug": "tashir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_tashir",
+        "level": 2,
+        "name": {
+          "local": "Tashir",
+          "en": "Tashir",
+          "slug": "tashir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.067",
+      "lon": "44.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_tashir_saratovka",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Saratovka",
+      "en": "Saratovka",
+      "slug": "saratovka"
+    },
+    "code": {
+      "id": "AM06_tashir_saratovka",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_tashir",
+      "level": 2,
+      "name": {
+        "local": "Tashir",
+        "en": "Tashir",
+        "slug": "tashir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_tashir",
+        "level": 2,
+        "name": {
+          "local": "Tashir",
+          "en": "Tashir",
+          "slug": "tashir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.078",
+      "lon": "44.316"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_tashir_tashir",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tashir",
+      "en": "Tashir",
+      "slug": "tashir"
+    },
+    "code": {
+      "id": "AM06_tashir_tashir",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_tashir",
+      "level": 2,
+      "name": {
+        "local": "Tashir",
+        "en": "Tashir",
+        "slug": "tashir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_tashir",
+        "level": 2,
+        "name": {
+          "local": "Tashir",
+          "en": "Tashir",
+          "slug": "tashir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.121",
+      "lon": "44.285"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

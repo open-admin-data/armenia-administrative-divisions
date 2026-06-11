@@ -1,0 +1,47 @@
+{
+  "id": "AM02_aparan",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Aparan",
+    "en": "Aparan",
+    "slug": "aparan"
+  },
+  "code": {
+    "id": "AM02_aparan",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM02",
+    "level": 1,
+    "name": {
+      "local": "Արագածոտն",
+      "en": "Aragatsotn",
+      "slug": "aragatsotn-am02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM02",
+      "level": 1,
+      "name": {
+        "local": "Արագածոտն",
+        "en": "Aragatsotn",
+        "slug": "aragatsotn-am02"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 21
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.589",
+    "lon": "44.357"
+  },
+  "metadata": {},
+  "source": {}
+}

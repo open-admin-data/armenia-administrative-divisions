@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "AM02_aparan_apnagyugh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Apnagyugh",
+      "en": "Apnagyugh",
+      "slug": "apnagyugh"
+    },
+    "code": {
+      "id": "AM02_aparan_apnagyugh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_aparan",
+      "level": 2,
+      "name": {
+        "local": "Aparan",
+        "en": "Aparan",
+        "slug": "aparan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_aparan",
+        "level": 2,
+        "name": {
+          "local": "Aparan",
+          "en": "Aparan",
+          "slug": "aparan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.439",
+      "lon": "44.396"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_aparan_aragats",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aragats",
+      "en": "Aragats",
+      "slug": "aragats"
+    },
+    "code": {
+      "id": "AM02_aparan_aragats",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_aparan",
+      "level": 2,
+      "name": {
+        "local": "Aparan",
+        "en": "Aparan",
+        "slug": "aparan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_aparan",
+        "level": 2,
+        "name": {
+          "local": "Aparan",
+          "en": "Aparan",
+          "slug": "aparan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.218",
+      "lon": "44.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_aparan_arayi",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Arayi",
+      "en": "Arayi",
+      "slug": "arayi"
+    },
+    "code": {
+      "id": "AM02_aparan_arayi",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_aparan",
+      "level": 2,
+      "name": {
+        "local": "Aparan",
+        "en": "Aparan",
+        "slug": "aparan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_aparan",
+        "level": 2,
+        "name": {
+          "local": "Aparan",
+          "en": "Aparan",
+          "slug": "aparan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.457",
+      "lon": "44.374"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_aparan_chknagh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Chknagh",
+      "en": "Chknagh",
+      "slug": "chknagh"
+    },
+    "code": {
+      "id": "AM02_aparan_chknagh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_aparan",
+      "level": 2,
+      "name": {
+        "local": "Aparan",
+        "en": "Aparan",
+        "slug": "aparan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_aparan",
+        "level": 2,
+        "name": {
+          "local": "Aparan",
+          "en": "Aparan",
+          "slug": "aparan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.584",
+      "lon": "44.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_aparan_dzoraglukh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Dzoraglukh",
+      "en": "Dzoraglukh",
+      "slug": "dzoraglukh"
+    },
+    "code": {
+      "id": "AM02_aparan_dzoraglukh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_aparan",
+      "level": 2,
+      "name": {
+        "local": "Aparan",
+        "en": "Aparan",
+        "slug": "aparan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_aparan",
+        "level": 2,
+        "name": {
+          "local": "Aparan",
+          "en": "Aparan",
+          "slug": "aparan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.58",
+      "lon": "44.485"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_aparan_hartavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hartavan",
+      "en": "Hartavan",
+      "slug": "hartavan"
+    },
+    "code": {
+      "id": "AM02_aparan_hartavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_aparan",
+      "level": 2,
+      "name": {
+        "local": "Aparan",
+        "en": "Aparan",
+        "slug": "aparan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_aparan",
+        "level": 2,
+        "name": {
+          "local": "Aparan",
+          "en": "Aparan",
+          "slug": "aparan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.478",
+      "lon": "44.401"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_aparan_jrambar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Jrambar",
+      "en": "Jrambar",
+      "slug": "jrambar"
+    },
+    "code": {
+      "id": "AM02_aparan_jrambar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_aparan",
+      "level": 2,
+      "name": {
+        "local": "Aparan",
+        "en": "Aparan",
+        "slug": "aparan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_aparan",
+        "level": 2,
+        "name": {
+          "local": "Aparan",
+          "en": "Aparan",
+          "slug": "aparan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.482",
+      "lon": "44.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_aparan_kayk",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kayk",
+      "en": "Kayk",
+      "slug": "kayk"
+    },
+    "code": {
+      "id": "AM02_aparan_kayk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_aparan",
+      "level": 2,
+      "name": {
+        "local": "Aparan",
+        "en": "Aparan",
+        "slug": "aparan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_aparan",
+        "level": 2,
+        "name": {
+          "local": "Aparan",
+          "en": "Aparan",
+          "slug": "aparan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.582",
+      "lon": "44.375"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_aparan_kuchak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kuchak",
+      "en": "Kuchak",
+      "slug": "kuchak"
+    },
+    "code": {
+      "id": "AM02_aparan_kuchak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_aparan",
+      "level": 2,
+      "name": {
+        "local": "Aparan",
+        "en": "Aparan",
+        "slug": "aparan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_aparan",
+        "level": 2,
+        "name": {
+          "local": "Aparan",
+          "en": "Aparan",
+          "slug": "aparan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.525",
+      "lon": "44.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_aparan_lusagyugh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lusagyugh",
+      "en": "Lusagyugh",
+      "slug": "lusagyugh"
+    },
+    "code": {
+      "id": "AM02_aparan_lusagyugh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_aparan",
+      "level": 2,
+      "name": {
+        "local": "Aparan",
+        "en": "Aparan",
+        "slug": "aparan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_aparan",
+        "level": 2,
+        "name": {
+          "local": "Aparan",
+          "en": "Aparan",
+          "slug": "aparan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.609",
+      "lon": "44.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_aparan_melikgyugh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Melikgyugh",
+      "en": "Melikgyugh",
+      "slug": "melikgyugh"
+    },
+    "code": {
+      "id": "AM02_aparan_melikgyugh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_aparan",
+      "level": 2,
+      "name": {
+        "local": "Aparan",
+        "en": "Aparan",
+        "slug": "aparan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_aparan",
+        "level": 2,
+        "name": {
+          "local": "Aparan",
+          "en": "Aparan",
+          "slug": "aparan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.669",
+      "lon": "44.358"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_aparan_nigavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nigavan",
+      "en": "Nigavan",
+      "slug": "nigavan"
+    },
+    "code": {
+      "id": "AM02_aparan_nigavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_aparan",
+      "level": 2,
+      "name": {
+        "local": "Aparan",
+        "en": "Aparan",
+        "slug": "aparan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_aparan",
+        "level": 2,
+        "name": {
+          "local": "Aparan",
+          "en": "Aparan",
+          "slug": "aparan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.622",
+      "lon": "44.299"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_aparan_saralanj",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Saralanj",
+      "en": "Saralanj",
+      "slug": "saralanj"
+    },
+    "code": {
+      "id": "AM02_aparan_saralanj",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_aparan",
+      "level": 2,
+      "name": {
+        "local": "Aparan",
+        "en": "Aparan",
+        "slug": "aparan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_aparan",
+        "level": 2,
+        "name": {
+          "local": "Aparan",
+          "en": "Aparan",
+          "slug": "aparan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.603",
+      "lon": "44.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_aparan_shenavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shenavan",
+      "en": "Shenavan",
+      "slug": "shenavan"
+    },
+    "code": {
+      "id": "AM02_aparan_shenavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_aparan",
+      "level": 2,
+      "name": {
+        "local": "Aparan",
+        "en": "Aparan",
+        "slug": "aparan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_aparan",
+        "level": 2,
+        "name": {
+          "local": "Aparan",
+          "en": "Aparan",
+          "slug": "aparan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.867",
+      "lon": "44.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_aparan_shoghakn",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shoghakn",
+      "en": "Shoghakn",
+      "slug": "shoghakn"
+    },
+    "code": {
+      "id": "AM02_aparan_shoghakn",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_aparan",
+      "level": 2,
+      "name": {
+        "local": "Aparan",
+        "en": "Aparan",
+        "slug": "aparan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_aparan",
+        "level": 2,
+        "name": {
+          "local": "Aparan",
+          "en": "Aparan",
+          "slug": "aparan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.469",
+      "lon": "44.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_aparan_tsaghkashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tsaghkashen",
+      "en": "Tsaghkashen",
+      "slug": "tsaghkashen"
+    },
+    "code": {
+      "id": "AM02_aparan_tsaghkashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_aparan",
+      "level": 2,
+      "name": {
+        "local": "Aparan",
+        "en": "Aparan",
+        "slug": "aparan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_aparan",
+        "level": 2,
+        "name": {
+          "local": "Aparan",
+          "en": "Aparan",
+          "slug": "aparan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.305",
+      "lon": "45.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_aparan_ttujur",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Ttujur",
+      "en": "Ttujur",
+      "slug": "ttujur"
+    },
+    "code": {
+      "id": "AM02_aparan_ttujur",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_aparan",
+      "level": 2,
+      "name": {
+        "local": "Aparan",
+        "en": "Aparan",
+        "slug": "aparan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_aparan",
+        "level": 2,
+        "name": {
+          "local": "Aparan",
+          "en": "Aparan",
+          "slug": "aparan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.575",
+      "lon": "44.455"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_aparan_vardenis",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vardenis",
+      "en": "Vardenis",
+      "slug": "vardenis"
+    },
+    "code": {
+      "id": "AM02_aparan_vardenis",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_aparan",
+      "level": 2,
+      "name": {
+        "local": "Aparan",
+        "en": "Aparan",
+        "slug": "aparan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_aparan",
+        "level": 2,
+        "name": {
+          "local": "Aparan",
+          "en": "Aparan",
+          "slug": "aparan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.572",
+      "lon": "44.403"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_aparan_vardenut",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vardenut",
+      "en": "Vardenut",
+      "slug": "vardenut"
+    },
+    "code": {
+      "id": "AM02_aparan_vardenut",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_aparan",
+      "level": 2,
+      "name": {
+        "local": "Aparan",
+        "en": "Aparan",
+        "slug": "aparan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_aparan",
+        "level": 2,
+        "name": {
+          "local": "Aparan",
+          "en": "Aparan",
+          "slug": "aparan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.471",
+      "lon": "44.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_aparan_yeghipatrush",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Yeghipatrush",
+      "en": "Yeghipatrush",
+      "slug": "yeghipatrush"
+    },
+    "code": {
+      "id": "AM02_aparan_yeghipatrush",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_aparan",
+      "level": 2,
+      "name": {
+        "local": "Aparan",
+        "en": "Aparan",
+        "slug": "aparan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_aparan",
+        "level": 2,
+        "name": {
+          "local": "Aparan",
+          "en": "Aparan",
+          "slug": "aparan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.539",
+      "lon": "44.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_aparan_yernjatap",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Yernjatap",
+      "en": "Yernjatap",
+      "slug": "yernjatap"
+    },
+    "code": {
+      "id": "AM02_aparan_yernjatap",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_aparan",
+      "level": 2,
+      "name": {
+        "local": "Aparan",
+        "en": "Aparan",
+        "slug": "aparan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_aparan",
+        "level": 2,
+        "name": {
+          "local": "Aparan",
+          "en": "Aparan",
+          "slug": "aparan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.453",
+      "lon": "44.464"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

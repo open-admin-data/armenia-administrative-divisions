@@ -1,0 +1,542 @@
+[
+  {
+    "id": "AM07_abovyan_aramus",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aramus",
+      "en": "Aramus",
+      "slug": "aramus"
+    },
+    "code": {
+      "id": "AM07_abovyan_aramus",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_abovyan",
+      "level": 2,
+      "name": {
+        "local": "Abovyan",
+        "en": "Abovyan",
+        "slug": "abovyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_abovyan",
+        "level": 2,
+        "name": {
+          "local": "Abovyan",
+          "en": "Abovyan",
+          "slug": "abovyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.251",
+      "lon": "44.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_abovyan_arinj",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Arinj",
+      "en": "Arinj",
+      "slug": "arinj"
+    },
+    "code": {
+      "id": "AM07_abovyan_arinj",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_abovyan",
+      "level": 2,
+      "name": {
+        "local": "Abovyan",
+        "en": "Abovyan",
+        "slug": "abovyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_abovyan",
+        "level": 2,
+        "name": {
+          "local": "Abovyan",
+          "en": "Abovyan",
+          "slug": "abovyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.406",
+      "lon": "44.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_abovyan_balahovit",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Balahovit",
+      "en": "Balahovit",
+      "slug": "balahovit"
+    },
+    "code": {
+      "id": "AM07_abovyan_balahovit",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_abovyan",
+      "level": 2,
+      "name": {
+        "local": "Abovyan",
+        "en": "Abovyan",
+        "slug": "abovyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_abovyan",
+        "level": 2,
+        "name": {
+          "local": "Abovyan",
+          "en": "Abovyan",
+          "slug": "abovyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.254",
+      "lon": "44.604"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_abovyan_geghashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Geghashen",
+      "en": "Geghashen",
+      "slug": "geghashen"
+    },
+    "code": {
+      "id": "AM07_abovyan_geghashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_abovyan",
+      "level": 2,
+      "name": {
+        "local": "Abovyan",
+        "en": "Abovyan",
+        "slug": "abovyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_abovyan",
+        "level": 2,
+        "name": {
+          "local": "Abovyan",
+          "en": "Abovyan",
+          "slug": "abovyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.234",
+      "lon": "44.727"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_abovyan_getargel",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Getargel",
+      "en": "Getargel",
+      "slug": "getargel"
+    },
+    "code": {
+      "id": "AM07_abovyan_getargel",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_abovyan",
+      "level": 2,
+      "name": {
+        "local": "Abovyan",
+        "en": "Abovyan",
+        "slug": "abovyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_abovyan",
+        "level": 2,
+        "name": {
+          "local": "Abovyan",
+          "en": "Abovyan",
+          "slug": "abovyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.242",
+      "lon": "44.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_abovyan_kamaris",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kamaris",
+      "en": "Kamaris",
+      "slug": "kamaris"
+    },
+    "code": {
+      "id": "AM07_abovyan_kamaris",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_abovyan",
+      "level": 2,
+      "name": {
+        "local": "Abovyan",
+        "en": "Abovyan",
+        "slug": "abovyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_abovyan",
+        "level": 2,
+        "name": {
+          "local": "Abovyan",
+          "en": "Abovyan",
+          "slug": "abovyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.236",
+      "lon": "44.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_abovyan_katnaghbyur",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Katnaghbyur",
+      "en": "Katnaghbyur",
+      "slug": "katnaghbyur"
+    },
+    "code": {
+      "id": "AM07_abovyan_katnaghbyur",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_abovyan",
+      "level": 2,
+      "name": {
+        "local": "Abovyan",
+        "en": "Abovyan",
+        "slug": "abovyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_abovyan",
+        "level": 2,
+        "name": {
+          "local": "Abovyan",
+          "en": "Abovyan",
+          "slug": "abovyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.256",
+      "lon": "44.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_abovyan_mayakovski",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Mayakovski",
+      "en": "Mayakovski",
+      "slug": "mayakovski"
+    },
+    "code": {
+      "id": "AM07_abovyan_mayakovski",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_abovyan",
+      "level": 2,
+      "name": {
+        "local": "Abovyan",
+        "en": "Abovyan",
+        "slug": "abovyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_abovyan",
+        "level": 2,
+        "name": {
+          "local": "Abovyan",
+          "en": "Abovyan",
+          "slug": "abovyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.252",
+      "lon": "44.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_abovyan_ptghni",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Ptghni",
+      "en": "Ptghni",
+      "slug": "ptghni"
+    },
+    "code": {
+      "id": "AM07_abovyan_ptghni",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_abovyan",
+      "level": 2,
+      "name": {
+        "local": "Abovyan",
+        "en": "Abovyan",
+        "slug": "abovyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_abovyan",
+        "level": 2,
+        "name": {
+          "local": "Abovyan",
+          "en": "Abovyan",
+          "slug": "abovyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.257",
+      "lon": "44.585"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_abovyan_verin-ptghni",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Verin Ptghni",
+      "en": "Verin Ptghni",
+      "slug": "verin-ptghni"
+    },
+    "code": {
+      "id": "AM07_abovyan_verin-ptghni",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_abovyan",
+      "level": 2,
+      "name": {
+        "local": "Abovyan",
+        "en": "Abovyan",
+        "slug": "abovyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_abovyan",
+        "level": 2,
+        "name": {
+          "local": "Abovyan",
+          "en": "Abovyan",
+          "slug": "abovyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.27",
+      "lon": "44.601"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

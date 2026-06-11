@@ -1,0 +1,47 @@
+{
+  "id": "AM02_arevut",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Arevut",
+    "en": "Arevut",
+    "slug": "arevut"
+  },
+  "code": {
+    "id": "AM02_arevut",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM02",
+    "level": 1,
+    "name": {
+      "local": "Արագածոտն",
+      "en": "Aragatsotn",
+      "slug": "aragatsotn-am02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM02",
+      "level": 1,
+      "name": {
+        "local": "Արագածոտն",
+        "en": "Aragatsotn",
+        "slug": "aragatsotn-am02"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.364",
+    "lon": "43.809"
+  },
+  "metadata": {},
+  "source": {}
+}

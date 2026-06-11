@@ -1,0 +1,434 @@
+[
+  {
+    "id": "AM09_tatev_halidzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Halidzor",
+      "en": "Halidzor",
+      "slug": "halidzor"
+    },
+    "code": {
+      "id": "AM09_tatev_halidzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_tatev",
+      "level": 2,
+      "name": {
+        "local": "Tatev",
+        "en": "Tatev",
+        "slug": "tatev"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_tatev",
+        "level": 2,
+        "name": {
+          "local": "Tatev",
+          "en": "Tatev",
+          "slug": "tatev"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.41",
+      "lon": "46.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_tatev_harzhis",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Harzhis",
+      "en": "Harzhis",
+      "slug": "harzhis"
+    },
+    "code": {
+      "id": "AM09_tatev_harzhis",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_tatev",
+      "level": 2,
+      "name": {
+        "local": "Tatev",
+        "en": "Tatev",
+        "slug": "tatev"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_tatev",
+        "level": 2,
+        "name": {
+          "local": "Tatev",
+          "en": "Tatev",
+          "slug": "tatev"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.433",
+      "lon": "46.222"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_tatev_kashuni",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kashuni",
+      "en": "Kashuni",
+      "slug": "kashuni"
+    },
+    "code": {
+      "id": "AM09_tatev_kashuni",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_tatev",
+      "level": 2,
+      "name": {
+        "local": "Tatev",
+        "en": "Tatev",
+        "slug": "tatev"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_tatev",
+        "level": 2,
+        "name": {
+          "local": "Tatev",
+          "en": "Tatev",
+          "slug": "tatev"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.347",
+      "lon": "46.275"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_tatev_khot",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Khot",
+      "en": "Khot",
+      "slug": "khot"
+    },
+    "code": {
+      "id": "AM09_tatev_khot",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_tatev",
+      "level": 2,
+      "name": {
+        "local": "Tatev",
+        "en": "Tatev",
+        "slug": "tatev"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_tatev",
+        "level": 2,
+        "name": {
+          "local": "Tatev",
+          "en": "Tatev",
+          "slug": "tatev"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.44",
+      "lon": "46.336"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_tatev_shinuhayr",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shinuhayr",
+      "en": "Shinuhayr",
+      "slug": "shinuhayr"
+    },
+    "code": {
+      "id": "AM09_tatev_shinuhayr",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_tatev",
+      "level": 2,
+      "name": {
+        "local": "Tatev",
+        "en": "Tatev",
+        "slug": "tatev"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_tatev",
+        "level": 2,
+        "name": {
+          "local": "Tatev",
+          "en": "Tatev",
+          "slug": "tatev"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.434",
+      "lon": "46.316"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_tatev_svarants",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Svarants",
+      "en": "Svarants",
+      "slug": "svarants"
+    },
+    "code": {
+      "id": "AM09_tatev_svarants",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_tatev",
+      "level": 2,
+      "name": {
+        "local": "Tatev",
+        "en": "Tatev",
+        "slug": "tatev"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_tatev",
+        "level": 2,
+        "name": {
+          "local": "Tatev",
+          "en": "Tatev",
+          "slug": "tatev"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.361",
+      "lon": "46.21"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_tatev_tandzatap",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tandzatap",
+      "en": "Tandzatap",
+      "slug": "tandzatap"
+    },
+    "code": {
+      "id": "AM09_tatev_tandzatap",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_tatev",
+      "level": 2,
+      "name": {
+        "local": "Tatev",
+        "en": "Tatev",
+        "slug": "tatev"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_tatev",
+        "level": 2,
+        "name": {
+          "local": "Tatev",
+          "en": "Tatev",
+          "slug": "tatev"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.361",
+      "lon": "46.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_tatev_tatev",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tatev",
+      "en": "Tatev",
+      "slug": "tatev"
+    },
+    "code": {
+      "id": "AM09_tatev_tatev",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_tatev",
+      "level": 2,
+      "name": {
+        "local": "Tatev",
+        "en": "Tatev",
+        "slug": "tatev"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_tatev",
+        "level": 2,
+        "name": {
+          "local": "Tatev",
+          "en": "Tatev",
+          "slug": "tatev"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.382",
+      "lon": "46.24"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

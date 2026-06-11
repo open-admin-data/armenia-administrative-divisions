@@ -1,0 +1,483 @@
+# Syunik — Armenia Administrative Divisions
+
+> 6 communitys, 111 settlements
+> Code: AM09
+> Coordinates: 39.353, 46.151
+> Last updated: 2026-06-11. License: CC-BY-4.0.
+
+## Communitys
+
+### Goris
+
+Code: AM09_goris, Coordinates: 39.508, 46.339
+Settlements: 12
+
+#### Aghbulagh
+
+Code: AM09_goris_aghbulagh, Coordinates: 39.353, 46.151
+
+#### Akner
+
+Code: AM09_goris_akner, Coordinates: 39.507, 46.309
+
+#### Bardzravan
+
+Code: AM09_goris_bardzravan, Coordinates: 39.398, 46.33
+
+#### Dzorak
+
+Code: AM09_goris_dzorak, Coordinates: 39.353, 46.151
+
+#### Hartashen
+
+Code: AM09_goris_hartashen, Coordinates: 41.009, 43.923
+
+#### Karahunj
+
+Code: AM09_goris_karahunj, Coordinates: 39.479, 46.359
+
+#### Khndzoresk
+
+Code: AM09_goris_khndzoresk, Coordinates: 39.512, 46.434
+
+#### Nerkin Khndzoresk
+
+Code: AM09_goris_nerkin-khndzoresk, Coordinates: 39.353, 46.151
+
+#### Shurnukh
+
+Code: AM09_goris_shurnukh, Coordinates: 39.353, 46.151
+
+#### Vanand
+
+Code: AM09_goris_vanand, Coordinates: 40.133, 43.817
+
+#### Verishen
+
+Code: AM09_goris_verishen, Coordinates: 39.536, 46.312
+
+#### Vorotan
+
+Code: AM09_goris_vorotan, Coordinates: 39.489, 46.141
+
+### Kapan
+
+Code: AM09_kapan, Coordinates: 39.201, 46.415
+Settlements: 38
+
+#### Achanan
+
+Code: AM09_kapan_achanan, Coordinates: 39.235, 46.431
+
+#### Agarak
+
+Code: AM09_kapan_agarak, Coordinates: 39.204, 46.547
+
+#### Aghvani
+
+Code: AM09_kapan_aghvani, Coordinates: 39.355, 46.303
+
+#### Antarashat
+
+Code: AM09_kapan_antarashat, Coordinates: 39.353, 46.151
+
+#### Arajadzor
+
+Code: AM09_kapan_arajadzor, Coordinates: 39.353, 46.151
+
+#### Artsvanik
+
+Code: AM09_kapan_artsvanik, Coordinates: 39.262, 46.474
+
+#### Bargushat
+
+Code: AM09_kapan_bargushat, Coordinates: 39.353, 46.151
+
+#### Chakaten
+
+Code: AM09_kapan_chakaten, Coordinates: 39.144, 46.44
+
+#### Chapni
+
+Code: AM09_kapan_chapni, Coordinates: 39.267, 46.458
+
+#### Davit Bek
+
+Code: AM09_kapan_davit-bek, Coordinates: 39.353, 46.151
+
+#### Ditsmayri
+
+Code: AM09_kapan_ditsmayri, Coordinates: 39.205, 46.481
+
+#### Dzorastan
+
+Code: AM09_kapan_dzorastan, Coordinates: 39.269, 46.356
+
+#### Erkenants [hy]
+
+Code: AM09_kapan_erkenants-hy, Coordinates: 39.353, 46.151
+
+#### Geghanush
+
+Code: AM09_kapan_geghanush, Coordinates: 39.169, 46.417
+
+#### Gomaran
+
+Code: AM09_kapan_gomaran, Coordinates: 39.182, 46.414
+
+#### Kaghnut
+
+Code: AM09_kapan_kaghnut, Coordinates: 39.274, 46.506
+
+#### Khdrants
+
+Code: AM09_kapan_khdrants, Coordinates: 39.224, 46.529
+
+#### Khordzor
+
+Code: AM09_kapan_khordzor, Coordinates: 39.201, 46.371
+
+#### Nerkin Hand
+
+Code: AM09_kapan_nerkin-hand, Coordinates: 39.353, 46.151
+
+#### Nerkin Khotanan
+
+Code: AM09_kapan_nerkin-khotanan, Coordinates: 39.353, 46.151
+
+#### Norashenik
+
+Code: AM09_kapan_norashenik, Coordinates: 39.267, 46.391
+
+#### Okhtar
+
+Code: AM09_kapan_okhtar, Coordinates: 39.28, 46.362
+
+#### Sevakar
+
+Code: AM09_kapan_sevakar, Coordinates: 39.27, 46.446
+
+#### Shikahogh
+
+Code: AM09_kapan_shikahogh, Coordinates: 39.095, 46.474
+
+#### Shishkert
+
+Code: AM09_kapan_shishkert, Coordinates: 39.071, 46.351
+
+#### Shrvenants
+
+Code: AM09_kapan_shrvenants, Coordinates: 39.283, 46.391
+
+#### Srashen
+
+Code: AM09_kapan_srashen, Coordinates: 39.079, 46.494
+
+#### Syunik
+
+Code: AM09_kapan_syunik, Coordinates: 39.204, 46.468
+
+#### Sznak
+
+Code: AM09_kapan_sznak, Coordinates: 39.353, 46.151
+
+#### Tandzaver
+
+Code: AM09_kapan_tandzaver, Coordinates: 39.35, 46.328
+
+#### Tavrus
+
+Code: AM09_kapan_tavrus, Coordinates: 39.296, 46.36
+
+#### Tsav
+
+Code: AM09_kapan_tsav, Coordinates: 39.052, 46.458
+
+#### Uzhanis
+
+Code: AM09_kapan_uzhanis, Coordinates: 39.236, 46.542
+
+#### Vanek
+
+Code: AM09_kapan_vanek, Coordinates: 39.283, 46.35
+
+#### Vardavank
+
+Code: AM09_kapan_vardavank, Coordinates: 39.233, 46.5
+
+#### Verin Khotanan
+
+Code: AM09_kapan_verin-khotanan, Coordinates: 39.311, 46.377
+
+#### Yegheg
+
+Code: AM09_kapan_yegheg, Coordinates: 39.299, 46.421
+
+#### Yeghvard
+
+Code: AM09_kapan_yeghvard, Coordinates: 39.225, 46.561
+
+### Meghri
+
+Code: AM09_meghri, Coordinates: 38.903, 46.246
+Settlements: 15
+
+#### Agarak
+
+Code: AM09_meghri_agarak, Coordinates: 39.204, 46.547
+
+#### Alvank
+
+Code: AM09_meghri_alvank, Coordinates: 38.938, 46.345
+
+#### Aygedzor
+
+Code: AM09_meghri_aygedzor, Coordinates: 38.979, 46.207
+
+#### Gudemnis
+
+Code: AM09_meghri_gudemnis, Coordinates: 38.933, 46.183
+
+#### Karchevan
+
+Code: AM09_meghri_karchevan, Coordinates: 38.896, 46.179
+
+#### Kuris
+
+Code: AM09_meghri_kuris, Coordinates: 38.924, 46.18
+
+#### Lehvaz
+
+Code: AM09_meghri_lehvaz, Coordinates: 38.945, 46.21
+
+#### Lichk
+
+Code: AM09_meghri_lichk, Coordinates: 39.056, 46.174
+
+#### Meghri
+
+Code: AM09_meghri_meghri, Coordinates: 38.903, 46.245
+
+#### Nrnadzor
+
+Code: AM09_meghri_nrnadzor, Coordinates: 39.353, 46.151
+
+#### Shvanidzor
+
+Code: AM09_meghri_shvanidzor, Coordinates: 38.943, 46.377
+
+#### Tashtun
+
+Code: AM09_meghri_tashtun, Coordinates: 39.065, 46.172
+
+#### Tkhkut
+
+Code: AM09_meghri_tkhkut, Coordinates: 38.984, 46.233
+
+#### Vahravar
+
+Code: AM09_meghri_vahravar, Coordinates: 38.95, 46.183
+
+#### Vardanidzor
+
+Code: AM09_meghri_vardanidzor, Coordinates: 38.969, 46.214
+
+### Sisian
+
+Code: AM09_sisian, Coordinates: 39.521, 46.032
+Settlements: 31
+
+#### Aghitu
+
+Code: AM09_sisian_aghitu, Coordinates: 39.515, 46.081
+
+#### Akhlatyan
+
+Code: AM09_sisian_akhlatyan, Coordinates: 39.442, 46.035
+
+#### Angeghakot
+
+Code: AM09_sisian_angeghakot, Coordinates: 39.568, 45.944
+
+#### Arevis
+
+Code: AM09_sisian_arevis, Coordinates: 39.405, 45.901
+
+#### Ashotavan
+
+Code: AM09_sisian_ashotavan, Coordinates: 39.476, 45.998
+
+#### Balak
+
+Code: AM09_sisian_balak, Coordinates: 39.54, 45.939
+
+#### Bnunis
+
+Code: AM09_sisian_bnunis, Coordinates: 39.444, 46.006
+
+#### Brnakot
+
+Code: AM09_sisian_brnakot, Coordinates: 39.353, 46.151
+
+#### Darbas
+
+Code: AM09_sisian_darbas, Coordinates: 39.44, 46.122
+
+#### Dastakert
+
+Code: AM09_sisian_dastakert, Coordinates: 39.368, 46.037
+
+#### Getatagh
+
+Code: AM09_sisian_getatagh, Coordinates: 39.425, 46.121
+
+#### Hatsavan
+
+Code: AM09_sisian_hatsavan, Coordinates: 39.463, 45.973
+
+#### Ishkhanasar
+
+Code: AM09_sisian_ishkhanasar, Coordinates: 39.56, 46.044
+
+#### Lor
+
+Code: AM09_sisian_lor, Coordinates: 39.413, 46.126
+
+#### Ltsen
+
+Code: AM09_sisian_ltsen, Coordinates: 39.45, 46.16
+
+#### Mutsk
+
+Code: AM09_sisian_mutsk, Coordinates: 39.532, 45.907
+
+#### Noravan
+
+Code: AM09_sisian_noravan, Coordinates: 40.167, 44.033
+
+#### Nzhdeh
+
+Code: AM09_sisian_nzhdeh, Coordinates: 39.375, 45.996
+
+#### Salvard
+
+Code: AM09_sisian_salvard, Coordinates: 39.464, 45.924
+
+#### Shaghat
+
+Code: AM09_sisian_shaghat, Coordinates: 39.562, 45.912
+
+#### Shaki
+
+Code: AM09_sisian_shaki, Coordinates: 39.564, 45.998
+
+#### Shamb
+
+Code: AM09_sisian_shamb, Coordinates: 39.468, 46.15
+
+#### Shenatagh
+
+Code: AM09_sisian_shenatagh, Coordinates: 39.38, 46.132
+
+#### Tanahat
+
+Code: AM09_sisian_tanahat, Coordinates: 39.434, 45.927
+
+#### Tasik
+
+Code: AM09_sisian_tasik, Coordinates: 39.45, 45.967
+
+#### Tolors
+
+Code: AM09_sisian_tolors, Coordinates: 39.461, 46.046
+
+#### Torunik
+
+Code: AM09_sisian_torunik, Coordinates: 39.411, 46.02
+
+#### Tsghuni
+
+Code: AM09_sisian_tsghuni, Coordinates: 39.364, 45.989
+
+#### Uyts
+
+Code: AM09_sisian_uyts, Coordinates: 39.517, 46.05
+
+#### Vaghatin
+
+Code: AM09_sisian_vaghatin, Coordinates: 39.505, 46.118
+
+#### Vorotnavan
+
+Code: AM09_sisian_vorotnavan, Coordinates: 39.353, 46.151
+
+### Tatev
+
+Code: AM09_tatev, Coordinates: 39.382, 46.24
+Settlements: 8
+
+#### Halidzor
+
+Code: AM09_tatev_halidzor, Coordinates: 39.41, 46.295
+
+#### Harzhis
+
+Code: AM09_tatev_harzhis, Coordinates: 39.433, 46.222
+
+#### Kashuni
+
+Code: AM09_tatev_kashuni, Coordinates: 39.347, 46.275
+
+#### Khot
+
+Code: AM09_tatev_khot, Coordinates: 39.44, 46.336
+
+#### Shinuhayr
+
+Code: AM09_tatev_shinuhayr, Coordinates: 39.434, 46.316
+
+#### Svarants
+
+Code: AM09_tatev_svarants, Coordinates: 39.361, 46.21
+
+#### Tandzatap
+
+Code: AM09_tatev_tandzatap, Coordinates: 39.361, 46.271
+
+#### Tatev
+
+Code: AM09_tatev_tatev, Coordinates: 39.382, 46.24
+
+### Tegh
+
+Code: AM09_tegh, Coordinates: 39.555, 46.476
+Settlements: 7
+
+#### Aravus
+
+Code: AM09_tegh_aravus, Coordinates: 39.563, 46.467
+
+#### Karashen
+
+Code: AM09_tegh_karashen, Coordinates: 39.54, 46.408
+
+#### Khnatsakh
+
+Code: AM09_tegh_khnatsakh, Coordinates: 39.604, 46.393
+
+#### Khoznavar
+
+Code: AM09_tegh_khoznavar, Coordinates: 39.621, 46.356
+
+#### Kornidzor
+
+Code: AM09_tegh_kornidzor, Coordinates: 39.353, 46.151
+
+#### Tegh
+
+Code: AM09_tegh_tegh, Coordinates: 39.558, 46.481
+
+#### Vaghatur
+
+Code: AM09_tegh_vaghatur, Coordinates: 39.603, 46.368
+

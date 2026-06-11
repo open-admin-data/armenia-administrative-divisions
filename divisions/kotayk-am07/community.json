@@ -1,0 +1,425 @@
+[
+  {
+    "id": "AM07_abovyan",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Abovyan",
+      "en": "Abovyan",
+      "slug": "abovyan"
+    },
+    "code": {
+      "id": "AM07_abovyan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07",
+      "level": 1,
+      "name": {
+        "local": "Կոտայք",
+        "en": "Kotayk",
+        "slug": "kotayk-am07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.049",
+      "lon": "44.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_arzni",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Arzni",
+      "en": "Arzni",
+      "slug": "arzni"
+    },
+    "code": {
+      "id": "AM07_arzni",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07",
+      "level": 1,
+      "name": {
+        "local": "Կոտայք",
+        "en": "Kotayk",
+        "slug": "kotayk-am07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.296",
+      "lon": "44.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_byureghavan",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Byureghavan",
+      "en": "Byureghavan",
+      "slug": "byureghavan"
+    },
+    "code": {
+      "id": "AM07_byureghavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07",
+      "level": 1,
+      "name": {
+        "local": "Կոտայք",
+        "en": "Kotayk",
+        "slug": "kotayk-am07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.315",
+      "lon": "44.594"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_charentsavan",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Charentsavan",
+      "en": "Charentsavan",
+      "slug": "charentsavan"
+    },
+    "code": {
+      "id": "AM07_charentsavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07",
+      "level": 1,
+      "name": {
+        "local": "Կոտայք",
+        "en": "Kotayk",
+        "slug": "kotayk-am07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.41",
+      "lon": "44.643"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_garni",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Garni",
+      "en": "Garni",
+      "slug": "garni"
+    },
+    "code": {
+      "id": "AM07_garni",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07",
+      "level": 1,
+      "name": {
+        "local": "Կոտայք",
+        "en": "Kotayk",
+        "slug": "kotayk-am07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.119",
+      "lon": "44.734"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_hrazdan",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Hrazdan",
+      "en": "Hrazdan",
+      "slug": "hrazdan"
+    },
+    "code": {
+      "id": "AM07_hrazdan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07",
+      "level": 1,
+      "name": {
+        "local": "Կոտայք",
+        "en": "Kotayk",
+        "slug": "kotayk-am07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.5",
+      "lon": "44.767"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_nairi",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Nairi",
+      "en": "Nairi",
+      "slug": "nairi"
+    },
+    "code": {
+      "id": "AM07_nairi",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07",
+      "level": 1,
+      "name": {
+        "local": "Կոտայք",
+        "en": "Kotayk",
+        "slug": "kotayk-am07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.154",
+      "lon": "44.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_nor-hachn",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Nor Hachn",
+      "en": "Nor Hachn",
+      "slug": "nor-hachn"
+    },
+    "code": {
+      "id": "AM07_nor-hachn",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07",
+      "level": 1,
+      "name": {
+        "local": "Կոտայք",
+        "en": "Kotayk",
+        "slug": "kotayk-am07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.302",
+      "lon": "44.583"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_tsaghkadzor",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Tsaghkadzor",
+      "en": "Tsaghkadzor",
+      "slug": "tsaghkadzor"
+    },
+    "code": {
+      "id": "AM07_tsaghkadzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07",
+      "level": 1,
+      "name": {
+        "local": "Կոտայք",
+        "en": "Kotayk",
+        "slug": "kotayk-am07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.531",
+      "lon": "44.725"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

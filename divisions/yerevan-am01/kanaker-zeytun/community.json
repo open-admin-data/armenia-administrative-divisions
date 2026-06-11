@@ -1,0 +1,47 @@
+{
+  "id": "AM01_kanaker-zeytun",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Kanaker-Zeytun",
+    "en": "Kanaker-Zeytun",
+    "slug": "kanaker-zeytun"
+  },
+  "code": {
+    "id": "AM01_kanaker-zeytun",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM01",
+    "level": 1,
+    "name": {
+      "local": "Երևան",
+      "en": "Yerevan",
+      "slug": "yerevan-am01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM01",
+      "level": 1,
+      "name": {
+        "local": "Երևան",
+        "en": "Yerevan",
+        "slug": "yerevan-am01"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.22",
+    "lon": "44.538"
+  },
+  "metadata": {},
+  "source": {}
+}

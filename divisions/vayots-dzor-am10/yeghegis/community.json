@@ -1,0 +1,47 @@
+{
+  "id": "AM10_yeghegis",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Yeghegis",
+    "en": "Yeghegis",
+    "slug": "yeghegis"
+  },
+  "code": {
+    "id": "AM10_yeghegis",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM10",
+    "level": 1,
+    "name": {
+      "local": "Վայոց Ձոր",
+      "en": "Vayots Dzor",
+      "slug": "vayots-dzor-am10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM10",
+      "level": 1,
+      "name": {
+        "local": "Վայոց Ձոր",
+        "en": "Vayots Dzor",
+        "slug": "vayots-dzor-am10"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 16
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "39.872",
+    "lon": "45.36"
+  },
+  "metadata": {},
+  "source": {}
+}

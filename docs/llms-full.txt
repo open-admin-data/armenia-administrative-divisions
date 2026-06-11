@@ -1,0 +1,33 @@
+# Armenia Administrative Divisions — Full Reference
+
+> Last updated: 2026-06-11. License: CC-BY-4.0.
+
+## Per-Region Data Files
+
+- [Aragatsotn](https://github.com/open-admin-data/armenia-administrative-divisions/blob/main/docs/llms-full/aragatsotn-am02.txt) — 7 communitys, 80 settlements
+- [Ararat](https://github.com/open-admin-data/armenia-administrative-divisions/blob/main/docs/llms-full/ararat-am03.txt) — 5 communitys, 95 settlements
+- [Armavir](https://github.com/open-admin-data/armenia-administrative-divisions/blob/main/docs/llms-full/armavir-am04.txt) — 6 communitys, 85 settlements
+- [Gegharkunik](https://github.com/open-admin-data/armenia-administrative-divisions/blob/main/docs/llms-full/gegharkunik-am05.txt) — 4 communitys, 75 settlements
+- [Kotayk](https://github.com/open-admin-data/armenia-administrative-divisions/blob/main/docs/llms-full/kotayk-am07.txt) — 9 communitys, 53 settlements
+- [Lori](https://github.com/open-admin-data/armenia-administrative-divisions/blob/main/docs/llms-full/lori-am06.txt) — 9 communitys, 67 settlements
+- [Shirak](https://github.com/open-admin-data/armenia-administrative-divisions/blob/main/docs/llms-full/shirak-am08.txt) — 5 communitys, 105 settlements
+- [Syunik](https://github.com/open-admin-data/armenia-administrative-divisions/blob/main/docs/llms-full/syunik-am09.txt) — 6 communitys, 111 settlements
+- [Tavush](https://github.com/open-admin-data/armenia-administrative-divisions/blob/main/docs/llms-full/tavush-am11.txt) — 4 communitys, 61 settlements
+- [Vayots Dzor](https://github.com/open-admin-data/armenia-administrative-divisions/blob/main/docs/llms-full/vayots-dzor-am10.txt) — 4 communitys, 35 settlements
+- [Yerevan](https://github.com/open-admin-data/armenia-administrative-divisions/blob/main/docs/llms-full/yerevan-am01.txt) — 12 communitys, 0 settlements
+
+## Summary
+
+| Region | Communitys | Settlements | 
+|---|---|---|
+| Aragatsotn | 7 | 80 | 
+| Ararat | 5 | 95 | 
+| Armavir | 6 | 85 | 
+| Gegharkunik | 4 | 75 | 
+| Kotayk | 9 | 53 | 
+| Lori | 9 | 67 | 
+| Shirak | 5 | 105 | 
+| Syunik | 6 | 111 | 
+| Tavush | 4 | 61 | 
+| Vayots Dzor | 4 | 35 | 
+| Yerevan | 12 | 0 | 

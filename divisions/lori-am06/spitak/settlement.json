@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "AM06_spitak_arevashogh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Arevashogh",
+      "en": "Arevashogh",
+      "slug": "arevashogh"
+    },
+    "code": {
+      "id": "AM06_spitak_arevashogh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_spitak",
+      "level": 2,
+      "name": {
+        "local": "Spitak",
+        "en": "Spitak",
+        "slug": "spitak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_spitak",
+        "level": 2,
+        "name": {
+          "local": "Spitak",
+          "en": "Spitak",
+          "slug": "spitak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.861",
+      "lon": "44.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_spitak_arjhovit",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Arjhovit",
+      "en": "Arjhovit",
+      "slug": "arjhovit"
+    },
+    "code": {
+      "id": "AM06_spitak_arjhovit",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_spitak",
+      "level": 2,
+      "name": {
+        "local": "Spitak",
+        "en": "Spitak",
+        "slug": "spitak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_spitak",
+        "level": 2,
+        "name": {
+          "local": "Spitak",
+          "en": "Spitak",
+          "slug": "spitak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.96",
+      "lon": "44.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_spitak_geghasar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Geghasar",
+      "en": "Geghasar",
+      "slug": "geghasar"
+    },
+    "code": {
+      "id": "AM06_spitak_geghasar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_spitak",
+      "level": 2,
+      "name": {
+        "local": "Spitak",
+        "en": "Spitak",
+        "slug": "spitak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_spitak",
+        "level": 2,
+        "name": {
+          "local": "Spitak",
+          "en": "Spitak",
+          "slug": "spitak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.849",
+      "lon": "44.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_spitak_gogaran",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Gogaran",
+      "en": "Gogaran",
+      "slug": "gogaran"
+    },
+    "code": {
+      "id": "AM06_spitak_gogaran",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_spitak",
+      "level": 2,
+      "name": {
+        "local": "Spitak",
+        "en": "Spitak",
+        "slug": "spitak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_spitak",
+        "level": 2,
+        "name": {
+          "local": "Spitak",
+          "en": "Spitak",
+          "slug": "spitak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.896",
+      "lon": "44.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_spitak_hartagyugh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hartagyugh",
+      "en": "Hartagyugh",
+      "slug": "hartagyugh"
+    },
+    "code": {
+      "id": "AM06_spitak_hartagyugh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_spitak",
+      "level": 2,
+      "name": {
+        "local": "Spitak",
+        "en": "Spitak",
+        "slug": "spitak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_spitak",
+        "level": 2,
+        "name": {
+          "local": "Spitak",
+          "en": "Spitak",
+          "slug": "spitak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.836",
+      "lon": "44.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_spitak_jrashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Jrashen",
+      "en": "Jrashen",
+      "slug": "jrashen"
+    },
+    "code": {
+      "id": "AM06_spitak_jrashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_spitak",
+      "level": 2,
+      "name": {
+        "local": "Spitak",
+        "en": "Spitak",
+        "slug": "spitak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_spitak",
+        "level": 2,
+        "name": {
+          "local": "Spitak",
+          "en": "Spitak",
+          "slug": "spitak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.083",
+      "lon": "44.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_spitak_karadzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Karadzor",
+      "en": "Karadzor",
+      "slug": "karadzor"
+    },
+    "code": {
+      "id": "AM06_spitak_karadzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_spitak",
+      "level": 2,
+      "name": {
+        "local": "Spitak",
+        "en": "Spitak",
+        "slug": "spitak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_spitak",
+        "level": 2,
+        "name": {
+          "local": "Spitak",
+          "en": "Spitak",
+          "slug": "spitak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.847",
+      "lon": "44.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_spitak_katnajur",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Katnajur",
+      "en": "Katnajur",
+      "slug": "katnajur"
+    },
+    "code": {
+      "id": "AM06_spitak_katnajur",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_spitak",
+      "level": 2,
+      "name": {
+        "local": "Spitak",
+        "en": "Spitak",
+        "slug": "spitak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_spitak",
+        "level": 2,
+        "name": {
+          "local": "Spitak",
+          "en": "Spitak",
+          "slug": "spitak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.825",
+      "lon": "44.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_spitak_khnkoyan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Khnkoyan",
+      "en": "Khnkoyan",
+      "slug": "khnkoyan"
+    },
+    "code": {
+      "id": "AM06_spitak_khnkoyan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_spitak",
+      "level": 2,
+      "name": {
+        "local": "Spitak",
+        "en": "Spitak",
+        "slug": "spitak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_spitak",
+        "level": 2,
+        "name": {
+          "local": "Spitak",
+          "en": "Spitak",
+          "slug": "spitak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.84",
+      "lon": "44.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_spitak_lernantsk",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lernantsk",
+      "en": "Lernantsk",
+      "slug": "lernantsk"
+    },
+    "code": {
+      "id": "AM06_spitak_lernantsk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_spitak",
+      "level": 2,
+      "name": {
+        "local": "Spitak",
+        "en": "Spitak",
+        "slug": "spitak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_spitak",
+        "level": 2,
+        "name": {
+          "local": "Spitak",
+          "en": "Spitak",
+          "slug": "spitak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.96",
+      "lon": "44.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_spitak_lernavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lernavan",
+      "en": "Lernavan",
+      "slug": "lernavan"
+    },
+    "code": {
+      "id": "AM06_spitak_lernavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_spitak",
+      "level": 2,
+      "name": {
+        "local": "Spitak",
+        "en": "Spitak",
+        "slug": "spitak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_spitak",
+        "level": 2,
+        "name": {
+          "local": "Spitak",
+          "en": "Spitak",
+          "slug": "spitak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.96",
+      "lon": "44.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_spitak_lusaghbyur",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lusaghbyur",
+      "en": "Lusaghbyur",
+      "slug": "lusaghbyur"
+    },
+    "code": {
+      "id": "AM06_spitak_lusaghbyur",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_spitak",
+      "level": 2,
+      "name": {
+        "local": "Spitak",
+        "en": "Spitak",
+        "slug": "spitak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_spitak",
+        "level": 2,
+        "name": {
+          "local": "Spitak",
+          "en": "Spitak",
+          "slug": "spitak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.646",
+      "lon": "43.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_spitak_mets-parni",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Mets Parni",
+      "en": "Mets Parni",
+      "slug": "mets-parni"
+    },
+    "code": {
+      "id": "AM06_spitak_mets-parni",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_spitak",
+      "level": 2,
+      "name": {
+        "local": "Spitak",
+        "en": "Spitak",
+        "slug": "spitak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_spitak",
+        "level": 2,
+        "name": {
+          "local": "Spitak",
+          "en": "Spitak",
+          "slug": "spitak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.835",
+      "lon": "44.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_spitak_nor-khachakap",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nor Khachakap",
+      "en": "Nor Khachakap",
+      "slug": "nor-khachakap"
+    },
+    "code": {
+      "id": "AM06_spitak_nor-khachakap",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_spitak",
+      "level": 2,
+      "name": {
+        "local": "Spitak",
+        "en": "Spitak",
+        "slug": "spitak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_spitak",
+        "level": 2,
+        "name": {
+          "local": "Spitak",
+          "en": "Spitak",
+          "slug": "spitak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.96",
+      "lon": "44.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_spitak_sarahart",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Sarahart",
+      "en": "Sarahart",
+      "slug": "sarahart"
+    },
+    "code": {
+      "id": "AM06_spitak_sarahart",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_spitak",
+      "level": 2,
+      "name": {
+        "local": "Spitak",
+        "en": "Spitak",
+        "slug": "spitak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_spitak",
+        "level": 2,
+        "name": {
+          "local": "Spitak",
+          "en": "Spitak",
+          "slug": "spitak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.874",
+      "lon": "44.21"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_spitak_saralanj",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Saralanj",
+      "en": "Saralanj",
+      "slug": "saralanj"
+    },
+    "code": {
+      "id": "AM06_spitak_saralanj",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_spitak",
+      "level": 2,
+      "name": {
+        "local": "Spitak",
+        "en": "Spitak",
+        "slug": "spitak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_spitak",
+        "level": 2,
+        "name": {
+          "local": "Spitak",
+          "en": "Spitak",
+          "slug": "spitak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.603",
+      "lon": "44.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_spitak_saramej",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Saramej",
+      "en": "Saramej",
+      "slug": "saramej"
+    },
+    "code": {
+      "id": "AM06_spitak_saramej",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_spitak",
+      "level": 2,
+      "name": {
+        "local": "Spitak",
+        "en": "Spitak",
+        "slug": "spitak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_spitak",
+        "level": 2,
+        "name": {
+          "local": "Spitak",
+          "en": "Spitak",
+          "slug": "spitak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.773",
+      "lon": "44.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_spitak_shenavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shenavan",
+      "en": "Shenavan",
+      "slug": "shenavan"
+    },
+    "code": {
+      "id": "AM06_spitak_shenavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_spitak",
+      "level": 2,
+      "name": {
+        "local": "Spitak",
+        "en": "Spitak",
+        "slug": "spitak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_spitak",
+        "level": 2,
+        "name": {
+          "local": "Spitak",
+          "en": "Spitak",
+          "slug": "spitak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.867",
+      "lon": "44.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_spitak_shirakamut",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shirakamut",
+      "en": "Shirakamut",
+      "slug": "shirakamut"
+    },
+    "code": {
+      "id": "AM06_spitak_shirakamut",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_spitak",
+      "level": 2,
+      "name": {
+        "local": "Spitak",
+        "en": "Spitak",
+        "slug": "spitak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_spitak",
+        "level": 2,
+        "name": {
+          "local": "Spitak",
+          "en": "Spitak",
+          "slug": "spitak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.858",
+      "lon": "44.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_spitak_spitak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Spitak",
+      "en": "Spitak",
+      "slug": "spitak"
+    },
+    "code": {
+      "id": "AM06_spitak_spitak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_spitak",
+      "level": 2,
+      "name": {
+        "local": "Spitak",
+        "en": "Spitak",
+        "slug": "spitak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_spitak",
+        "level": 2,
+        "name": {
+          "local": "Spitak",
+          "en": "Spitak",
+          "slug": "spitak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.832",
+      "lon": "44.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_spitak_tsaghkaber",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tsaghkaber",
+      "en": "Tsaghkaber",
+      "slug": "tsaghkaber"
+    },
+    "code": {
+      "id": "AM06_spitak_tsaghkaber",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_spitak",
+      "level": 2,
+      "name": {
+        "local": "Spitak",
+        "en": "Spitak",
+        "slug": "spitak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_spitak",
+        "level": 2,
+        "name": {
+          "local": "Spitak",
+          "en": "Spitak",
+          "slug": "spitak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.799",
+      "lon": "44.107"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

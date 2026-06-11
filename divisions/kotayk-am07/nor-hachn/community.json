@@ -1,0 +1,47 @@
+{
+  "id": "AM07_nor-hachn",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Nor Hachn",
+    "en": "Nor Hachn",
+    "slug": "nor-hachn"
+  },
+  "code": {
+    "id": "AM07_nor-hachn",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM07",
+    "level": 1,
+    "name": {
+      "local": "Կոտայք",
+      "en": "Kotayk",
+      "slug": "kotayk-am07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM07",
+      "level": 1,
+      "name": {
+        "local": "Կոտայք",
+        "en": "Kotayk",
+        "slug": "kotayk-am07"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.302",
+    "lon": "44.583"
+  },
+  "metadata": {},
+  "source": {}
+}

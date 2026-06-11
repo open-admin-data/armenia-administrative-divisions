@@ -1,0 +1,56 @@
+[
+  {
+    "id": "AM06_fioletovo_fioletovo",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Fioletovo",
+      "en": "Fioletovo",
+      "slug": "fioletovo"
+    },
+    "code": {
+      "id": "AM06_fioletovo_fioletovo",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_fioletovo",
+      "level": 2,
+      "name": {
+        "local": "Fioletovo",
+        "en": "Fioletovo",
+        "slug": "fioletovo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_fioletovo",
+        "level": 2,
+        "name": {
+          "local": "Fioletovo",
+          "en": "Fioletovo",
+          "slug": "fioletovo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.722",
+      "lon": "44.718"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

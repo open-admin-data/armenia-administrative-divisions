@@ -1,0 +1,596 @@
+[
+  {
+    "id": "AM05_gavar_berdkunk",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Berdkunk",
+      "en": "Berdkunk",
+      "slug": "berdkunk"
+    },
+    "code": {
+      "id": "AM05_gavar_berdkunk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_gavar",
+      "level": 2,
+      "name": {
+        "local": "Gavar",
+        "en": "Gavar",
+        "slug": "gavar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_gavar",
+        "level": 2,
+        "name": {
+          "local": "Gavar",
+          "en": "Gavar",
+          "slug": "gavar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.444",
+      "lon": "45.101"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_gavar_gandzak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Gandzak",
+      "en": "Gandzak",
+      "slug": "gandzak"
+    },
+    "code": {
+      "id": "AM05_gavar_gandzak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_gavar",
+      "level": 2,
+      "name": {
+        "local": "Gavar",
+        "en": "Gavar",
+        "slug": "gavar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_gavar",
+        "level": 2,
+        "name": {
+          "local": "Gavar",
+          "en": "Gavar",
+          "slug": "gavar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.324",
+      "lon": "45.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_gavar_gegharkunik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Gegharkunik",
+      "en": "Gegharkunik",
+      "slug": "gegharkunik"
+    },
+    "code": {
+      "id": "AM05_gavar_gegharkunik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_gavar",
+      "level": 2,
+      "name": {
+        "local": "Gavar",
+        "en": "Gavar",
+        "slug": "gavar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_gavar",
+        "level": 2,
+        "name": {
+          "local": "Gavar",
+          "en": "Gavar",
+          "slug": "gavar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.251",
+      "lon": "45.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_gavar_hayravank",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hayravank",
+      "en": "Hayravank",
+      "slug": "hayravank"
+    },
+    "code": {
+      "id": "AM05_gavar_hayravank",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_gavar",
+      "level": 2,
+      "name": {
+        "local": "Gavar",
+        "en": "Gavar",
+        "slug": "gavar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_gavar",
+        "level": 2,
+        "name": {
+          "local": "Gavar",
+          "en": "Gavar",
+          "slug": "gavar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.434",
+      "lon": "45.097"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_gavar_karmirgyugh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Karmirgyugh",
+      "en": "Karmirgyugh",
+      "slug": "karmirgyugh"
+    },
+    "code": {
+      "id": "AM05_gavar_karmirgyugh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_gavar",
+      "level": 2,
+      "name": {
+        "local": "Gavar",
+        "en": "Gavar",
+        "slug": "gavar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_gavar",
+        "level": 2,
+        "name": {
+          "local": "Gavar",
+          "en": "Gavar",
+          "slug": "gavar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.307",
+      "lon": "45.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_gavar_lanjaghbyur",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lanjaghbyur",
+      "en": "Lanjaghbyur",
+      "slug": "lanjaghbyur"
+    },
+    "code": {
+      "id": "AM05_gavar_lanjaghbyur",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_gavar",
+      "level": 2,
+      "name": {
+        "local": "Gavar",
+        "en": "Gavar",
+        "slug": "gavar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_gavar",
+        "level": 2,
+        "name": {
+          "local": "Gavar",
+          "en": "Gavar",
+          "slug": "gavar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.273",
+      "lon": "45.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_gavar_lchap",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lchap",
+      "en": "Lchap",
+      "slug": "lchap"
+    },
+    "code": {
+      "id": "AM05_gavar_lchap",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_gavar",
+      "level": 2,
+      "name": {
+        "local": "Gavar",
+        "en": "Gavar",
+        "slug": "gavar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_gavar",
+        "level": 2,
+        "name": {
+          "local": "Gavar",
+          "en": "Gavar",
+          "slug": "gavar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.461",
+      "lon": "45.065"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_gavar_noratus",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Noratus",
+      "en": "Noratus",
+      "slug": "noratus"
+    },
+    "code": {
+      "id": "AM05_gavar_noratus",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_gavar",
+      "level": 2,
+      "name": {
+        "local": "Gavar",
+        "en": "Gavar",
+        "slug": "gavar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_gavar",
+        "level": 2,
+        "name": {
+          "local": "Gavar",
+          "en": "Gavar",
+          "slug": "gavar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.38",
+      "lon": "45.18"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_gavar_sarukhan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Sarukhan",
+      "en": "Sarukhan",
+      "slug": "sarukhan"
+    },
+    "code": {
+      "id": "AM05_gavar_sarukhan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_gavar",
+      "level": 2,
+      "name": {
+        "local": "Gavar",
+        "en": "Gavar",
+        "slug": "gavar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_gavar",
+        "level": 2,
+        "name": {
+          "local": "Gavar",
+          "en": "Gavar",
+          "slug": "gavar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.289",
+      "lon": "45.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_gavar_tsaghkashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tsaghkashen",
+      "en": "Tsaghkashen",
+      "slug": "tsaghkashen"
+    },
+    "code": {
+      "id": "AM05_gavar_tsaghkashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_gavar",
+      "level": 2,
+      "name": {
+        "local": "Gavar",
+        "en": "Gavar",
+        "slug": "gavar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_gavar",
+        "level": 2,
+        "name": {
+          "local": "Gavar",
+          "en": "Gavar",
+          "slug": "gavar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.305",
+      "lon": "45.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_gavar_tsovazard",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tsovazard",
+      "en": "Tsovazard",
+      "slug": "tsovazard"
+    },
+    "code": {
+      "id": "AM05_gavar_tsovazard",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_gavar",
+      "level": 2,
+      "name": {
+        "local": "Gavar",
+        "en": "Gavar",
+        "slug": "gavar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_gavar",
+        "level": 2,
+        "name": {
+          "local": "Gavar",
+          "en": "Gavar",
+          "slug": "gavar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.477",
+      "lon": "45.038"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

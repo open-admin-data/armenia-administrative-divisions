@@ -1,0 +1,380 @@
+[
+  {
+    "id": "AM07_nairi_aragyugh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aragyugh",
+      "en": "Aragyugh",
+      "slug": "aragyugh"
+    },
+    "code": {
+      "id": "AM07_nairi_aragyugh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_nairi",
+      "level": 2,
+      "name": {
+        "local": "Nairi",
+        "en": "Nairi",
+        "slug": "nairi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_nairi",
+        "level": 2,
+        "name": {
+          "local": "Nairi",
+          "en": "Nairi",
+          "slug": "nairi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.403",
+      "lon": "44.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_nairi_buzhakan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Buzhakan",
+      "en": "Buzhakan",
+      "slug": "buzhakan"
+    },
+    "code": {
+      "id": "AM07_nairi_buzhakan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_nairi",
+      "level": 2,
+      "name": {
+        "local": "Nairi",
+        "en": "Nairi",
+        "slug": "nairi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_nairi",
+        "level": 2,
+        "name": {
+          "local": "Nairi",
+          "en": "Nairi",
+          "slug": "nairi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.455",
+      "lon": "44.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_nairi_kasakh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kasakh",
+      "en": "Kasakh",
+      "slug": "kasakh"
+    },
+    "code": {
+      "id": "AM07_nairi_kasakh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_nairi",
+      "level": 2,
+      "name": {
+        "local": "Nairi",
+        "en": "Nairi",
+        "slug": "nairi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_nairi",
+        "level": 2,
+        "name": {
+          "local": "Nairi",
+          "en": "Nairi",
+          "slug": "nairi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.234",
+      "lon": "44.453"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_nairi_proshyan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Proshyan",
+      "en": "Proshyan",
+      "slug": "proshyan"
+    },
+    "code": {
+      "id": "AM07_nairi_proshyan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_nairi",
+      "level": 2,
+      "name": {
+        "local": "Nairi",
+        "en": "Nairi",
+        "slug": "nairi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_nairi",
+        "level": 2,
+        "name": {
+          "local": "Nairi",
+          "en": "Nairi",
+          "slug": "nairi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.248",
+      "lon": "44.415"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_nairi_saralanj",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Saralanj",
+      "en": "Saralanj",
+      "slug": "saralanj"
+    },
+    "code": {
+      "id": "AM07_nairi_saralanj",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_nairi",
+      "level": 2,
+      "name": {
+        "local": "Nairi",
+        "en": "Nairi",
+        "slug": "nairi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_nairi",
+        "level": 2,
+        "name": {
+          "local": "Nairi",
+          "en": "Nairi",
+          "slug": "nairi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.603",
+      "lon": "44.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_nairi_zoravan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Zoravan",
+      "en": "Zoravan",
+      "slug": "zoravan"
+    },
+    "code": {
+      "id": "AM07_nairi_zoravan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_nairi",
+      "level": 2,
+      "name": {
+        "local": "Nairi",
+        "en": "Nairi",
+        "slug": "nairi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_nairi",
+        "level": 2,
+        "name": {
+          "local": "Nairi",
+          "en": "Nairi",
+          "slug": "nairi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.357",
+      "lon": "44.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_nairi_zovuni",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Zovuni",
+      "en": "Zovuni",
+      "slug": "zovuni"
+    },
+    "code": {
+      "id": "AM07_nairi_zovuni",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_nairi",
+      "level": 2,
+      "name": {
+        "local": "Nairi",
+        "en": "Nairi",
+        "slug": "nairi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_nairi",
+        "level": 2,
+        "name": {
+          "local": "Nairi",
+          "en": "Nairi",
+          "slug": "nairi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.236",
+      "lon": "44.504"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

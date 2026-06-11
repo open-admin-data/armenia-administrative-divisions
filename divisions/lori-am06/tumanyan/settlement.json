@@ -1,0 +1,542 @@
+[
+  {
+    "id": "AM06_tumanyan_ahnidzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Ahnidzor",
+      "en": "Ahnidzor",
+      "slug": "ahnidzor"
+    },
+    "code": {
+      "id": "AM06_tumanyan_ahnidzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_tumanyan",
+      "level": 2,
+      "name": {
+        "local": "Tumanyan",
+        "en": "Tumanyan",
+        "slug": "tumanyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_tumanyan",
+        "level": 2,
+        "name": {
+          "local": "Tumanyan",
+          "en": "Tumanyan",
+          "slug": "tumanyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.91",
+      "lon": "44.821"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_tumanyan_atan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Atan",
+      "en": "Atan",
+      "slug": "atan"
+    },
+    "code": {
+      "id": "AM06_tumanyan_atan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_tumanyan",
+      "level": 2,
+      "name": {
+        "local": "Tumanyan",
+        "en": "Tumanyan",
+        "slug": "tumanyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_tumanyan",
+        "level": 2,
+        "name": {
+          "local": "Tumanyan",
+          "en": "Tumanyan",
+          "slug": "tumanyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.934",
+      "lon": "44.849"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_tumanyan_chkalov",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Chkalov",
+      "en": "Chkalov",
+      "slug": "chkalov"
+    },
+    "code": {
+      "id": "AM06_tumanyan_chkalov",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_tumanyan",
+      "level": 2,
+      "name": {
+        "local": "Tumanyan",
+        "en": "Tumanyan",
+        "slug": "tumanyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_tumanyan",
+        "level": 2,
+        "name": {
+          "local": "Tumanyan",
+          "en": "Tumanyan",
+          "slug": "tumanyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.934",
+      "lon": "44.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_tumanyan_dsegh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Dsegh",
+      "en": "Dsegh",
+      "slug": "dsegh"
+    },
+    "code": {
+      "id": "AM06_tumanyan_dsegh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_tumanyan",
+      "level": 2,
+      "name": {
+        "local": "Tumanyan",
+        "en": "Tumanyan",
+        "slug": "tumanyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_tumanyan",
+        "level": 2,
+        "name": {
+          "local": "Tumanyan",
+          "en": "Tumanyan",
+          "slug": "tumanyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.963",
+      "lon": "44.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_tumanyan_karinj",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Karinj",
+      "en": "Karinj",
+      "slug": "karinj"
+    },
+    "code": {
+      "id": "AM06_tumanyan_karinj",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_tumanyan",
+      "level": 2,
+      "name": {
+        "local": "Tumanyan",
+        "en": "Tumanyan",
+        "slug": "tumanyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_tumanyan",
+        "level": 2,
+        "name": {
+          "local": "Tumanyan",
+          "en": "Tumanyan",
+          "slug": "tumanyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.973",
+      "lon": "44.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_tumanyan_kobayr",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kobayr",
+      "en": "Kobayr",
+      "slug": "kobayr"
+    },
+    "code": {
+      "id": "AM06_tumanyan_kobayr",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_tumanyan",
+      "level": 2,
+      "name": {
+        "local": "Tumanyan",
+        "en": "Tumanyan",
+        "slug": "tumanyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_tumanyan",
+        "level": 2,
+        "name": {
+          "local": "Tumanyan",
+          "en": "Tumanyan",
+          "slug": "tumanyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.96",
+      "lon": "44.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_tumanyan_lorut",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lorut",
+      "en": "Lorut",
+      "slug": "lorut"
+    },
+    "code": {
+      "id": "AM06_tumanyan_lorut",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_tumanyan",
+      "level": 2,
+      "name": {
+        "local": "Tumanyan",
+        "en": "Tumanyan",
+        "slug": "tumanyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_tumanyan",
+        "level": 2,
+        "name": {
+          "local": "Tumanyan",
+          "en": "Tumanyan",
+          "slug": "tumanyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.939",
+      "lon": "44.773"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_tumanyan_marts",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Marts",
+      "en": "Marts",
+      "slug": "marts"
+    },
+    "code": {
+      "id": "AM06_tumanyan_marts",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_tumanyan",
+      "level": 2,
+      "name": {
+        "local": "Tumanyan",
+        "en": "Tumanyan",
+        "slug": "tumanyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_tumanyan",
+        "level": 2,
+        "name": {
+          "local": "Tumanyan",
+          "en": "Tumanyan",
+          "slug": "tumanyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.957",
+      "lon": "44.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_tumanyan_shamut",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shamut",
+      "en": "Shamut",
+      "slug": "shamut"
+    },
+    "code": {
+      "id": "AM06_tumanyan_shamut",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_tumanyan",
+      "level": 2,
+      "name": {
+        "local": "Tumanyan",
+        "en": "Tumanyan",
+        "slug": "tumanyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_tumanyan",
+        "level": 2,
+        "name": {
+          "local": "Tumanyan",
+          "en": "Tumanyan",
+          "slug": "tumanyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.933",
+      "lon": "44.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_tumanyan_tumanyan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tumanyan",
+      "en": "Tumanyan",
+      "slug": "tumanyan"
+    },
+    "code": {
+      "id": "AM06_tumanyan_tumanyan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_tumanyan",
+      "level": 2,
+      "name": {
+        "local": "Tumanyan",
+        "en": "Tumanyan",
+        "slug": "tumanyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_tumanyan",
+        "level": 2,
+        "name": {
+          "local": "Tumanyan",
+          "en": "Tumanyan",
+          "slug": "tumanyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.002",
+      "lon": "44.649"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "AM07_nairi",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Nairi",
+    "en": "Nairi",
+    "slug": "nairi"
+  },
+  "code": {
+    "id": "AM07_nairi",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM07",
+    "level": 1,
+    "name": {
+      "local": "Կոտայք",
+      "en": "Kotayk",
+      "slug": "kotayk-am07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM07",
+      "level": 1,
+      "name": {
+        "local": "Կոտայք",
+        "en": "Kotayk",
+        "slug": "kotayk-am07"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.154",
+    "lon": "44.477"
+  },
+  "metadata": {},
+  "source": {}
+}

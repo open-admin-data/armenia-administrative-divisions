@@ -1,0 +1,380 @@
+[
+  {
+    "id": "AM06_alaverdi_akner",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Akner",
+      "en": "Akner",
+      "slug": "akner"
+    },
+    "code": {
+      "id": "AM06_alaverdi_akner",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_alaverdi",
+      "level": 2,
+      "name": {
+        "local": "Alaverdi",
+        "en": "Alaverdi",
+        "slug": "alaverdi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_alaverdi",
+        "level": 2,
+        "name": {
+          "local": "Alaverdi",
+          "en": "Alaverdi",
+          "slug": "alaverdi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.507",
+      "lon": "46.309"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_alaverdi_akori",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Akori",
+      "en": "Akori",
+      "slug": "akori"
+    },
+    "code": {
+      "id": "AM06_alaverdi_akori",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_alaverdi",
+      "level": 2,
+      "name": {
+        "local": "Alaverdi",
+        "en": "Alaverdi",
+        "slug": "alaverdi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_alaverdi",
+        "level": 2,
+        "name": {
+          "local": "Alaverdi",
+          "en": "Alaverdi",
+          "slug": "alaverdi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.092",
+      "lon": "44.616"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_alaverdi_alaverdi",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Alaverdi",
+      "en": "Alaverdi",
+      "slug": "alaverdi"
+    },
+    "code": {
+      "id": "AM06_alaverdi_alaverdi",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_alaverdi",
+      "level": 2,
+      "name": {
+        "local": "Alaverdi",
+        "en": "Alaverdi",
+        "slug": "alaverdi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_alaverdi",
+        "level": 2,
+        "name": {
+          "local": "Alaverdi",
+          "en": "Alaverdi",
+          "slug": "alaverdi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.098",
+      "lon": "44.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_alaverdi_haghpat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Haghpat",
+      "en": "Haghpat",
+      "slug": "haghpat"
+    },
+    "code": {
+      "id": "AM06_alaverdi_haghpat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_alaverdi",
+      "level": 2,
+      "name": {
+        "local": "Alaverdi",
+        "en": "Alaverdi",
+        "slug": "alaverdi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_alaverdi",
+        "level": 2,
+        "name": {
+          "local": "Alaverdi",
+          "en": "Alaverdi",
+          "slug": "alaverdi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.095",
+      "lon": "44.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_alaverdi_jiliza",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Jiliza",
+      "en": "Jiliza",
+      "slug": "jiliza"
+    },
+    "code": {
+      "id": "AM06_alaverdi_jiliza",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_alaverdi",
+      "level": 2,
+      "name": {
+        "local": "Alaverdi",
+        "en": "Alaverdi",
+        "slug": "alaverdi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_alaverdi",
+        "level": 2,
+        "name": {
+          "local": "Alaverdi",
+          "en": "Alaverdi",
+          "slug": "alaverdi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.216",
+      "lon": "44.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_alaverdi_kachachkut",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kachachkut",
+      "en": "Kachachkut",
+      "slug": "kachachkut"
+    },
+    "code": {
+      "id": "AM06_alaverdi_kachachkut",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_alaverdi",
+      "level": 2,
+      "name": {
+        "local": "Alaverdi",
+        "en": "Alaverdi",
+        "slug": "alaverdi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_alaverdi",
+        "level": 2,
+        "name": {
+          "local": "Alaverdi",
+          "en": "Alaverdi",
+          "slug": "alaverdi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.117",
+      "lon": "44.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_alaverdi_tsaghkashat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tsaghkashat",
+      "en": "Tsaghkashat",
+      "slug": "tsaghkashat"
+    },
+    "code": {
+      "id": "AM06_alaverdi_tsaghkashat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_alaverdi",
+      "level": 2,
+      "name": {
+        "local": "Alaverdi",
+        "en": "Alaverdi",
+        "slug": "alaverdi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_alaverdi",
+        "level": 2,
+        "name": {
+          "local": "Alaverdi",
+          "en": "Alaverdi",
+          "slug": "alaverdi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.077",
+      "lon": "44.74"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

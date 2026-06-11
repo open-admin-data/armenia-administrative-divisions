@@ -1,0 +1,596 @@
+[
+  {
+    "id": "AM02_alagyaz_alagyaz",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Alagyaz",
+      "en": "Alagyaz",
+      "slug": "alagyaz"
+    },
+    "code": {
+      "id": "AM02_alagyaz_alagyaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_alagyaz",
+      "level": 2,
+      "name": {
+        "local": "Alagyaz",
+        "en": "Alagyaz",
+        "slug": "alagyaz"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_alagyaz",
+        "level": 2,
+        "name": {
+          "local": "Alagyaz",
+          "en": "Alagyaz",
+          "slug": "alagyaz"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.681",
+      "lon": "44.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_alagyaz_avshen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Avshen",
+      "en": "Avshen",
+      "slug": "avshen"
+    },
+    "code": {
+      "id": "AM02_alagyaz_avshen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_alagyaz",
+      "level": 2,
+      "name": {
+        "local": "Alagyaz",
+        "en": "Alagyaz",
+        "slug": "alagyaz"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_alagyaz",
+        "level": 2,
+        "name": {
+          "local": "Alagyaz",
+          "en": "Alagyaz",
+          "slug": "alagyaz"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.726",
+      "lon": "44.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_alagyaz_charchakis",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Charchakis",
+      "en": "Charchakis",
+      "slug": "charchakis"
+    },
+    "code": {
+      "id": "AM02_alagyaz_charchakis",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_alagyaz",
+      "level": 2,
+      "name": {
+        "local": "Alagyaz",
+        "en": "Alagyaz",
+        "slug": "alagyaz"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_alagyaz",
+        "level": 2,
+        "name": {
+          "local": "Alagyaz",
+          "en": "Alagyaz",
+          "slug": "alagyaz"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.701",
+      "lon": "44.324"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_alagyaz_jamshlu",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Jamshlu",
+      "en": "Jamshlu",
+      "slug": "jamshlu"
+    },
+    "code": {
+      "id": "AM02_alagyaz_jamshlu",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_alagyaz",
+      "level": 2,
+      "name": {
+        "local": "Alagyaz",
+        "en": "Alagyaz",
+        "slug": "alagyaz"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_alagyaz",
+        "level": 2,
+        "name": {
+          "local": "Alagyaz",
+          "en": "Alagyaz",
+          "slug": "alagyaz"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.691",
+      "lon": "44.274"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_alagyaz_kaniashir",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kaniashir",
+      "en": "Kaniashir",
+      "slug": "kaniashir"
+    },
+    "code": {
+      "id": "AM02_alagyaz_kaniashir",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_alagyaz",
+      "level": 2,
+      "name": {
+        "local": "Alagyaz",
+        "en": "Alagyaz",
+        "slug": "alagyaz"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_alagyaz",
+        "level": 2,
+        "name": {
+          "local": "Alagyaz",
+          "en": "Alagyaz",
+          "slug": "alagyaz"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.654",
+      "lon": "44.242"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_alagyaz_mijnatun",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Mijnatun",
+      "en": "Mijnatun",
+      "slug": "mijnatun"
+    },
+    "code": {
+      "id": "AM02_alagyaz_mijnatun",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_alagyaz",
+      "level": 2,
+      "name": {
+        "local": "Alagyaz",
+        "en": "Alagyaz",
+        "slug": "alagyaz"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_alagyaz",
+        "level": 2,
+        "name": {
+          "local": "Alagyaz",
+          "en": "Alagyaz",
+          "slug": "alagyaz"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.695",
+      "lon": "44.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_alagyaz_mirak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Mirak",
+      "en": "Mirak",
+      "slug": "mirak"
+    },
+    "code": {
+      "id": "AM02_alagyaz_mirak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_alagyaz",
+      "level": 2,
+      "name": {
+        "local": "Alagyaz",
+        "en": "Alagyaz",
+        "slug": "alagyaz"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_alagyaz",
+        "level": 2,
+        "name": {
+          "local": "Alagyaz",
+          "en": "Alagyaz",
+          "slug": "alagyaz"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.645",
+      "lon": "44.324"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_alagyaz_rya-taza",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Rya Taza",
+      "en": "Rya Taza",
+      "slug": "rya-taza"
+    },
+    "code": {
+      "id": "AM02_alagyaz_rya-taza",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_alagyaz",
+      "level": 2,
+      "name": {
+        "local": "Alagyaz",
+        "en": "Alagyaz",
+        "slug": "alagyaz"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_alagyaz",
+        "level": 2,
+        "name": {
+          "local": "Alagyaz",
+          "en": "Alagyaz",
+          "slug": "alagyaz"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.472",
+      "lon": "44.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_alagyaz_sadunts",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Sadunts",
+      "en": "Sadunts",
+      "slug": "sadunts"
+    },
+    "code": {
+      "id": "AM02_alagyaz_sadunts",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_alagyaz",
+      "level": 2,
+      "name": {
+        "local": "Alagyaz",
+        "en": "Alagyaz",
+        "slug": "alagyaz"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_alagyaz",
+        "level": 2,
+        "name": {
+          "local": "Alagyaz",
+          "en": "Alagyaz",
+          "slug": "alagyaz"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.651",
+      "lon": "44.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_alagyaz_shenkani",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shenkani",
+      "en": "Shenkani",
+      "slug": "shenkani"
+    },
+    "code": {
+      "id": "AM02_alagyaz_shenkani",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_alagyaz",
+      "level": 2,
+      "name": {
+        "local": "Alagyaz",
+        "en": "Alagyaz",
+        "slug": "alagyaz"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_alagyaz",
+        "level": 2,
+        "name": {
+          "local": "Alagyaz",
+          "en": "Alagyaz",
+          "slug": "alagyaz"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.643",
+      "lon": "44.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_alagyaz_sipan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Sipan",
+      "en": "Sipan",
+      "slug": "sipan"
+    },
+    "code": {
+      "id": "AM02_alagyaz_sipan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_alagyaz",
+      "level": 2,
+      "name": {
+        "local": "Alagyaz",
+        "en": "Alagyaz",
+        "slug": "alagyaz"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_alagyaz",
+        "level": 2,
+        "name": {
+          "local": "Alagyaz",
+          "en": "Alagyaz",
+          "slug": "alagyaz"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.722",
+      "lon": "44.27"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

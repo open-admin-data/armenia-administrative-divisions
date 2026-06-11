@@ -1,0 +1,47 @@
+{
+  "id": "AM07_hrazdan",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Hrazdan",
+    "en": "Hrazdan",
+    "slug": "hrazdan"
+  },
+  "code": {
+    "id": "AM07_hrazdan",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM07",
+    "level": 1,
+    "name": {
+      "local": "Կոտայք",
+      "en": "Kotayk",
+      "slug": "kotayk-am07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM07",
+      "level": 1,
+      "name": {
+        "local": "Կոտայք",
+        "en": "Kotayk",
+        "slug": "kotayk-am07"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.5",
+    "lon": "44.767"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,454 @@
+# Shirak — Armenia Administrative Divisions
+
+> 5 communitys, 105 settlements
+> Code: AM08
+> Coordinates: 40.797, 43.868
+> Last updated: 2026-06-11. License: CC-BY-4.0.
+
+## Communitys
+
+### Akhuryan
+
+Code: AM08_akhuryan, Coordinates: 40.781, 43.896
+Settlements: 35
+
+#### Akhurik
+
+Code: AM08_akhuryan_akhurik, Coordinates: 40.75, 43.783
+
+#### Akhuryan
+
+Code: AM08_akhuryan_akhuryan, Coordinates: 40.78, 43.9
+
+#### Akhuryan kayaran
+
+Code: AM08_akhuryan_akhuryan-kayaran, Coordinates: 40.797, 43.868
+
+#### Arapi
+
+Code: AM08_akhuryan_arapi, Coordinates: 40.797, 43.868
+
+#### Arevik
+
+Code: AM08_akhuryan_arevik, Coordinates: 40.736, 43.893
+
+#### Aygabats
+
+Code: AM08_akhuryan_aygabats, Coordinates: 40.7, 43.9
+
+#### Azatan
+
+Code: AM08_akhuryan_azatan, Coordinates: 40.724, 43.821
+
+#### Basen
+
+Code: AM08_akhuryan_basen, Coordinates: 40.765, 43.991
+
+#### Bayandur
+
+Code: AM08_akhuryan_bayandur, Coordinates: 40.701, 43.773
+
+#### Beniamin
+
+Code: AM08_akhuryan_beniamin, Coordinates: 40.683, 43.85
+
+#### Getk
+
+Code: AM08_akhuryan_getk, Coordinates: 40.733, 43.783
+
+#### Gharibjanyan
+
+Code: AM08_akhuryan_gharibjanyan, Coordinates: 40.746, 43.797
+
+#### Hatsik
+
+Code: AM08_akhuryan_hatsik, Coordinates: 40.847, 43.874
+
+#### Hatsikavan
+
+Code: AM08_akhuryan_hatsikavan, Coordinates: 40.852, 43.861
+
+#### Haykavan
+
+Code: AM08_akhuryan_haykavan, Coordinates: 40.756, 43.77
+
+#### Hovit
+
+Code: AM08_akhuryan_hovit, Coordinates: 40.767, 44
+
+#### Hovuni
+
+Code: AM08_akhuryan_hovuni, Coordinates: 40.867, 43.8
+
+#### Jajur
+
+Code: AM08_akhuryan_jajur, Coordinates: 40.797, 43.868
+
+#### Jajuravan
+
+Code: AM08_akhuryan_jajuravan, Coordinates: 40.797, 43.868
+
+#### Jrarat
+
+Code: AM08_akhuryan_jrarat, Coordinates: 40.797, 43.868
+
+#### Kamo
+
+Code: AM08_akhuryan_kamo, Coordinates: 40.828, 43.948
+
+#### Kaps
+
+Code: AM08_akhuryan_kaps, Coordinates: 40.867, 43.717
+
+#### Karmrakar
+
+Code: AM08_akhuryan_karmrakar, Coordinates: 40.867, 43.883
+
+#### Karnut
+
+Code: AM08_akhuryan_karnut, Coordinates: 40.797, 43.868
+
+#### Keti
+
+Code: AM08_akhuryan_keti, Coordinates: 40.884, 43.849
+
+#### Krashen
+
+Code: AM08_akhuryan_krashen, Coordinates: 40.867, 43.95
+
+#### Lernut
+
+Code: AM08_akhuryan_lernut, Coordinates: 40.797, 43.868
+
+#### Marmashen
+
+Code: AM08_akhuryan_marmashen, Coordinates: 40.837, 43.772
+
+#### Mayisyan
+
+Code: AM08_akhuryan_mayisyan, Coordinates: 40.162, 44.088
+
+#### Mets Sariar
+
+Code: AM08_akhuryan_mets-sariar, Coordinates: 40.893, 43.953
+
+#### Pokrashen
+
+Code: AM08_akhuryan_pokrashen, Coordinates: 40.9, 43.883
+
+#### Shirak
+
+Code: AM08_akhuryan_shirak, Coordinates: 40.848, 43.921
+
+#### Vahramaberd
+
+Code: AM08_akhuryan_vahramaberd, Coordinates: 40.85, 43.75
+
+#### Voskehask
+
+Code: AM08_akhuryan_voskehask, Coordinates: 40.738, 43.776
+
+#### Yerazgavors
+
+Code: AM08_akhuryan_yerazgavors, Coordinates: 40.7, 43.767
+
+### Amasia
+
+Code: AM08_amasia, Coordinates: 40.083, 43.967
+Settlements: 26
+
+#### Aghvorik
+
+Code: AM08_amasia_aghvorik, Coordinates: 41.076, 43.755
+
+#### Alvar
+
+Code: AM08_amasia_alvar, Coordinates: 41.051, 43.749
+
+#### Amasia
+
+Code: AM08_amasia_amasia, Coordinates: 40.954, 43.787
+
+#### Aravet
+
+Code: AM08_amasia_aravet, Coordinates: 40.797, 43.868
+
+#### Ardenis
+
+Code: AM08_amasia_ardenis, Coordinates: 41.079, 43.724
+
+#### Aregnadem
+
+Code: AM08_amasia_aregnadem, Coordinates: 40.929, 43.749
+
+#### Bandivan
+
+Code: AM08_amasia_bandivan, Coordinates: 40.956, 43.803
+
+#### Berdashen
+
+Code: AM08_amasia_berdashen, Coordinates: 41.054, 43.669
+
+#### Byurakn
+
+Code: AM08_amasia_byurakn, Coordinates: 40.869, 43.707
+
+#### Darik
+
+Code: AM08_amasia_darik, Coordinates: 41.123, 43.673
+
+#### Garnarich
+
+Code: AM08_amasia_garnarich, Coordinates: 40.797, 43.868
+
+#### Gtashen
+
+Code: AM08_amasia_gtashen, Coordinates: 40.919, 43.717
+
+#### Hoghmik
+
+Code: AM08_amasia_hoghmik, Coordinates: 40.917, 43.817
+
+#### Hovtun
+
+Code: AM08_amasia_hovtun, Coordinates: 40.967, 43.817
+
+#### Jradzor
+
+Code: AM08_amasia_jradzor, Coordinates: 40.915, 43.772
+
+#### Kamkhut
+
+Code: AM08_amasia_kamkhut, Coordinates: 40.9, 43.7
+
+#### Lorasar
+
+Code: AM08_amasia_lorasar, Coordinates: 40.797, 43.868
+
+#### Meghrashat
+
+Code: AM08_amasia_meghrashat, Coordinates: 40.85, 43.7
+
+#### Paghakn
+
+Code: AM08_amasia_paghakn, Coordinates: 41.067, 43.65
+
+#### Shaghik
+
+Code: AM08_amasia_shaghik, Coordinates: 41.048, 43.586
+
+#### Tsaghkut
+
+Code: AM08_amasia_tsaghkut, Coordinates: 41.097, 43.616
+
+#### Voghji
+
+Code: AM08_amasia_voghji, Coordinates: 40.797, 43.868
+
+#### Yeghnajur
+
+Code: AM08_amasia_yeghnajur, Coordinates: 41.089, 43.561
+
+#### Yerizak
+
+Code: AM08_amasia_yerizak, Coordinates: 40.797, 43.868
+
+#### Zarishat
+
+Code: AM08_amasia_zarishat, Coordinates: 41.002, 43.659
+
+#### Zorakert
+
+Code: AM08_amasia_zorakert, Coordinates: 41.093, 43.66
+
+### Ani
+
+Code: AM08_ani, Coordinates: 40.797, 43.868
+Settlements: 19
+
+#### Aghin
+
+Code: AM08_ani_aghin, Coordinates: 40.59, 43.698
+
+#### Aniavan
+
+Code: AM08_ani_aniavan, Coordinates: 40.467, 43.642
+
+#### Anipemza
+
+Code: AM08_ani_anipemza, Coordinates: 40.449, 43.604
+
+#### Bagravan
+
+Code: AM08_ani_bagravan, Coordinates: 40.48, 43.671
+
+#### Bardzrashen
+
+Code: AM08_ani_bardzrashen, Coordinates: 40.085, 44.579
+
+#### Dzithankov
+
+Code: AM08_ani_dzithankov, Coordinates: 40.516, 43.813
+
+#### Dzorakap
+
+Code: AM08_ani_dzorakap, Coordinates: 40.567, 43.867
+
+#### Gusanagyugh
+
+Code: AM08_ani_gusanagyugh, Coordinates: 40.669, 43.788
+
+#### Haykadzor
+
+Code: AM08_ani_haykadzor, Coordinates: 40.538, 43.661
+
+#### Isahakyan
+
+Code: AM08_ani_isahakyan, Coordinates: 40.617, 43.725
+
+#### Jrapi
+
+Code: AM08_ani_jrapi, Coordinates: 40.557, 43.683
+
+#### Karaberd
+
+Code: AM08_ani_karaberd, Coordinates: 40.848, 44.522
+
+#### Lanjik
+
+Code: AM08_ani_lanjik, Coordinates: 40.509, 43.856
+
+#### Lusaghbyur
+
+Code: AM08_ani_lusaghbyur, Coordinates: 40.646, 43.749
+
+#### Maralik
+
+Code: AM08_ani_maralik, Coordinates: 40.572, 43.867
+
+#### Norshen
+
+Code: AM08_ani_norshen, Coordinates: 40.539, 43.596
+
+#### Sarakap
+
+Code: AM08_ani_sarakap, Coordinates: 40.556, 43.721
+
+#### Sarnaghbyur
+
+Code: AM08_ani_sarnaghbyur, Coordinates: 40.524, 43.912
+
+#### Shirakavan
+
+Code: AM08_ani_shirakavan, Coordinates: 40.659, 43.739
+
+### Artik
+
+Code: AM08_artik, Coordinates: 40.617, 43.976
+Settlements: 24
+
+#### Anushavan
+
+Code: AM08_artik_anushavan, Coordinates: 40.642, 43.982
+
+#### Arevshat
+
+Code: AM08_artik_arevshat, Coordinates: 40.649, 44.044
+
+#### Artik
+
+Code: AM08_artik_artik, Coordinates: 40.619, 43.972
+
+#### Geghanist
+
+Code: AM08_artik_geghanist, Coordinates: 40.685, 44.024
+
+#### Getap
+
+Code: AM08_artik_getap, Coordinates: 40.387, 43.622
+
+#### Harich
+
+Code: AM08_artik_harich, Coordinates: 40.797, 43.868
+
+#### Haykasar
+
+Code: AM08_artik_haykasar, Coordinates: 40.6, 43.883
+
+#### Hayrenyats
+
+Code: AM08_artik_hayrenyats, Coordinates: 40.633, 43.871
+
+#### Horom
+
+Code: AM08_artik_horom, Coordinates: 40.797, 43.868
+
+#### Hovtashen
+
+Code: AM08_artik_hovtashen, Coordinates: 40.667, 43.9
+
+#### Lernakert
+
+Code: AM08_artik_lernakert, Coordinates: 40.797, 43.868
+
+#### Lusakert
+
+Code: AM08_artik_lusakert, Coordinates: 40.667, 43.867
+
+#### Meghrashen
+
+Code: AM08_artik_meghrashen, Coordinates: 40.676, 43.949
+
+#### Mets Mantash
+
+Code: AM08_artik_mets-mantash, Coordinates: 40.797, 43.868
+
+#### Nahapetavan
+
+Code: AM08_artik_nahapetavan, Coordinates: 40.6, 44.017
+
+#### Nor Kyank
+
+Code: AM08_artik_nor-kyank, Coordinates: 40.797, 43.868
+
+#### Panik
+
+Code: AM08_artik_panik, Coordinates: 40.656, 43.936
+
+#### Pemzashen
+
+Code: AM08_artik_pemzashen, Coordinates: 40.593, 43.94
+
+#### Pokr Mantash
+
+Code: AM08_artik_pokr-mantash, Coordinates: 40.797, 43.868
+
+#### Saralanj
+
+Code: AM08_artik_saralanj, Coordinates: 40.603, 44.393
+
+#### Saratak
+
+Code: AM08_artik_saratak, Coordinates: 40.67, 43.866
+
+#### Spandaryan
+
+Code: AM08_artik_spandaryan, Coordinates: 39.622, 45.905
+
+#### Tufashen
+
+Code: AM08_artik_tufashen, Coordinates: 40.6, 43.9
+
+#### Vardakar
+
+Code: AM08_artik_vardakar, Coordinates: 40.667, 43.917
+
+### Gyumri
+
+Code: AM08_gyumri, Coordinates: 40.789, 43.847
+Settlements: 1
+
+#### Gyumri
+
+Code: AM08_gyumri_gyumri, Coordinates: 40.794, 43.845
+

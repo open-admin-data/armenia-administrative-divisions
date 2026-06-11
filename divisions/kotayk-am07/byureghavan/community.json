@@ -1,0 +1,47 @@
+{
+  "id": "AM07_byureghavan",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Byureghavan",
+    "en": "Byureghavan",
+    "slug": "byureghavan"
+  },
+  "code": {
+    "id": "AM07_byureghavan",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM07",
+    "level": 1,
+    "name": {
+      "local": "Կոտայք",
+      "en": "Kotayk",
+      "slug": "kotayk-am07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM07",
+      "level": 1,
+      "name": {
+        "local": "Կոտայք",
+        "en": "Kotayk",
+        "slug": "kotayk-am07"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.315",
+    "lon": "44.594"
+  },
+  "metadata": {},
+  "source": {}
+}

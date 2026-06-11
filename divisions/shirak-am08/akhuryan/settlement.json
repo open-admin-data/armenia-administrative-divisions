@@ -1,0 +1,1892 @@
+[
+  {
+    "id": "AM08_akhuryan_akhurik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Akhurik",
+      "en": "Akhurik",
+      "slug": "akhurik"
+    },
+    "code": {
+      "id": "AM08_akhuryan_akhurik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.75",
+      "lon": "43.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_akhuryan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Akhuryan",
+      "en": "Akhuryan",
+      "slug": "akhuryan"
+    },
+    "code": {
+      "id": "AM08_akhuryan_akhuryan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.78",
+      "lon": "43.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_akhuryan-kayaran",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Akhuryan kayaran",
+      "en": "Akhuryan kayaran",
+      "slug": "akhuryan-kayaran"
+    },
+    "code": {
+      "id": "AM08_akhuryan_akhuryan-kayaran",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.797",
+      "lon": "43.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_arapi",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Arapi",
+      "en": "Arapi",
+      "slug": "arapi"
+    },
+    "code": {
+      "id": "AM08_akhuryan_arapi",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.797",
+      "lon": "43.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_arevik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Arevik",
+      "en": "Arevik",
+      "slug": "arevik"
+    },
+    "code": {
+      "id": "AM08_akhuryan_arevik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.736",
+      "lon": "43.893"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_aygabats",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aygabats",
+      "en": "Aygabats",
+      "slug": "aygabats"
+    },
+    "code": {
+      "id": "AM08_akhuryan_aygabats",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.7",
+      "lon": "43.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_azatan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Azatan",
+      "en": "Azatan",
+      "slug": "azatan"
+    },
+    "code": {
+      "id": "AM08_akhuryan_azatan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.724",
+      "lon": "43.821"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_basen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Basen",
+      "en": "Basen",
+      "slug": "basen"
+    },
+    "code": {
+      "id": "AM08_akhuryan_basen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.765",
+      "lon": "43.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_bayandur",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Bayandur",
+      "en": "Bayandur",
+      "slug": "bayandur"
+    },
+    "code": {
+      "id": "AM08_akhuryan_bayandur",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.701",
+      "lon": "43.773"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_beniamin",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Beniamin",
+      "en": "Beniamin",
+      "slug": "beniamin"
+    },
+    "code": {
+      "id": "AM08_akhuryan_beniamin",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.683",
+      "lon": "43.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_getk",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Getk",
+      "en": "Getk",
+      "slug": "getk"
+    },
+    "code": {
+      "id": "AM08_akhuryan_getk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.733",
+      "lon": "43.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_gharibjanyan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Gharibjanyan",
+      "en": "Gharibjanyan",
+      "slug": "gharibjanyan"
+    },
+    "code": {
+      "id": "AM08_akhuryan_gharibjanyan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.746",
+      "lon": "43.797"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_hatsik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hatsik",
+      "en": "Hatsik",
+      "slug": "hatsik"
+    },
+    "code": {
+      "id": "AM08_akhuryan_hatsik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.847",
+      "lon": "43.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_hatsikavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hatsikavan",
+      "en": "Hatsikavan",
+      "slug": "hatsikavan"
+    },
+    "code": {
+      "id": "AM08_akhuryan_hatsikavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.852",
+      "lon": "43.861"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_haykavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Haykavan",
+      "en": "Haykavan",
+      "slug": "haykavan"
+    },
+    "code": {
+      "id": "AM08_akhuryan_haykavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.756",
+      "lon": "43.77"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_hovit",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hovit",
+      "en": "Hovit",
+      "slug": "hovit"
+    },
+    "code": {
+      "id": "AM08_akhuryan_hovit",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.767",
+      "lon": "44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_hovuni",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hovuni",
+      "en": "Hovuni",
+      "slug": "hovuni"
+    },
+    "code": {
+      "id": "AM08_akhuryan_hovuni",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.867",
+      "lon": "43.8"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_jajur",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Jajur",
+      "en": "Jajur",
+      "slug": "jajur"
+    },
+    "code": {
+      "id": "AM08_akhuryan_jajur",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.797",
+      "lon": "43.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_jajuravan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Jajuravan",
+      "en": "Jajuravan",
+      "slug": "jajuravan"
+    },
+    "code": {
+      "id": "AM08_akhuryan_jajuravan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.797",
+      "lon": "43.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_jrarat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Jrarat",
+      "en": "Jrarat",
+      "slug": "jrarat"
+    },
+    "code": {
+      "id": "AM08_akhuryan_jrarat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.797",
+      "lon": "43.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_kamo",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kamo",
+      "en": "Kamo",
+      "slug": "kamo"
+    },
+    "code": {
+      "id": "AM08_akhuryan_kamo",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.828",
+      "lon": "43.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_kaps",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kaps",
+      "en": "Kaps",
+      "slug": "kaps"
+    },
+    "code": {
+      "id": "AM08_akhuryan_kaps",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.867",
+      "lon": "43.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_karmrakar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Karmrakar",
+      "en": "Karmrakar",
+      "slug": "karmrakar"
+    },
+    "code": {
+      "id": "AM08_akhuryan_karmrakar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.867",
+      "lon": "43.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_karnut",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Karnut",
+      "en": "Karnut",
+      "slug": "karnut"
+    },
+    "code": {
+      "id": "AM08_akhuryan_karnut",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.797",
+      "lon": "43.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_keti",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Keti",
+      "en": "Keti",
+      "slug": "keti"
+    },
+    "code": {
+      "id": "AM08_akhuryan_keti",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.884",
+      "lon": "43.849"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_krashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Krashen",
+      "en": "Krashen",
+      "slug": "krashen"
+    },
+    "code": {
+      "id": "AM08_akhuryan_krashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.867",
+      "lon": "43.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_lernut",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lernut",
+      "en": "Lernut",
+      "slug": "lernut"
+    },
+    "code": {
+      "id": "AM08_akhuryan_lernut",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.797",
+      "lon": "43.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_marmashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Marmashen",
+      "en": "Marmashen",
+      "slug": "marmashen"
+    },
+    "code": {
+      "id": "AM08_akhuryan_marmashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.837",
+      "lon": "43.772"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_mayisyan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Mayisyan",
+      "en": "Mayisyan",
+      "slug": "mayisyan"
+    },
+    "code": {
+      "id": "AM08_akhuryan_mayisyan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.162",
+      "lon": "44.088"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_mets-sariar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Mets Sariar",
+      "en": "Mets Sariar",
+      "slug": "mets-sariar"
+    },
+    "code": {
+      "id": "AM08_akhuryan_mets-sariar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.893",
+      "lon": "43.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_pokrashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Pokrashen",
+      "en": "Pokrashen",
+      "slug": "pokrashen"
+    },
+    "code": {
+      "id": "AM08_akhuryan_pokrashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.9",
+      "lon": "43.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_shirak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shirak",
+      "en": "Shirak",
+      "slug": "shirak"
+    },
+    "code": {
+      "id": "AM08_akhuryan_shirak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.848",
+      "lon": "43.921"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_vahramaberd",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vahramaberd",
+      "en": "Vahramaberd",
+      "slug": "vahramaberd"
+    },
+    "code": {
+      "id": "AM08_akhuryan_vahramaberd",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.85",
+      "lon": "43.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_voskehask",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Voskehask",
+      "en": "Voskehask",
+      "slug": "voskehask"
+    },
+    "code": {
+      "id": "AM08_akhuryan_voskehask",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.738",
+      "lon": "43.776"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_akhuryan_yerazgavors",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Yerazgavors",
+      "en": "Yerazgavors",
+      "slug": "yerazgavors"
+    },
+    "code": {
+      "id": "AM08_akhuryan_yerazgavors",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_akhuryan",
+      "level": 2,
+      "name": {
+        "local": "Akhuryan",
+        "en": "Akhuryan",
+        "slug": "akhuryan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_akhuryan",
+        "level": 2,
+        "name": {
+          "local": "Akhuryan",
+          "en": "Akhuryan",
+          "slug": "akhuryan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.7",
+      "lon": "43.767"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

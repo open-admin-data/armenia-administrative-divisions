@@ -1,0 +1,47 @@
+{
+  "id": "AM11_noyemberyan",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Noyemberyan",
+    "en": "Noyemberyan",
+    "slug": "noyemberyan"
+  },
+  "code": {
+    "id": "AM11_noyemberyan",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM11",
+    "level": 1,
+    "name": {
+      "local": "Տավուշ",
+      "en": "Tavush",
+      "slug": "tavush-am11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM11",
+      "level": 1,
+      "name": {
+        "local": "Տավուշ",
+        "en": "Tavush",
+        "slug": "tavush-am11"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 18
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "41.172",
+    "lon": "44.994"
+  },
+  "metadata": {},
+  "source": {}
+}

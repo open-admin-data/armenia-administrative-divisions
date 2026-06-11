@@ -1,0 +1,47 @@
+{
+  "id": "AM06_gyulagarak",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Gyulagarak",
+    "en": "Gyulagarak",
+    "slug": "gyulagarak"
+  },
+  "code": {
+    "id": "AM06_gyulagarak",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM06",
+    "level": 1,
+    "name": {
+      "local": "Լոռի",
+      "en": "Lori",
+      "slug": "lori-am06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM06",
+      "level": 1,
+      "name": {
+        "local": "Լոռի",
+        "en": "Lori",
+        "slug": "lori-am06"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.965",
+    "lon": "44.47"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,974 @@
+[
+  {
+    "id": "AM11_noyemberyan_archis",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Archis",
+      "en": "Archis",
+      "slug": "archis"
+    },
+    "code": {
+      "id": "AM11_noyemberyan_archis",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_noyemberyan",
+      "level": 2,
+      "name": {
+        "local": "Noyemberyan",
+        "en": "Noyemberyan",
+        "slug": "noyemberyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_noyemberyan",
+        "level": 2,
+        "name": {
+          "local": "Noyemberyan",
+          "en": "Noyemberyan",
+          "slug": "noyemberyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.164",
+      "lon": "44.873"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_noyemberyan_ayrum",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Ayrum",
+      "en": "Ayrum",
+      "slug": "ayrum"
+    },
+    "code": {
+      "id": "AM11_noyemberyan_ayrum",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_noyemberyan",
+      "level": 2,
+      "name": {
+        "local": "Noyemberyan",
+        "en": "Noyemberyan",
+        "slug": "noyemberyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_noyemberyan",
+        "level": 2,
+        "name": {
+          "local": "Noyemberyan",
+          "en": "Noyemberyan",
+          "slug": "noyemberyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.195",
+      "lon": "44.892"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_noyemberyan_baghanis",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Baghanis",
+      "en": "Baghanis",
+      "slug": "baghanis"
+    },
+    "code": {
+      "id": "AM11_noyemberyan_baghanis",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_noyemberyan",
+      "level": 2,
+      "name": {
+        "local": "Noyemberyan",
+        "en": "Noyemberyan",
+        "slug": "noyemberyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_noyemberyan",
+        "level": 2,
+        "name": {
+          "local": "Noyemberyan",
+          "en": "Noyemberyan",
+          "slug": "noyemberyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.117",
+      "lon": "45.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_noyemberyan_bagratashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Bagratashen",
+      "en": "Bagratashen",
+      "slug": "bagratashen"
+    },
+    "code": {
+      "id": "AM11_noyemberyan_bagratashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_noyemberyan",
+      "level": 2,
+      "name": {
+        "local": "Noyemberyan",
+        "en": "Noyemberyan",
+        "slug": "noyemberyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_noyemberyan",
+        "level": 2,
+        "name": {
+          "local": "Noyemberyan",
+          "en": "Noyemberyan",
+          "slug": "noyemberyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.246",
+      "lon": "44.821"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_noyemberyan_barekamavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Barekamavan",
+      "en": "Barekamavan",
+      "slug": "barekamavan"
+    },
+    "code": {
+      "id": "AM11_noyemberyan_barekamavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_noyemberyan",
+      "level": 2,
+      "name": {
+        "local": "Noyemberyan",
+        "en": "Noyemberyan",
+        "slug": "noyemberyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_noyemberyan",
+        "level": 2,
+        "name": {
+          "local": "Noyemberyan",
+          "en": "Noyemberyan",
+          "slug": "noyemberyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.179",
+      "lon": "45.11"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_noyemberyan_berdavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Berdavan",
+      "en": "Berdavan",
+      "slug": "berdavan"
+    },
+    "code": {
+      "id": "AM11_noyemberyan_berdavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_noyemberyan",
+      "level": 2,
+      "name": {
+        "local": "Noyemberyan",
+        "en": "Noyemberyan",
+        "slug": "noyemberyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_noyemberyan",
+        "level": 2,
+        "name": {
+          "local": "Noyemberyan",
+          "en": "Noyemberyan",
+          "slug": "noyemberyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.203",
+      "lon": "45.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_noyemberyan_debedavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Debedavan",
+      "en": "Debedavan",
+      "slug": "debedavan"
+    },
+    "code": {
+      "id": "AM11_noyemberyan_debedavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_noyemberyan",
+      "level": 2,
+      "name": {
+        "local": "Noyemberyan",
+        "en": "Noyemberyan",
+        "slug": "noyemberyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_noyemberyan",
+        "level": 2,
+        "name": {
+          "local": "Noyemberyan",
+          "en": "Noyemberyan",
+          "slug": "noyemberyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.97",
+      "lon": "45.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_noyemberyan_deghdzavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Deghdzavan",
+      "en": "Deghdzavan",
+      "slug": "deghdzavan"
+    },
+    "code": {
+      "id": "AM11_noyemberyan_deghdzavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_noyemberyan",
+      "level": 2,
+      "name": {
+        "local": "Noyemberyan",
+        "en": "Noyemberyan",
+        "slug": "noyemberyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_noyemberyan",
+        "level": 2,
+        "name": {
+          "local": "Noyemberyan",
+          "en": "Noyemberyan",
+          "slug": "noyemberyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.233",
+      "lon": "44.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_noyemberyan_dovegh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Dovegh",
+      "en": "Dovegh",
+      "slug": "dovegh"
+    },
+    "code": {
+      "id": "AM11_noyemberyan_dovegh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_noyemberyan",
+      "level": 2,
+      "name": {
+        "local": "Noyemberyan",
+        "en": "Noyemberyan",
+        "slug": "noyemberyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_noyemberyan",
+        "level": 2,
+        "name": {
+          "local": "Noyemberyan",
+          "en": "Noyemberyan",
+          "slug": "noyemberyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.183",
+      "lon": "45.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_noyemberyan_haghtanak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Haghtanak",
+      "en": "Haghtanak",
+      "slug": "haghtanak"
+    },
+    "code": {
+      "id": "AM11_noyemberyan_haghtanak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_noyemberyan",
+      "level": 2,
+      "name": {
+        "local": "Noyemberyan",
+        "en": "Noyemberyan",
+        "slug": "noyemberyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_noyemberyan",
+        "level": 2,
+        "name": {
+          "local": "Noyemberyan",
+          "en": "Noyemberyan",
+          "slug": "noyemberyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.224",
+      "lon": "44.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_noyemberyan_jujevan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Jujevan",
+      "en": "Jujevan",
+      "slug": "jujevan"
+    },
+    "code": {
+      "id": "AM11_noyemberyan_jujevan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_noyemberyan",
+      "level": 2,
+      "name": {
+        "local": "Noyemberyan",
+        "en": "Noyemberyan",
+        "slug": "noyemberyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_noyemberyan",
+        "level": 2,
+        "name": {
+          "local": "Noyemberyan",
+          "en": "Noyemberyan",
+          "slug": "noyemberyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.132",
+      "lon": "45.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_noyemberyan_koghb",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Koghb",
+      "en": "Koghb",
+      "slug": "koghb"
+    },
+    "code": {
+      "id": "AM11_noyemberyan_koghb",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_noyemberyan",
+      "level": 2,
+      "name": {
+        "local": "Noyemberyan",
+        "en": "Noyemberyan",
+        "slug": "noyemberyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_noyemberyan",
+        "level": 2,
+        "name": {
+          "local": "Noyemberyan",
+          "en": "Noyemberyan",
+          "slug": "noyemberyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.183",
+      "lon": "44.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_noyemberyan_koti",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Koti",
+      "en": "Koti",
+      "slug": "koti"
+    },
+    "code": {
+      "id": "AM11_noyemberyan_koti",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_noyemberyan",
+      "level": 2,
+      "name": {
+        "local": "Noyemberyan",
+        "en": "Noyemberyan",
+        "slug": "noyemberyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_noyemberyan",
+        "level": 2,
+        "name": {
+          "local": "Noyemberyan",
+          "en": "Noyemberyan",
+          "slug": "noyemberyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.136",
+      "lon": "45.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_noyemberyan_lchkadzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lchkadzor",
+      "en": "Lchkadzor",
+      "slug": "lchkadzor"
+    },
+    "code": {
+      "id": "AM11_noyemberyan_lchkadzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_noyemberyan",
+      "level": 2,
+      "name": {
+        "local": "Noyemberyan",
+        "en": "Noyemberyan",
+        "slug": "noyemberyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_noyemberyan",
+        "level": 2,
+        "name": {
+          "local": "Noyemberyan",
+          "en": "Noyemberyan",
+          "slug": "noyemberyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.167",
+      "lon": "44.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_noyemberyan_ptghavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Ptghavan",
+      "en": "Ptghavan",
+      "slug": "ptghavan"
+    },
+    "code": {
+      "id": "AM11_noyemberyan_ptghavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_noyemberyan",
+      "level": 2,
+      "name": {
+        "local": "Noyemberyan",
+        "en": "Noyemberyan",
+        "slug": "noyemberyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_noyemberyan",
+        "level": 2,
+        "name": {
+          "local": "Noyemberyan",
+          "en": "Noyemberyan",
+          "slug": "noyemberyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.217",
+      "lon": "44.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_noyemberyan_voskepar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Voskepar",
+      "en": "Voskepar",
+      "slug": "voskepar"
+    },
+    "code": {
+      "id": "AM11_noyemberyan_voskepar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_noyemberyan",
+      "level": 2,
+      "name": {
+        "local": "Noyemberyan",
+        "en": "Noyemberyan",
+        "slug": "noyemberyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_noyemberyan",
+        "level": 2,
+        "name": {
+          "local": "Noyemberyan",
+          "en": "Noyemberyan",
+          "slug": "noyemberyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.065",
+      "lon": "45.057"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_noyemberyan_voskevan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Voskevan",
+      "en": "Voskevan",
+      "slug": "voskevan"
+    },
+    "code": {
+      "id": "AM11_noyemberyan_voskevan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_noyemberyan",
+      "level": 2,
+      "name": {
+        "local": "Noyemberyan",
+        "en": "Noyemberyan",
+        "slug": "noyemberyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_noyemberyan",
+        "level": 2,
+        "name": {
+          "local": "Noyemberyan",
+          "en": "Noyemberyan",
+          "slug": "noyemberyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.119",
+      "lon": "45.065"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_noyemberyan_zorakan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Zorakan",
+      "en": "Zorakan",
+      "slug": "zorakan"
+    },
+    "code": {
+      "id": "AM11_noyemberyan_zorakan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_noyemberyan",
+      "level": 2,
+      "name": {
+        "local": "Noyemberyan",
+        "en": "Noyemberyan",
+        "slug": "noyemberyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_noyemberyan",
+        "level": 2,
+        "name": {
+          "local": "Noyemberyan",
+          "en": "Noyemberyan",
+          "slug": "noyemberyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.217",
+      "lon": "44.933"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

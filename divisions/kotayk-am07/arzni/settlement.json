@@ -1,0 +1,56 @@
+[
+  {
+    "id": "AM07_arzni_arzni",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Arzni",
+      "en": "Arzni",
+      "slug": "arzni"
+    },
+    "code": {
+      "id": "AM07_arzni_arzni",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_arzni",
+      "level": 2,
+      "name": {
+        "local": "Arzni",
+        "en": "Arzni",
+        "slug": "arzni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_arzni",
+        "level": 2,
+        "name": {
+          "local": "Arzni",
+          "en": "Arzni",
+          "slug": "arzni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.297",
+      "lon": "44.599"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,1298 @@
+[
+  {
+    "id": "AM08_artik_anushavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Anushavan",
+      "en": "Anushavan",
+      "slug": "anushavan"
+    },
+    "code": {
+      "id": "AM08_artik_anushavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_artik",
+      "level": 2,
+      "name": {
+        "local": "Artik",
+        "en": "Artik",
+        "slug": "artik"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_artik",
+        "level": 2,
+        "name": {
+          "local": "Artik",
+          "en": "Artik",
+          "slug": "artik"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.642",
+      "lon": "43.982"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_artik_arevshat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Arevshat",
+      "en": "Arevshat",
+      "slug": "arevshat"
+    },
+    "code": {
+      "id": "AM08_artik_arevshat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_artik",
+      "level": 2,
+      "name": {
+        "local": "Artik",
+        "en": "Artik",
+        "slug": "artik"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_artik",
+        "level": 2,
+        "name": {
+          "local": "Artik",
+          "en": "Artik",
+          "slug": "artik"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.649",
+      "lon": "44.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_artik_artik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Artik",
+      "en": "Artik",
+      "slug": "artik"
+    },
+    "code": {
+      "id": "AM08_artik_artik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_artik",
+      "level": 2,
+      "name": {
+        "local": "Artik",
+        "en": "Artik",
+        "slug": "artik"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_artik",
+        "level": 2,
+        "name": {
+          "local": "Artik",
+          "en": "Artik",
+          "slug": "artik"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.619",
+      "lon": "43.972"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_artik_geghanist",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Geghanist",
+      "en": "Geghanist",
+      "slug": "geghanist"
+    },
+    "code": {
+      "id": "AM08_artik_geghanist",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_artik",
+      "level": 2,
+      "name": {
+        "local": "Artik",
+        "en": "Artik",
+        "slug": "artik"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_artik",
+        "level": 2,
+        "name": {
+          "local": "Artik",
+          "en": "Artik",
+          "slug": "artik"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.685",
+      "lon": "44.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_artik_getap",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Getap",
+      "en": "Getap",
+      "slug": "getap"
+    },
+    "code": {
+      "id": "AM08_artik_getap",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_artik",
+      "level": 2,
+      "name": {
+        "local": "Artik",
+        "en": "Artik",
+        "slug": "artik"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_artik",
+        "level": 2,
+        "name": {
+          "local": "Artik",
+          "en": "Artik",
+          "slug": "artik"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.387",
+      "lon": "43.622"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_artik_harich",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Harich",
+      "en": "Harich",
+      "slug": "harich"
+    },
+    "code": {
+      "id": "AM08_artik_harich",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_artik",
+      "level": 2,
+      "name": {
+        "local": "Artik",
+        "en": "Artik",
+        "slug": "artik"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_artik",
+        "level": 2,
+        "name": {
+          "local": "Artik",
+          "en": "Artik",
+          "slug": "artik"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.797",
+      "lon": "43.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_artik_haykasar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Haykasar",
+      "en": "Haykasar",
+      "slug": "haykasar"
+    },
+    "code": {
+      "id": "AM08_artik_haykasar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_artik",
+      "level": 2,
+      "name": {
+        "local": "Artik",
+        "en": "Artik",
+        "slug": "artik"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_artik",
+        "level": 2,
+        "name": {
+          "local": "Artik",
+          "en": "Artik",
+          "slug": "artik"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.6",
+      "lon": "43.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_artik_hayrenyats",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hayrenyats",
+      "en": "Hayrenyats",
+      "slug": "hayrenyats"
+    },
+    "code": {
+      "id": "AM08_artik_hayrenyats",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_artik",
+      "level": 2,
+      "name": {
+        "local": "Artik",
+        "en": "Artik",
+        "slug": "artik"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_artik",
+        "level": 2,
+        "name": {
+          "local": "Artik",
+          "en": "Artik",
+          "slug": "artik"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.633",
+      "lon": "43.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_artik_horom",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Horom",
+      "en": "Horom",
+      "slug": "horom"
+    },
+    "code": {
+      "id": "AM08_artik_horom",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_artik",
+      "level": 2,
+      "name": {
+        "local": "Artik",
+        "en": "Artik",
+        "slug": "artik"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_artik",
+        "level": 2,
+        "name": {
+          "local": "Artik",
+          "en": "Artik",
+          "slug": "artik"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.797",
+      "lon": "43.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_artik_hovtashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hovtashen",
+      "en": "Hovtashen",
+      "slug": "hovtashen"
+    },
+    "code": {
+      "id": "AM08_artik_hovtashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_artik",
+      "level": 2,
+      "name": {
+        "local": "Artik",
+        "en": "Artik",
+        "slug": "artik"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_artik",
+        "level": 2,
+        "name": {
+          "local": "Artik",
+          "en": "Artik",
+          "slug": "artik"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.667",
+      "lon": "43.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_artik_lernakert",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lernakert",
+      "en": "Lernakert",
+      "slug": "lernakert"
+    },
+    "code": {
+      "id": "AM08_artik_lernakert",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_artik",
+      "level": 2,
+      "name": {
+        "local": "Artik",
+        "en": "Artik",
+        "slug": "artik"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_artik",
+        "level": 2,
+        "name": {
+          "local": "Artik",
+          "en": "Artik",
+          "slug": "artik"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.797",
+      "lon": "43.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_artik_lusakert",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lusakert",
+      "en": "Lusakert",
+      "slug": "lusakert"
+    },
+    "code": {
+      "id": "AM08_artik_lusakert",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_artik",
+      "level": 2,
+      "name": {
+        "local": "Artik",
+        "en": "Artik",
+        "slug": "artik"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_artik",
+        "level": 2,
+        "name": {
+          "local": "Artik",
+          "en": "Artik",
+          "slug": "artik"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.667",
+      "lon": "43.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_artik_meghrashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Meghrashen",
+      "en": "Meghrashen",
+      "slug": "meghrashen"
+    },
+    "code": {
+      "id": "AM08_artik_meghrashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_artik",
+      "level": 2,
+      "name": {
+        "local": "Artik",
+        "en": "Artik",
+        "slug": "artik"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_artik",
+        "level": 2,
+        "name": {
+          "local": "Artik",
+          "en": "Artik",
+          "slug": "artik"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.676",
+      "lon": "43.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_artik_mets-mantash",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Mets Mantash",
+      "en": "Mets Mantash",
+      "slug": "mets-mantash"
+    },
+    "code": {
+      "id": "AM08_artik_mets-mantash",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_artik",
+      "level": 2,
+      "name": {
+        "local": "Artik",
+        "en": "Artik",
+        "slug": "artik"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_artik",
+        "level": 2,
+        "name": {
+          "local": "Artik",
+          "en": "Artik",
+          "slug": "artik"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.797",
+      "lon": "43.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_artik_nahapetavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nahapetavan",
+      "en": "Nahapetavan",
+      "slug": "nahapetavan"
+    },
+    "code": {
+      "id": "AM08_artik_nahapetavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_artik",
+      "level": 2,
+      "name": {
+        "local": "Artik",
+        "en": "Artik",
+        "slug": "artik"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_artik",
+        "level": 2,
+        "name": {
+          "local": "Artik",
+          "en": "Artik",
+          "slug": "artik"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.6",
+      "lon": "44.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_artik_nor-kyank",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nor Kyank",
+      "en": "Nor Kyank",
+      "slug": "nor-kyank"
+    },
+    "code": {
+      "id": "AM08_artik_nor-kyank",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_artik",
+      "level": 2,
+      "name": {
+        "local": "Artik",
+        "en": "Artik",
+        "slug": "artik"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_artik",
+        "level": 2,
+        "name": {
+          "local": "Artik",
+          "en": "Artik",
+          "slug": "artik"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.797",
+      "lon": "43.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_artik_panik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Panik",
+      "en": "Panik",
+      "slug": "panik"
+    },
+    "code": {
+      "id": "AM08_artik_panik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_artik",
+      "level": 2,
+      "name": {
+        "local": "Artik",
+        "en": "Artik",
+        "slug": "artik"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_artik",
+        "level": 2,
+        "name": {
+          "local": "Artik",
+          "en": "Artik",
+          "slug": "artik"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.656",
+      "lon": "43.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_artik_pemzashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Pemzashen",
+      "en": "Pemzashen",
+      "slug": "pemzashen"
+    },
+    "code": {
+      "id": "AM08_artik_pemzashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_artik",
+      "level": 2,
+      "name": {
+        "local": "Artik",
+        "en": "Artik",
+        "slug": "artik"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_artik",
+        "level": 2,
+        "name": {
+          "local": "Artik",
+          "en": "Artik",
+          "slug": "artik"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.593",
+      "lon": "43.94"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_artik_pokr-mantash",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Pokr Mantash",
+      "en": "Pokr Mantash",
+      "slug": "pokr-mantash"
+    },
+    "code": {
+      "id": "AM08_artik_pokr-mantash",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_artik",
+      "level": 2,
+      "name": {
+        "local": "Artik",
+        "en": "Artik",
+        "slug": "artik"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_artik",
+        "level": 2,
+        "name": {
+          "local": "Artik",
+          "en": "Artik",
+          "slug": "artik"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.797",
+      "lon": "43.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_artik_saralanj",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Saralanj",
+      "en": "Saralanj",
+      "slug": "saralanj"
+    },
+    "code": {
+      "id": "AM08_artik_saralanj",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_artik",
+      "level": 2,
+      "name": {
+        "local": "Artik",
+        "en": "Artik",
+        "slug": "artik"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_artik",
+        "level": 2,
+        "name": {
+          "local": "Artik",
+          "en": "Artik",
+          "slug": "artik"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.603",
+      "lon": "44.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_artik_saratak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Saratak",
+      "en": "Saratak",
+      "slug": "saratak"
+    },
+    "code": {
+      "id": "AM08_artik_saratak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_artik",
+      "level": 2,
+      "name": {
+        "local": "Artik",
+        "en": "Artik",
+        "slug": "artik"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_artik",
+        "level": 2,
+        "name": {
+          "local": "Artik",
+          "en": "Artik",
+          "slug": "artik"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.67",
+      "lon": "43.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_artik_spandaryan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Spandaryan",
+      "en": "Spandaryan",
+      "slug": "spandaryan"
+    },
+    "code": {
+      "id": "AM08_artik_spandaryan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_artik",
+      "level": 2,
+      "name": {
+        "local": "Artik",
+        "en": "Artik",
+        "slug": "artik"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_artik",
+        "level": 2,
+        "name": {
+          "local": "Artik",
+          "en": "Artik",
+          "slug": "artik"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.622",
+      "lon": "45.905"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_artik_tufashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tufashen",
+      "en": "Tufashen",
+      "slug": "tufashen"
+    },
+    "code": {
+      "id": "AM08_artik_tufashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_artik",
+      "level": 2,
+      "name": {
+        "local": "Artik",
+        "en": "Artik",
+        "slug": "artik"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_artik",
+        "level": 2,
+        "name": {
+          "local": "Artik",
+          "en": "Artik",
+          "slug": "artik"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.6",
+      "lon": "43.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM08_artik_vardakar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vardakar",
+      "en": "Vardakar",
+      "slug": "vardakar"
+    },
+    "code": {
+      "id": "AM08_artik_vardakar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM08_artik",
+      "level": 2,
+      "name": {
+        "local": "Artik",
+        "en": "Artik",
+        "slug": "artik"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM08",
+        "level": 1,
+        "name": {
+          "local": "Շիրակ",
+          "en": "Shirak",
+          "slug": "shirak-am08"
+        }
+      },
+      {
+        "id": "AM08_artik",
+        "level": 2,
+        "name": {
+          "local": "Artik",
+          "en": "Artik",
+          "slug": "artik"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.667",
+      "lon": "43.917"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

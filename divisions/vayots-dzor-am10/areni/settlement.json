@@ -1,0 +1,596 @@
+[
+  {
+    "id": "AM10_areni_agarakadzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Agarakadzor",
+      "en": "Agarakadzor",
+      "slug": "agarakadzor"
+    },
+    "code": {
+      "id": "AM10_areni_agarakadzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_areni",
+      "level": 2,
+      "name": {
+        "local": "Areni",
+        "en": "Areni",
+        "slug": "areni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_areni",
+        "level": 2,
+        "name": {
+          "local": "Areni",
+          "en": "Areni",
+          "slug": "areni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.736",
+      "lon": "45.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_areni_aghavnadzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aghavnadzor",
+      "en": "Aghavnadzor",
+      "slug": "aghavnadzor"
+    },
+    "code": {
+      "id": "AM10_areni_aghavnadzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_areni",
+      "level": 2,
+      "name": {
+        "local": "Areni",
+        "en": "Areni",
+        "slug": "areni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_areni",
+        "level": 2,
+        "name": {
+          "local": "Areni",
+          "en": "Areni",
+          "slug": "areni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.584",
+      "lon": "44.691"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_areni_amaghu",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Amaghu",
+      "en": "Amaghu",
+      "slug": "amaghu"
+    },
+    "code": {
+      "id": "AM10_areni_amaghu",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_areni",
+      "level": 2,
+      "name": {
+        "local": "Areni",
+        "en": "Areni",
+        "slug": "areni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_areni",
+        "level": 2,
+        "name": {
+          "local": "Areni",
+          "en": "Areni",
+          "slug": "areni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.753",
+      "lon": "45.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_areni_areni",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Areni",
+      "en": "Areni",
+      "slug": "areni"
+    },
+    "code": {
+      "id": "AM10_areni_areni",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_areni",
+      "level": 2,
+      "name": {
+        "local": "Areni",
+        "en": "Areni",
+        "slug": "areni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_areni",
+        "level": 2,
+        "name": {
+          "local": "Areni",
+          "en": "Areni",
+          "slug": "areni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.717",
+      "lon": "45.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_areni_arpi",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Arpi",
+      "en": "Arpi",
+      "slug": "arpi"
+    },
+    "code": {
+      "id": "AM10_areni_arpi",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_areni",
+      "level": 2,
+      "name": {
+        "local": "Areni",
+        "en": "Areni",
+        "slug": "areni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_areni",
+        "level": 2,
+        "name": {
+          "local": "Areni",
+          "en": "Areni",
+          "slug": "areni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.739",
+      "lon": "45.262"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_areni_chiva",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Chiva",
+      "en": "Chiva",
+      "slug": "chiva"
+    },
+    "code": {
+      "id": "AM10_areni_chiva",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_areni",
+      "level": 2,
+      "name": {
+        "local": "Areni",
+        "en": "Areni",
+        "slug": "areni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_areni",
+        "level": 2,
+        "name": {
+          "local": "Areni",
+          "en": "Areni",
+          "slug": "areni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.767",
+      "lon": "45.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_areni_gnishik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Gnishik",
+      "en": "Gnishik",
+      "slug": "gnishik"
+    },
+    "code": {
+      "id": "AM10_areni_gnishik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_areni",
+      "level": 2,
+      "name": {
+        "local": "Areni",
+        "en": "Areni",
+        "slug": "areni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_areni",
+        "level": 2,
+        "name": {
+          "local": "Areni",
+          "en": "Areni",
+          "slug": "areni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.656",
+      "lon": "45.3"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_areni_khachik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Khachik",
+      "en": "Khachik",
+      "slug": "khachik"
+    },
+    "code": {
+      "id": "AM10_areni_khachik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_areni",
+      "level": 2,
+      "name": {
+        "local": "Areni",
+        "en": "Areni",
+        "slug": "areni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_areni",
+        "level": 2,
+        "name": {
+          "local": "Areni",
+          "en": "Areni",
+          "slug": "areni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.622",
+      "lon": "45.206"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_areni_mozrov",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Mozrov",
+      "en": "Mozrov",
+      "slug": "mozrov"
+    },
+    "code": {
+      "id": "AM10_areni_mozrov",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_areni",
+      "level": 2,
+      "name": {
+        "local": "Areni",
+        "en": "Areni",
+        "slug": "areni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_areni",
+        "level": 2,
+        "name": {
+          "local": "Areni",
+          "en": "Areni",
+          "slug": "areni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.704",
+      "lon": "45.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_areni_rind",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Rind",
+      "en": "Rind",
+      "slug": "rind"
+    },
+    "code": {
+      "id": "AM10_areni_rind",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_areni",
+      "level": 2,
+      "name": {
+        "local": "Areni",
+        "en": "Areni",
+        "slug": "areni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_areni",
+        "level": 2,
+        "name": {
+          "local": "Areni",
+          "en": "Areni",
+          "slug": "areni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.753",
+      "lon": "45.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_areni_yelpin",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Yelpin",
+      "en": "Yelpin",
+      "slug": "yelpin"
+    },
+    "code": {
+      "id": "AM10_areni_yelpin",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_areni",
+      "level": 2,
+      "name": {
+        "local": "Areni",
+        "en": "Areni",
+        "slug": "areni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_areni",
+        "level": 2,
+        "name": {
+          "local": "Areni",
+          "en": "Areni",
+          "slug": "areni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.806",
+      "lon": "45.11"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

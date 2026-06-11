@@ -1,0 +1,34 @@
+{
+  "id": "AM08",
+  "level": 1,
+  "level_name": {
+    "local": "Մարզ",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Շիրակ",
+    "en": "Shirak",
+    "slug": "shirak-am08"
+  },
+  "code": {
+    "id": "AM08",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "community": 5,
+    "settlement": 105
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.797",
+    "lon": "43.868"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/am/regions/shirak-am08/",
+    "api": "https://openadmindata.org/api/am/"
+  }
+}

@@ -1,0 +1,164 @@
+[
+  {
+    "id": "AM07_byureghavan_byureghavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Byureghavan",
+      "en": "Byureghavan",
+      "slug": "byureghavan"
+    },
+    "code": {
+      "id": "AM07_byureghavan_byureghavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_byureghavan",
+      "level": 2,
+      "name": {
+        "local": "Byureghavan",
+        "en": "Byureghavan",
+        "slug": "byureghavan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_byureghavan",
+        "level": 2,
+        "name": {
+          "local": "Byureghavan",
+          "en": "Byureghavan",
+          "slug": "byureghavan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.314",
+      "lon": "44.593"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_byureghavan_jraber",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Jraber",
+      "en": "Jraber",
+      "slug": "jraber"
+    },
+    "code": {
+      "id": "AM07_byureghavan_jraber",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_byureghavan",
+      "level": 2,
+      "name": {
+        "local": "Byureghavan",
+        "en": "Byureghavan",
+        "slug": "byureghavan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_byureghavan",
+        "level": 2,
+        "name": {
+          "local": "Byureghavan",
+          "en": "Byureghavan",
+          "slug": "byureghavan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.352",
+      "lon": "44.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_byureghavan_nurnus",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nurnus",
+      "en": "Nurnus",
+      "slug": "nurnus"
+    },
+    "code": {
+      "id": "AM07_byureghavan_nurnus",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_byureghavan",
+      "level": 2,
+      "name": {
+        "local": "Byureghavan",
+        "en": "Byureghavan",
+        "slug": "byureghavan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_byureghavan",
+        "level": 2,
+        "name": {
+          "local": "Byureghavan",
+          "en": "Byureghavan",
+          "slug": "byureghavan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.406",
+      "lon": "44.699"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "AM06_stepanavan",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Stepanavan",
+    "en": "Stepanavan",
+    "slug": "stepanavan"
+  },
+  "code": {
+    "id": "AM06_stepanavan",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM06",
+    "level": 1,
+    "name": {
+      "local": "Լոռի",
+      "en": "Lori",
+      "slug": "lori-am06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM06",
+      "level": 1,
+      "name": {
+        "local": "Լոռի",
+        "en": "Lori",
+        "slug": "lori-am06"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "41.01",
+    "lon": "44.384"
+  },
+  "metadata": {},
+  "source": {}
+}

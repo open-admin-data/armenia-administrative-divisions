@@ -1,0 +1,47 @@
+{
+  "id": "AM07_abovyan",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Abovyan",
+    "en": "Abovyan",
+    "slug": "abovyan"
+  },
+  "code": {
+    "id": "AM07_abovyan",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM07",
+    "level": 1,
+    "name": {
+      "local": "Կոտայք",
+      "en": "Kotayk",
+      "slug": "kotayk-am07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM07",
+      "level": 1,
+      "name": {
+        "local": "Կոտայք",
+        "en": "Kotayk",
+        "slug": "kotayk-am07"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.049",
+    "lon": "44.547"
+  },
+  "metadata": {},
+  "source": {}
+}

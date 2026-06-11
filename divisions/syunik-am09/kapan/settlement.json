@@ -1,0 +1,2054 @@
+[
+  {
+    "id": "AM09_kapan_achanan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Achanan",
+      "en": "Achanan",
+      "slug": "achanan"
+    },
+    "code": {
+      "id": "AM09_kapan_achanan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.235",
+      "lon": "46.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_agarak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Agarak",
+      "en": "Agarak",
+      "slug": "agarak"
+    },
+    "code": {
+      "id": "AM09_kapan_agarak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.204",
+      "lon": "46.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_aghvani",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aghvani",
+      "en": "Aghvani",
+      "slug": "aghvani"
+    },
+    "code": {
+      "id": "AM09_kapan_aghvani",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.355",
+      "lon": "46.303"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_antarashat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Antarashat",
+      "en": "Antarashat",
+      "slug": "antarashat"
+    },
+    "code": {
+      "id": "AM09_kapan_antarashat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.353",
+      "lon": "46.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_arajadzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Arajadzor",
+      "en": "Arajadzor",
+      "slug": "arajadzor"
+    },
+    "code": {
+      "id": "AM09_kapan_arajadzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.353",
+      "lon": "46.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_artsvanik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Artsvanik",
+      "en": "Artsvanik",
+      "slug": "artsvanik"
+    },
+    "code": {
+      "id": "AM09_kapan_artsvanik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.262",
+      "lon": "46.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_bargushat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Bargushat",
+      "en": "Bargushat",
+      "slug": "bargushat"
+    },
+    "code": {
+      "id": "AM09_kapan_bargushat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.353",
+      "lon": "46.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_chakaten",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Chakaten",
+      "en": "Chakaten",
+      "slug": "chakaten"
+    },
+    "code": {
+      "id": "AM09_kapan_chakaten",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.144",
+      "lon": "46.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_chapni",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Chapni",
+      "en": "Chapni",
+      "slug": "chapni"
+    },
+    "code": {
+      "id": "AM09_kapan_chapni",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.267",
+      "lon": "46.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_davit-bek",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Davit Bek",
+      "en": "Davit Bek",
+      "slug": "davit-bek"
+    },
+    "code": {
+      "id": "AM09_kapan_davit-bek",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.353",
+      "lon": "46.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_ditsmayri",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Ditsmayri",
+      "en": "Ditsmayri",
+      "slug": "ditsmayri"
+    },
+    "code": {
+      "id": "AM09_kapan_ditsmayri",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.205",
+      "lon": "46.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_dzorastan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Dzorastan",
+      "en": "Dzorastan",
+      "slug": "dzorastan"
+    },
+    "code": {
+      "id": "AM09_kapan_dzorastan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.269",
+      "lon": "46.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_erkenants-hy",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Erkenants [hy]",
+      "en": "Erkenants [hy]",
+      "slug": "erkenants-hy"
+    },
+    "code": {
+      "id": "AM09_kapan_erkenants-hy",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.353",
+      "lon": "46.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_geghanush",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Geghanush",
+      "en": "Geghanush",
+      "slug": "geghanush"
+    },
+    "code": {
+      "id": "AM09_kapan_geghanush",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.169",
+      "lon": "46.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_gomaran",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Gomaran",
+      "en": "Gomaran",
+      "slug": "gomaran"
+    },
+    "code": {
+      "id": "AM09_kapan_gomaran",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.182",
+      "lon": "46.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_kaghnut",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kaghnut",
+      "en": "Kaghnut",
+      "slug": "kaghnut"
+    },
+    "code": {
+      "id": "AM09_kapan_kaghnut",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.274",
+      "lon": "46.506"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_khdrants",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Khdrants",
+      "en": "Khdrants",
+      "slug": "khdrants"
+    },
+    "code": {
+      "id": "AM09_kapan_khdrants",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.224",
+      "lon": "46.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_khordzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Khordzor",
+      "en": "Khordzor",
+      "slug": "khordzor"
+    },
+    "code": {
+      "id": "AM09_kapan_khordzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.201",
+      "lon": "46.371"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_nerkin-hand",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nerkin Hand",
+      "en": "Nerkin Hand",
+      "slug": "nerkin-hand"
+    },
+    "code": {
+      "id": "AM09_kapan_nerkin-hand",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.353",
+      "lon": "46.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_nerkin-khotanan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nerkin Khotanan",
+      "en": "Nerkin Khotanan",
+      "slug": "nerkin-khotanan"
+    },
+    "code": {
+      "id": "AM09_kapan_nerkin-khotanan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.353",
+      "lon": "46.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_norashenik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Norashenik",
+      "en": "Norashenik",
+      "slug": "norashenik"
+    },
+    "code": {
+      "id": "AM09_kapan_norashenik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.267",
+      "lon": "46.391"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_okhtar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Okhtar",
+      "en": "Okhtar",
+      "slug": "okhtar"
+    },
+    "code": {
+      "id": "AM09_kapan_okhtar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.28",
+      "lon": "46.362"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_sevakar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Sevakar",
+      "en": "Sevakar",
+      "slug": "sevakar"
+    },
+    "code": {
+      "id": "AM09_kapan_sevakar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.27",
+      "lon": "46.446"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_shikahogh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shikahogh",
+      "en": "Shikahogh",
+      "slug": "shikahogh"
+    },
+    "code": {
+      "id": "AM09_kapan_shikahogh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.095",
+      "lon": "46.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_shishkert",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shishkert",
+      "en": "Shishkert",
+      "slug": "shishkert"
+    },
+    "code": {
+      "id": "AM09_kapan_shishkert",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.071",
+      "lon": "46.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_shrvenants",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shrvenants",
+      "en": "Shrvenants",
+      "slug": "shrvenants"
+    },
+    "code": {
+      "id": "AM09_kapan_shrvenants",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.283",
+      "lon": "46.391"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_srashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Srashen",
+      "en": "Srashen",
+      "slug": "srashen"
+    },
+    "code": {
+      "id": "AM09_kapan_srashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.079",
+      "lon": "46.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_syunik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Syunik",
+      "en": "Syunik",
+      "slug": "syunik"
+    },
+    "code": {
+      "id": "AM09_kapan_syunik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.204",
+      "lon": "46.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_sznak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Sznak",
+      "en": "Sznak",
+      "slug": "sznak"
+    },
+    "code": {
+      "id": "AM09_kapan_sznak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.353",
+      "lon": "46.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_tandzaver",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tandzaver",
+      "en": "Tandzaver",
+      "slug": "tandzaver"
+    },
+    "code": {
+      "id": "AM09_kapan_tandzaver",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.35",
+      "lon": "46.328"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_tavrus",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tavrus",
+      "en": "Tavrus",
+      "slug": "tavrus"
+    },
+    "code": {
+      "id": "AM09_kapan_tavrus",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.296",
+      "lon": "46.36"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_tsav",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tsav",
+      "en": "Tsav",
+      "slug": "tsav"
+    },
+    "code": {
+      "id": "AM09_kapan_tsav",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.052",
+      "lon": "46.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_uzhanis",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Uzhanis",
+      "en": "Uzhanis",
+      "slug": "uzhanis"
+    },
+    "code": {
+      "id": "AM09_kapan_uzhanis",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.236",
+      "lon": "46.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_vanek",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vanek",
+      "en": "Vanek",
+      "slug": "vanek"
+    },
+    "code": {
+      "id": "AM09_kapan_vanek",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.283",
+      "lon": "46.35"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_vardavank",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vardavank",
+      "en": "Vardavank",
+      "slug": "vardavank"
+    },
+    "code": {
+      "id": "AM09_kapan_vardavank",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.233",
+      "lon": "46.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_verin-khotanan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Verin Khotanan",
+      "en": "Verin Khotanan",
+      "slug": "verin-khotanan"
+    },
+    "code": {
+      "id": "AM09_kapan_verin-khotanan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.311",
+      "lon": "46.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_yegheg",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Yegheg",
+      "en": "Yegheg",
+      "slug": "yegheg"
+    },
+    "code": {
+      "id": "AM09_kapan_yegheg",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.299",
+      "lon": "46.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan_yeghvard",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Yeghvard",
+      "en": "Yeghvard",
+      "slug": "yeghvard"
+    },
+    "code": {
+      "id": "AM09_kapan_yeghvard",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09_kapan",
+      "level": 2,
+      "name": {
+        "local": "Kapan",
+        "en": "Kapan",
+        "slug": "kapan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      },
+      {
+        "id": "AM09_kapan",
+        "level": 2,
+        "name": {
+          "local": "Kapan",
+          "en": "Kapan",
+          "slug": "kapan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.225",
+      "lon": "46.561"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

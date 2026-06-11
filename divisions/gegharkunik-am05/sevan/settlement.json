@@ -1,0 +1,596 @@
+[
+  {
+    "id": "AM05_sevan_chkalovka",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Chkalovka",
+      "en": "Chkalovka",
+      "slug": "chkalovka"
+    },
+    "code": {
+      "id": "AM05_sevan_chkalovka",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_sevan",
+      "level": 2,
+      "name": {
+        "local": "Sevan",
+        "en": "Sevan",
+        "slug": "sevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_sevan",
+        "level": 2,
+        "name": {
+          "local": "Sevan",
+          "en": "Sevan",
+          "slug": "sevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.508",
+      "lon": "44.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_sevan_ddmashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Ddmashen",
+      "en": "Ddmashen",
+      "slug": "ddmashen"
+    },
+    "code": {
+      "id": "AM05_sevan_ddmashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_sevan",
+      "level": 2,
+      "name": {
+        "local": "Sevan",
+        "en": "Sevan",
+        "slug": "sevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_sevan",
+        "level": 2,
+        "name": {
+          "local": "Sevan",
+          "en": "Sevan",
+          "slug": "sevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.571",
+      "lon": "44.818"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_sevan_gagarin",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Gagarin",
+      "en": "Gagarin",
+      "slug": "gagarin"
+    },
+    "code": {
+      "id": "AM05_sevan_gagarin",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_sevan",
+      "level": 2,
+      "name": {
+        "local": "Sevan",
+        "en": "Sevan",
+        "slug": "sevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_sevan",
+        "level": 2,
+        "name": {
+          "local": "Sevan",
+          "en": "Sevan",
+          "slug": "sevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.537",
+      "lon": "44.858"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_sevan_geghamavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Geghamavan",
+      "en": "Geghamavan",
+      "slug": "geghamavan"
+    },
+    "code": {
+      "id": "AM05_sevan_geghamavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_sevan",
+      "level": 2,
+      "name": {
+        "local": "Sevan",
+        "en": "Sevan",
+        "slug": "sevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_sevan",
+        "level": 2,
+        "name": {
+          "local": "Sevan",
+          "en": "Sevan",
+          "slug": "sevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.562",
+      "lon": "44.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_sevan_lchashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lchashen",
+      "en": "Lchashen",
+      "slug": "lchashen"
+    },
+    "code": {
+      "id": "AM05_sevan_lchashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_sevan",
+      "level": 2,
+      "name": {
+        "local": "Sevan",
+        "en": "Sevan",
+        "slug": "sevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_sevan",
+        "level": 2,
+        "name": {
+          "local": "Sevan",
+          "en": "Sevan",
+          "slug": "sevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.52",
+      "lon": "44.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_sevan_norashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Norashen",
+      "en": "Norashen",
+      "slug": "norashen"
+    },
+    "code": {
+      "id": "AM05_sevan_norashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_sevan",
+      "level": 2,
+      "name": {
+        "local": "Sevan",
+        "en": "Sevan",
+        "slug": "sevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_sevan",
+        "level": 2,
+        "name": {
+          "local": "Sevan",
+          "en": "Sevan",
+          "slug": "sevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.504",
+      "lon": "45.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_sevan_semyonovka",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Semyonovka",
+      "en": "Semyonovka",
+      "slug": "semyonovka"
+    },
+    "code": {
+      "id": "AM05_sevan_semyonovka",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_sevan",
+      "level": 2,
+      "name": {
+        "local": "Sevan",
+        "en": "Sevan",
+        "slug": "sevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_sevan",
+        "level": 2,
+        "name": {
+          "local": "Sevan",
+          "en": "Sevan",
+          "slug": "sevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.653",
+      "lon": "44.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_sevan_tsaghkunk",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tsaghkunk",
+      "en": "Tsaghkunk",
+      "slug": "tsaghkunk"
+    },
+    "code": {
+      "id": "AM05_sevan_tsaghkunk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_sevan",
+      "level": 2,
+      "name": {
+        "local": "Sevan",
+        "en": "Sevan",
+        "slug": "sevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_sevan",
+        "level": 2,
+        "name": {
+          "local": "Sevan",
+          "en": "Sevan",
+          "slug": "sevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.583",
+      "lon": "44.869"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_sevan_tsovagyugh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tsovagyugh",
+      "en": "Tsovagyugh",
+      "slug": "tsovagyugh"
+    },
+    "code": {
+      "id": "AM05_sevan_tsovagyugh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_sevan",
+      "level": 2,
+      "name": {
+        "local": "Sevan",
+        "en": "Sevan",
+        "slug": "sevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_sevan",
+        "level": 2,
+        "name": {
+          "local": "Sevan",
+          "en": "Sevan",
+          "slug": "sevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.633",
+      "lon": "44.952"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_sevan_varser",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Varser",
+      "en": "Varser",
+      "slug": "varser"
+    },
+    "code": {
+      "id": "AM05_sevan_varser",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_sevan",
+      "level": 2,
+      "name": {
+        "local": "Sevan",
+        "en": "Sevan",
+        "slug": "sevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_sevan",
+        "level": 2,
+        "name": {
+          "local": "Sevan",
+          "en": "Sevan",
+          "slug": "sevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.554",
+      "lon": "44.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_sevan_zovaber",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Zovaber",
+      "en": "Zovaber",
+      "slug": "zovaber"
+    },
+    "code": {
+      "id": "AM05_sevan_zovaber",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_sevan",
+      "level": 2,
+      "name": {
+        "local": "Sevan",
+        "en": "Sevan",
+        "slug": "sevan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_sevan",
+        "level": 2,
+        "name": {
+          "local": "Sevan",
+          "en": "Sevan",
+          "slug": "sevan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.567",
+      "lon": "44.789"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

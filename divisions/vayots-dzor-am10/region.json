@@ -1,0 +1,34 @@
+{
+  "id": "AM10",
+  "level": 1,
+  "level_name": {
+    "local": "Մարզ",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Վայոց Ձոր",
+    "en": "Vayots Dzor",
+    "slug": "vayots-dzor-am10"
+  },
+  "code": {
+    "id": "AM10",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "community": 4,
+    "settlement": 35
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "39.753",
+    "lon": "45.416"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/am/regions/vayots-dzor-am10/",
+    "api": "https://openadmindata.org/api/am/"
+  }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "AM03_verin-dvin_verin-dvin",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Verin Dvin",
+      "en": "Verin Dvin",
+      "slug": "verin-dvin"
+    },
+    "code": {
+      "id": "AM03_verin-dvin_verin-dvin",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_verin-dvin",
+      "level": 2,
+      "name": {
+        "local": "Verin Dvin",
+        "en": "Verin Dvin",
+        "slug": "verin-dvin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_verin-dvin",
+        "level": 2,
+        "name": {
+          "local": "Verin Dvin",
+          "en": "Verin Dvin",
+          "slug": "verin-dvin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.024",
+      "lon": "44.59"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

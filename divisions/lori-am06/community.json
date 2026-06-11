@@ -1,0 +1,425 @@
+[
+  {
+    "id": "AM06_alaverdi",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Alaverdi",
+      "en": "Alaverdi",
+      "slug": "alaverdi"
+    },
+    "code": {
+      "id": "AM06_alaverdi",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06",
+      "level": 1,
+      "name": {
+        "local": "Լոռի",
+        "en": "Lori",
+        "slug": "lori-am06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.133",
+      "lon": "44.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_fioletovo",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Fioletovo",
+      "en": "Fioletovo",
+      "slug": "fioletovo"
+    },
+    "code": {
+      "id": "AM06_fioletovo",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06",
+      "level": 1,
+      "name": {
+        "local": "Լոռի",
+        "en": "Lori",
+        "slug": "lori-am06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.725",
+      "lon": "44.714"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_gyulagarak",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Gyulagarak",
+      "en": "Gyulagarak",
+      "slug": "gyulagarak"
+    },
+    "code": {
+      "id": "AM06_gyulagarak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06",
+      "level": 1,
+      "name": {
+        "local": "Լոռի",
+        "en": "Lori",
+        "slug": "lori-am06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.965",
+      "lon": "44.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_lermontovo",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Lermontovo",
+      "en": "Lermontovo",
+      "slug": "lermontovo"
+    },
+    "code": {
+      "id": "AM06_lermontovo",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06",
+      "level": 1,
+      "name": {
+        "local": "Լոռի",
+        "en": "Lori",
+        "slug": "lori-am06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.765",
+      "lon": "44.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_spitak",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Spitak",
+      "en": "Spitak",
+      "slug": "spitak"
+    },
+    "code": {
+      "id": "AM06_spitak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06",
+      "level": 1,
+      "name": {
+        "local": "Լոռի",
+        "en": "Lori",
+        "slug": "lori-am06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.837",
+      "lon": "44.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_stepanavan",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Stepanavan",
+      "en": "Stepanavan",
+      "slug": "stepanavan"
+    },
+    "code": {
+      "id": "AM06_stepanavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06",
+      "level": 1,
+      "name": {
+        "local": "Լոռի",
+        "en": "Lori",
+        "slug": "lori-am06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.01",
+      "lon": "44.384"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_tashir",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Tashir",
+      "en": "Tashir",
+      "slug": "tashir"
+    },
+    "code": {
+      "id": "AM06_tashir",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06",
+      "level": 1,
+      "name": {
+        "local": "Լոռի",
+        "en": "Lori",
+        "slug": "lori-am06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.124",
+      "lon": "44.282"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_tumanyan",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Tumanyan",
+      "en": "Tumanyan",
+      "slug": "tumanyan"
+    },
+    "code": {
+      "id": "AM06_tumanyan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06",
+      "level": 1,
+      "name": {
+        "local": "Լոռի",
+        "en": "Lori",
+        "slug": "lori-am06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.987",
+      "lon": "44.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_vanadzor",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Vanadzor",
+      "en": "Vanadzor",
+      "slug": "vanadzor"
+    },
+    "code": {
+      "id": "AM06_vanadzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06",
+      "level": 1,
+      "name": {
+        "local": "Լոռի",
+        "en": "Lori",
+        "slug": "lori-am06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.813",
+      "lon": "44.488"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

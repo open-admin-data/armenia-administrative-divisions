@@ -1,0 +1,190 @@
+[
+  {
+    "id": "AM11_berd",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Berd",
+      "en": "Berd",
+      "slug": "berd"
+    },
+    "code": {
+      "id": "AM11_berd",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11",
+      "level": 1,
+      "name": {
+        "local": "Տավուշ",
+        "en": "Tavush",
+        "slug": "tavush-am11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.881",
+      "lon": "45.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_dilijan",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Dilijan",
+      "en": "Dilijan",
+      "slug": "dilijan"
+    },
+    "code": {
+      "id": "AM11_dilijan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11",
+      "level": 1,
+      "name": {
+        "local": "Տավուշ",
+        "en": "Tavush",
+        "slug": "tavush-am11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.741",
+      "lon": "44.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_ijevan",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Ijevan",
+      "en": "Ijevan",
+      "slug": "ijevan"
+    },
+    "code": {
+      "id": "AM11_ijevan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11",
+      "level": 1,
+      "name": {
+        "local": "Տավուշ",
+        "en": "Tavush",
+        "slug": "tavush-am11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 19
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.879",
+      "lon": "45.147"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_noyemberyan",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Noyemberyan",
+      "en": "Noyemberyan",
+      "slug": "noyemberyan"
+    },
+    "code": {
+      "id": "AM11_noyemberyan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11",
+      "level": 1,
+      "name": {
+        "local": "Տավուշ",
+        "en": "Tavush",
+        "slug": "tavush-am11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 18
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.172",
+      "lon": "44.994"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,758 @@
+[
+  {
+    "id": "AM04_baghramyan_arevadasht",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Arevadasht",
+      "en": "Arevadasht",
+      "slug": "arevadasht"
+    },
+    "code": {
+      "id": "AM04_baghramyan_arevadasht",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_baghramyan",
+      "level": 2,
+      "name": {
+        "local": "Baghramyan",
+        "en": "Baghramyan",
+        "slug": "baghramyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_baghramyan",
+        "level": 2,
+        "name": {
+          "local": "Baghramyan",
+          "en": "Baghramyan",
+          "slug": "baghramyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.138",
+      "lon": "43.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_baghramyan_argina",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Argina",
+      "en": "Argina",
+      "slug": "argina"
+    },
+    "code": {
+      "id": "AM04_baghramyan_argina",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_baghramyan",
+      "level": 2,
+      "name": {
+        "local": "Baghramyan",
+        "en": "Baghramyan",
+        "slug": "baghramyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_baghramyan",
+        "level": 2,
+        "name": {
+          "local": "Baghramyan",
+          "en": "Baghramyan",
+          "slug": "baghramyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.25",
+      "lon": "43.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_baghramyan_artamet",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Artamet",
+      "en": "Artamet",
+      "slug": "artamet"
+    },
+    "code": {
+      "id": "AM04_baghramyan_artamet",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_baghramyan",
+      "level": 2,
+      "name": {
+        "local": "Baghramyan",
+        "en": "Baghramyan",
+        "slug": "baghramyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_baghramyan",
+        "level": 2,
+        "name": {
+          "local": "Baghramyan",
+          "en": "Baghramyan",
+          "slug": "baghramyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.117",
+      "lon": "43.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_baghramyan_bagaran",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Bagaran",
+      "en": "Bagaran",
+      "slug": "bagaran"
+    },
+    "code": {
+      "id": "AM04_baghramyan_bagaran",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_baghramyan",
+      "level": 2,
+      "name": {
+        "local": "Baghramyan",
+        "en": "Baghramyan",
+        "slug": "baghramyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_baghramyan",
+        "level": 2,
+        "name": {
+          "local": "Baghramyan",
+          "en": "Baghramyan",
+          "slug": "baghramyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.149",
+      "lon": "43.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_baghramyan_baghramyan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Baghramyan",
+      "en": "Baghramyan",
+      "slug": "baghramyan"
+    },
+    "code": {
+      "id": "AM04_baghramyan_baghramyan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_baghramyan",
+      "level": 2,
+      "name": {
+        "local": "Baghramyan",
+        "en": "Baghramyan",
+        "slug": "baghramyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_baghramyan",
+        "level": 2,
+        "name": {
+          "local": "Baghramyan",
+          "en": "Baghramyan",
+          "slug": "baghramyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.195",
+      "lon": "44.37"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_baghramyan_dalarik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Dalarik",
+      "en": "Dalarik",
+      "slug": "dalarik"
+    },
+    "code": {
+      "id": "AM04_baghramyan_dalarik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_baghramyan",
+      "level": 2,
+      "name": {
+        "local": "Baghramyan",
+        "en": "Baghramyan",
+        "slug": "baghramyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_baghramyan",
+        "level": 2,
+        "name": {
+          "local": "Baghramyan",
+          "en": "Baghramyan",
+          "slug": "baghramyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.218",
+      "lon": "43.86"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_baghramyan_hushakert",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hushakert",
+      "en": "Hushakert",
+      "slug": "hushakert"
+    },
+    "code": {
+      "id": "AM04_baghramyan_hushakert",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_baghramyan",
+      "level": 2,
+      "name": {
+        "local": "Baghramyan",
+        "en": "Baghramyan",
+        "slug": "baghramyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_baghramyan",
+        "level": 2,
+        "name": {
+          "local": "Baghramyan",
+          "en": "Baghramyan",
+          "slug": "baghramyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.081",
+      "lon": "43.926"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_baghramyan_karakert",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Karakert",
+      "en": "Karakert",
+      "slug": "karakert"
+    },
+    "code": {
+      "id": "AM04_baghramyan_karakert",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_baghramyan",
+      "level": 2,
+      "name": {
+        "local": "Baghramyan",
+        "en": "Baghramyan",
+        "slug": "baghramyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_baghramyan",
+        "level": 2,
+        "name": {
+          "local": "Baghramyan",
+          "en": "Baghramyan",
+          "slug": "baghramyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.24",
+      "lon": "43.81"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_baghramyan_koghbavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Koghbavan",
+      "en": "Koghbavan",
+      "slug": "koghbavan"
+    },
+    "code": {
+      "id": "AM04_baghramyan_koghbavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_baghramyan",
+      "level": 2,
+      "name": {
+        "local": "Baghramyan",
+        "en": "Baghramyan",
+        "slug": "baghramyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_baghramyan",
+        "level": 2,
+        "name": {
+          "local": "Baghramyan",
+          "en": "Baghramyan",
+          "slug": "baghramyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.15",
+      "lon": "43.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_baghramyan_lernagog",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lernagog",
+      "en": "Lernagog",
+      "slug": "lernagog"
+    },
+    "code": {
+      "id": "AM04_baghramyan_lernagog",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_baghramyan",
+      "level": 2,
+      "name": {
+        "local": "Baghramyan",
+        "en": "Baghramyan",
+        "slug": "baghramyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_baghramyan",
+        "level": 2,
+        "name": {
+          "local": "Baghramyan",
+          "en": "Baghramyan",
+          "slug": "baghramyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.154",
+      "lon": "44.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_baghramyan_shenik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shenik",
+      "en": "Shenik",
+      "slug": "shenik"
+    },
+    "code": {
+      "id": "AM04_baghramyan_shenik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_baghramyan",
+      "level": 2,
+      "name": {
+        "local": "Baghramyan",
+        "en": "Baghramyan",
+        "slug": "baghramyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_baghramyan",
+        "level": 2,
+        "name": {
+          "local": "Baghramyan",
+          "en": "Baghramyan",
+          "slug": "baghramyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.2",
+      "lon": "43.767"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_baghramyan_talvorik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Talvorik",
+      "en": "Talvorik",
+      "slug": "talvorik"
+    },
+    "code": {
+      "id": "AM04_baghramyan_talvorik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_baghramyan",
+      "level": 2,
+      "name": {
+        "local": "Baghramyan",
+        "en": "Baghramyan",
+        "slug": "baghramyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_baghramyan",
+        "level": 2,
+        "name": {
+          "local": "Baghramyan",
+          "en": "Baghramyan",
+          "slug": "baghramyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.117",
+      "lon": "43.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_baghramyan_vanand",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vanand",
+      "en": "Vanand",
+      "slug": "vanand"
+    },
+    "code": {
+      "id": "AM04_baghramyan_vanand",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_baghramyan",
+      "level": 2,
+      "name": {
+        "local": "Baghramyan",
+        "en": "Baghramyan",
+        "slug": "baghramyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_baghramyan",
+        "level": 2,
+        "name": {
+          "local": "Baghramyan",
+          "en": "Baghramyan",
+          "slug": "baghramyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.133",
+      "lon": "43.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_baghramyan_yervandashat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Yervandashat",
+      "en": "Yervandashat",
+      "slug": "yervandashat"
+    },
+    "code": {
+      "id": "AM04_baghramyan_yervandashat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_baghramyan",
+      "level": 2,
+      "name": {
+        "local": "Baghramyan",
+        "en": "Baghramyan",
+        "slug": "baghramyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_baghramyan",
+        "level": 2,
+        "name": {
+          "local": "Baghramyan",
+          "en": "Baghramyan",
+          "slug": "baghramyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.115",
+      "lon": "43.671"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

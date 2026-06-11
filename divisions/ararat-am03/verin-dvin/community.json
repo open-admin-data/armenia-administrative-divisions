@@ -1,0 +1,47 @@
+{
+  "id": "AM03_verin-dvin",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Verin Dvin",
+    "en": "Verin Dvin",
+    "slug": "verin-dvin"
+  },
+  "code": {
+    "id": "AM03_verin-dvin",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM03",
+    "level": 1,
+    "name": {
+      "local": "Արարատ",
+      "en": "Ararat",
+      "slug": "ararat-am03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM03",
+      "level": 1,
+      "name": {
+        "local": "Արարատ",
+        "en": "Ararat",
+        "slug": "ararat-am03"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.025",
+    "lon": "44.591"
+  },
+  "metadata": {},
+  "source": {}
+}

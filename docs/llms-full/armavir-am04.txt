@@ -1,0 +1,379 @@
+# Armavir — Armenia Administrative Divisions
+
+> 6 communitys, 85 settlements
+> Code: AM04
+> Coordinates: 40.154, 44.04
+> Last updated: 2026-06-11. License: CC-BY-4.0.
+
+## Communitys
+
+### Araks
+
+Code: AM04_araks, Coordinates: 40.055, 44.303
+Settlements: 13
+
+#### Aknashen
+
+Code: AM04_araks_aknashen, Coordinates: 40.096, 44.286
+
+#### Apaga
+
+Code: AM04_araks_apaga, Coordinates: 40.096, 44.251
+
+#### Araks
+
+Code: AM04_araks_araks, Coordinates: 40.097, 43.956
+
+#### Aratashen
+
+Code: AM04_araks_aratashen, Coordinates: 40.154, 44.04
+
+#### Artimet
+
+Code: AM04_araks_artimet, Coordinates: 40.151, 44.266
+
+#### Gay
+
+Code: AM04_araks_gay, Coordinates: 40.084, 44.306
+
+#### Griboyedov
+
+Code: AM04_araks_griboyedov, Coordinates: 40.113, 44.272
+
+#### Haykashen
+
+Code: AM04_araks_haykashen, Coordinates: 40.073, 44.307
+
+#### Jrarat
+
+Code: AM04_araks_jrarat, Coordinates: 40.154, 44.04
+
+#### Jrarbi
+
+Code: AM04_araks_jrarbi, Coordinates: 40.092, 44.233
+
+#### Khoronk
+
+Code: AM04_araks_khoronk, Coordinates: 40.136, 44.244
+
+#### Lusagyugh
+
+Code: AM04_araks_lusagyugh, Coordinates: 40.609, 44.382
+
+#### Metsamor
+
+Code: AM04_araks_metsamor, Coordinates: 40.071, 44.289
+
+### Armavir
+
+Code: AM04_armavir, Coordinates: 40.09, 44.048
+Settlements: 10
+
+#### Araks
+
+Code: AM04_armavir_araks, Coordinates: 40.055, 44.303
+
+#### Aygevan
+
+Code: AM04_armavir_aygevan, Coordinates: 40.167, 43.967
+
+#### Hatsik
+
+Code: AM04_armavir_hatsik, Coordinates: 40.847, 43.874
+
+#### Khanjyan
+
+Code: AM04_armavir_khanjyan, Coordinates: 40.167, 44.033
+
+#### Lenughi
+
+Code: AM04_armavir_lenughi, Coordinates: 40.124, 43.965
+
+#### Lukashin
+
+Code: AM04_armavir_lukashin, Coordinates: 40.176, 44.019
+
+#### Mayisyan
+
+Code: AM04_armavir_mayisyan, Coordinates: 40.162, 44.088
+
+#### Myasnikyan
+
+Code: AM04_armavir_myasnikyan, Coordinates: 40.178, 43.906
+
+#### Noravan
+
+Code: AM04_armavir_noravan, Coordinates: 40.167, 44.033
+
+#### Sardarapat
+
+Code: AM04_armavir_sardarapat, Coordinates: 40.136, 44.014
+
+### Baghramyan
+
+Code: AM04_baghramyan, Coordinates: 40.191, 43.849
+Settlements: 14
+
+#### Arevadasht
+
+Code: AM04_baghramyan_arevadasht, Coordinates: 40.138, 43.931
+
+#### Argina
+
+Code: AM04_baghramyan_argina, Coordinates: 40.25, 43.7
+
+#### Artamet
+
+Code: AM04_baghramyan_artamet, Coordinates: 40.117, 43.85
+
+#### Bagaran
+
+Code: AM04_baghramyan_bagaran, Coordinates: 40.149, 43.693
+
+#### Baghramyan
+
+Code: AM04_baghramyan_baghramyan, Coordinates: 40.195, 44.37
+
+#### Dalarik
+
+Code: AM04_baghramyan_dalarik, Coordinates: 40.218, 43.86
+
+#### Hushakert
+
+Code: AM04_baghramyan_hushakert, Coordinates: 40.081, 43.926
+
+#### Karakert
+
+Code: AM04_baghramyan_karakert, Coordinates: 40.24, 43.81
+
+#### Koghbavan
+
+Code: AM04_baghramyan_koghbavan, Coordinates: 40.15, 43.75
+
+#### Lernagog
+
+Code: AM04_baghramyan_lernagog, Coordinates: 40.154, 44.04
+
+#### Shenik
+
+Code: AM04_baghramyan_shenik, Coordinates: 40.2, 43.767
+
+#### Talvorik
+
+Code: AM04_baghramyan_talvorik, Coordinates: 40.117, 43.883
+
+#### Vanand
+
+Code: AM04_baghramyan_vanand, Coordinates: 40.133, 43.817
+
+#### Yervandashat
+
+Code: AM04_baghramyan_yervandashat, Coordinates: 40.115, 43.671
+
+### Ferik
+
+Code: AM04_ferik, Coordinates: 40.186, 44.209
+Settlements: 1
+
+#### Ferik
+
+Code: AM04_ferik_ferik, Coordinates: 40.186, 44.209
+
+### Khoy
+
+Code: AM04_khoy, Coordinates: 40.124, 45.381
+Settlements: 17
+
+#### Aghavnatun
+
+Code: AM04_khoy_aghavnatun, Coordinates: 40.233, 44.251
+
+#### Amberd
+
+Code: AM04_khoy_amberd, Coordinates: 40.242, 44.271
+
+#### Aragats
+
+Code: AM04_khoy_aragats, Coordinates: 40.218, 44.233
+
+#### Arshaluys
+
+Code: AM04_khoy_arshaluys, Coordinates: 40.169, 44.214
+
+#### Aygeshat
+
+Code: AM04_khoy_aygeshat, Coordinates: 40.236, 44.287
+
+#### Dasht
+
+Code: AM04_khoy_dasht, Coordinates: 40.228, 44.301
+
+#### Doghs
+
+Code: AM04_khoy_doghs, Coordinates: 40.223, 44.272
+
+#### Geghakert
+
+Code: AM04_khoy_geghakert, Coordinates: 40.185, 44.242
+
+#### Haytagh
+
+Code: AM04_khoy_haytagh, Coordinates: 40.181, 44.23
+
+#### Hovtamej
+
+Code: AM04_khoy_hovtamej, Coordinates: 40.184, 44.257
+
+#### Lernamerdz
+
+Code: AM04_khoy_lernamerdz, Coordinates: 40.154, 44.04
+
+#### Monteavan
+
+Code: AM04_khoy_monteavan, Coordinates: 40.154, 44.04
+
+#### Mrgastan
+
+Code: AM04_khoy_mrgastan, Coordinates: 40.201, 44.277
+
+#### Shahumyan
+
+Code: AM04_khoy_shahumyan, Coordinates: 39.931, 44.578
+
+#### Tsaghkalanj
+
+Code: AM04_khoy_tsaghkalanj, Coordinates: 40.2, 44.227
+
+#### Tsaghkunk
+
+Code: AM04_khoy_tsaghkunk, Coordinates: 40.583, 44.869
+
+#### Tsiatsan
+
+Code: AM04_khoy_tsiatsan, Coordinates: 40.187, 44.267
+
+### Metsamor
+
+Code: AM04_metsamor, Coordinates: 40.071, 44.289
+Settlements: 30
+
+#### Aknalich
+
+Code: AM04_metsamor_aknalich, Coordinates: 40.141, 44.161
+
+#### Alashkert
+
+Code: AM04_metsamor_alashkert, Coordinates: 40.113, 44.055
+
+#### Amasia
+
+Code: AM04_metsamor_amasia, Coordinates: 40.083, 43.967
+
+#### Arazap
+
+Code: AM04_metsamor_arazap, Coordinates: 40.043, 44.146
+
+#### Arevik
+
+Code: AM04_metsamor_arevik, Coordinates: 40.736, 43.893
+
+#### Argavand
+
+Code: AM04_metsamor_argavand, Coordinates: 40.158, 44.44
+
+#### Armavir
+
+Code: AM04_metsamor_armavir, Coordinates: 40.09, 44.048
+
+#### Artashar
+
+Code: AM04_metsamor_artashar, Coordinates: 40.109, 44.181
+
+#### Aygeshat
+
+Code: AM04_metsamor_aygeshat, Coordinates: 40.236, 44.287
+
+#### Bambakashat
+
+Code: AM04_metsamor_bambakashat, Coordinates: 40.114, 44.012
+
+#### Berkashat
+
+Code: AM04_metsamor_berkashat, Coordinates: 40.05, 43.917
+
+#### Getashen
+
+Code: AM04_metsamor_getashen, Coordinates: 40.043, 43.945
+
+#### Haykavan
+
+Code: AM04_metsamor_haykavan, Coordinates: 40.756, 43.77
+
+#### Janfida
+
+Code: AM04_metsamor_janfida, Coordinates: 40.046, 44.021
+
+#### Jrashen
+
+Code: AM04_metsamor_jrashen, Coordinates: 40.083, 44.017
+
+#### Margara
+
+Code: AM04_metsamor_margara, Coordinates: 40.034, 44.174
+
+#### Mrgashat
+
+Code: AM04_metsamor_mrgashat, Coordinates: 40.13, 44.071
+
+#### Nalbandyan
+
+Code: AM04_metsamor_nalbandyan, Coordinates: 40.068, 43.986
+
+#### Nor Armavir
+
+Code: AM04_metsamor_nor-armavir, Coordinates: 40.087, 43.99
+
+#### Nor Artagers
+
+Code: AM04_metsamor_nor-artagers, Coordinates: 40.069, 44.006
+
+#### Nor Kesaria
+
+Code: AM04_metsamor_nor-kesaria, Coordinates: 40.067, 43.9
+
+#### Norapat
+
+Code: AM04_metsamor_norapat, Coordinates: 40.133, 44.017
+
+#### Pshatavan
+
+Code: AM04_metsamor_pshatavan, Coordinates: 40.041, 44.068
+
+#### Shenavan
+
+Code: AM04_metsamor_shenavan, Coordinates: 40.867, 44.233
+
+#### Tandzut
+
+Code: AM04_metsamor_tandzut, Coordinates: 40.077, 44.089
+
+#### Taronik
+
+Code: AM04_metsamor_taronik, Coordinates: 40.133, 44.199
+
+#### Vardanashen
+
+Code: AM04_metsamor_vardanashen, Coordinates: 40.052, 44.191
+
+#### Yeghegnut
+
+Code: AM04_metsamor_yeghegnut, Coordinates: 40.904, 44.633
+
+#### Yeraskhahun
+
+Code: AM04_metsamor_yeraskhahun, Coordinates: 40.072, 44.216
+
+#### Zartonk
+
+Code: AM04_metsamor_zartonk, Coordinates: 40.109, 44.161
+

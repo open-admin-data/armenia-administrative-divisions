@@ -1,0 +1,364 @@
+# Aragatsotn — Armenia Administrative Divisions
+
+> 7 communitys, 80 settlements
+> Code: AM02
+> Coordinates: 40.472, 44.305
+> Last updated: 2026-06-11. License: CC-BY-4.0.
+
+## Communitys
+
+### Alagyaz
+
+Code: AM02_alagyaz, Coordinates: 40.681, 44.29
+Settlements: 11
+
+#### Alagyaz
+
+Code: AM02_alagyaz_alagyaz, Coordinates: 40.681, 44.681
+
+#### Avshen
+
+Code: AM02_alagyaz_avshen, Coordinates: 40.726, 44.292
+
+#### Charchakis
+
+Code: AM02_alagyaz_charchakis, Coordinates: 40.701, 44.324
+
+#### Jamshlu
+
+Code: AM02_alagyaz_jamshlu, Coordinates: 40.691, 44.274
+
+#### Kaniashir
+
+Code: AM02_alagyaz_kaniashir, Coordinates: 40.654, 44.242
+
+#### Mijnatun
+
+Code: AM02_alagyaz_mijnatun, Coordinates: 40.695, 44.357
+
+#### Mirak
+
+Code: AM02_alagyaz_mirak, Coordinates: 40.645, 44.324
+
+#### Rya Taza
+
+Code: AM02_alagyaz_rya-taza, Coordinates: 40.472, 44.305
+
+#### Sadunts
+
+Code: AM02_alagyaz_sadunts, Coordinates: 40.651, 44.198
+
+#### Shenkani
+
+Code: AM02_alagyaz_shenkani, Coordinates: 40.643, 44.273
+
+#### Sipan
+
+Code: AM02_alagyaz_sipan, Coordinates: 40.722, 44.27
+
+### Aparan
+
+Code: AM02_aparan, Coordinates: 40.589, 44.357
+Settlements: 21
+
+#### Apnagyugh
+
+Code: AM02_aparan_apnagyugh, Coordinates: 40.439, 44.396
+
+#### Aragats
+
+Code: AM02_aparan_aragats, Coordinates: 40.218, 44.233
+
+#### Arayi
+
+Code: AM02_aparan_arayi, Coordinates: 40.457, 44.374
+
+#### Chknagh
+
+Code: AM02_aparan_chknagh, Coordinates: 40.584, 44.434
+
+#### Dzoraglukh
+
+Code: AM02_aparan_dzoraglukh, Coordinates: 40.58, 44.485
+
+#### Hartavan
+
+Code: AM02_aparan_hartavan, Coordinates: 40.478, 44.401
+
+#### Jrambar
+
+Code: AM02_aparan_jrambar, Coordinates: 40.482, 44.433
+
+#### Kayk
+
+Code: AM02_aparan_kayk, Coordinates: 40.582, 44.375
+
+#### Kuchak
+
+Code: AM02_aparan_kuchak, Coordinates: 40.525, 44.392
+
+#### Lusagyugh
+
+Code: AM02_aparan_lusagyugh, Coordinates: 40.609, 44.382
+
+#### Melikgyugh
+
+Code: AM02_aparan_melikgyugh, Coordinates: 40.669, 44.358
+
+#### Nigavan
+
+Code: AM02_aparan_nigavan, Coordinates: 40.622, 44.299
+
+#### Saralanj
+
+Code: AM02_aparan_saralanj, Coordinates: 40.603, 44.393
+
+#### Shenavan
+
+Code: AM02_aparan_shenavan, Coordinates: 40.867, 44.233
+
+#### Shoghakn
+
+Code: AM02_aparan_shoghakn, Coordinates: 40.469, 44.48
+
+#### Tsaghkashen
+
+Code: AM02_aparan_tsaghkashen, Coordinates: 40.305, 45.055
+
+#### Ttujur
+
+Code: AM02_aparan_ttujur, Coordinates: 40.575, 44.455
+
+#### Vardenis
+
+Code: AM02_aparan_vardenis, Coordinates: 40.572, 44.403
+
+#### Vardenut
+
+Code: AM02_aparan_vardenut, Coordinates: 40.471, 44.365
+
+#### Yeghipatrush
+
+Code: AM02_aparan_yeghipatrush, Coordinates: 40.539, 44.474
+
+#### Yernjatap
+
+Code: AM02_aparan_yernjatap, Coordinates: 40.453, 44.464
+
+### Arevut
+
+Code: AM02_arevut, Coordinates: 40.364, 43.809
+Settlements: 6
+
+#### Arevut
+
+Code: AM02_arevut_arevut, Coordinates: 40.364, 43.809
+
+#### Ddmasar
+
+Code: AM02_arevut_ddmasar, Coordinates: 40.35, 43.833
+
+#### Hako
+
+Code: AM02_arevut_hako, Coordinates: 40.384, 43.693
+
+#### Kanch
+
+Code: AM02_arevut_kanch, Coordinates: 40.382, 43.728
+
+#### Sorik
+
+Code: AM02_arevut_sorik, Coordinates: 40.4, 43.717
+
+#### Tlik
+
+Code: AM02_arevut_tlik, Coordinates: 40.4, 43.617
+
+### Metsadzor
+
+Code: AM02_metsadzor, Coordinates: 40.383, 44.05
+Settlements: 2
+
+#### Metsadzor
+
+Code: AM02_metsadzor_metsadzor, Coordinates: 40.383, 44.05
+
+#### Otevan
+
+Code: AM02_metsadzor_otevan, Coordinates: 40.361, 44.055
+
+### Shamiram
+
+Code: AM02_shamiram, Coordinates: 40.276, 44.101
+Settlements: 1
+
+#### Shamiram
+
+Code: AM02_shamiram_shamiram, Coordinates: 40.275, 44.1
+
+### Talin
+
+Code: AM02_talin, Coordinates: 40.384, 43.876
+Settlements: 29
+
+#### Agarakavan
+
+Code: AM02_talin_agarakavan, Coordinates: 40.333, 44.067
+
+#### Akunk
+
+Code: AM02_talin_akunk, Coordinates: 40.427, 43.907
+
+#### Ashnak
+
+Code: AM02_talin_ashnak, Coordinates: 40.328, 43.917
+
+#### Dashtadem
+
+Code: AM02_talin_dashtadem, Coordinates: 41.137, 44.175
+
+#### Davtashen
+
+Code: AM02_talin_davtashen, Coordinates: 40.367, 43.967
+
+#### Dian
+
+Code: AM02_talin_dian, Coordinates: 40.353, 44.076
+
+#### Dzoragyugh
+
+Code: AM02_talin_dzoragyugh, Coordinates: 40.467, 43.9
+
+#### Garnahovit
+
+Code: AM02_talin_garnahovit, Coordinates: 40.472, 44.305
+
+#### Hatsashen
+
+Code: AM02_talin_hatsashen, Coordinates: 40.433, 43.767
+
+#### Irind
+
+Code: AM02_talin_irind, Coordinates: 40.383, 43.983
+
+#### Kakavadzor
+
+Code: AM02_talin_kakavadzor, Coordinates: 40.344, 44.012
+
+#### Karmrashen
+
+Code: AM02_talin_karmrashen, Coordinates: 39.816, 45.531
+
+#### Katnaghbyur
+
+Code: AM02_talin_katnaghbyur, Coordinates: 40.256, 44.677
+
+#### Mastara
+
+Code: AM02_talin_mastara, Coordinates: 40.448, 43.882
+
+#### Nerkin Bazmaberd
+
+Code: AM02_talin_nerkin-bazmaberd, Coordinates: 40.472, 44.305
+
+#### Nerkin Sasnashen
+
+Code: AM02_talin_nerkin-sasnashen, Coordinates: 40.472, 44.305
+
+#### Nor Artik
+
+Code: AM02_talin_nor-artik, Coordinates: 40.472, 44.305
+
+#### Partizak
+
+Code: AM02_talin_partizak, Coordinates: 40.283, 44
+
+#### Shgharshik
+
+Code: AM02_talin_shgharshik, Coordinates: 39.226, 46.336
+
+#### Suser
+
+Code: AM02_talin_suser, Coordinates: 40.467, 43.733
+
+#### Tatul
+
+Code: AM02_talin_tatul, Coordinates: 40.389, 43.814
+
+#### Tsaghkasar
+
+Code: AM02_talin_tsaghkasar, Coordinates: 40.466, 43.9
+
+#### Tsamakasar
+
+Code: AM02_talin_tsamakasar, Coordinates: 40.466, 43.756
+
+#### Verin Bazmaberd
+
+Code: AM02_talin_verin-bazmaberd, Coordinates: 40.367, 44.017
+
+#### Verin Sasnashen
+
+Code: AM02_talin_verin-sasnashen, Coordinates: 40.368, 43.986
+
+#### Vosketas
+
+Code: AM02_talin_vosketas, Coordinates: 40.45, 43.95
+
+#### Yeghnik
+
+Code: AM02_talin_yeghnik, Coordinates: 40.4, 43.95
+
+#### Zarinja
+
+Code: AM02_talin_zarinja, Coordinates: 40.467, 43.783
+
+#### Zovasar
+
+Code: AM02_talin_zovasar, Coordinates: 40.472, 44.305
+
+### Tsaghkahovit
+
+Code: AM02_tsaghkahovit, Coordinates: 40.636, 44.223
+Settlements: 10
+
+#### Berkarat
+
+Code: AM02_tsaghkahovit_berkarat, Coordinates: 40.472, 44.305
+
+#### Geghadir
+
+Code: AM02_tsaghkahovit_geghadir, Coordinates: 40.659, 44.107
+
+#### Geghadzor
+
+Code: AM02_tsaghkahovit_geghadzor, Coordinates: 40.633, 44.173
+
+#### Gegharot
+
+Code: AM02_tsaghkahovit_gegharot, Coordinates: 40.706, 44.219
+
+#### Hnaberd
+
+Code: AM02_tsaghkahovit_hnaberd, Coordinates: 40.006, 44.574
+
+#### Lernapar
+
+Code: AM02_tsaghkahovit_lernapar, Coordinates: 40.472, 44.305
+
+#### Norashen
+
+Code: AM02_tsaghkahovit_norashen, Coordinates: 40.504, 45.023
+
+#### Tsaghkahovit
+
+Code: AM02_tsaghkahovit_tsaghkahovit, Coordinates: 40.634, 44.222
+
+#### Tsilkar
+
+Code: AM02_tsaghkahovit_tsilkar, Coordinates: 40.721, 44.208
+
+#### Vardablur
+
+Code: AM02_tsaghkahovit_vardablur, Coordinates: 40.696, 44.23
+

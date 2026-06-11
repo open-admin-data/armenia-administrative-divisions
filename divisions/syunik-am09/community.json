@@ -1,0 +1,284 @@
+[
+  {
+    "id": "AM09_goris",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Goris",
+      "en": "Goris",
+      "slug": "goris"
+    },
+    "code": {
+      "id": "AM09_goris",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09",
+      "level": 1,
+      "name": {
+        "local": "Սյունիք",
+        "en": "Syunik",
+        "slug": "syunik-am09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.508",
+      "lon": "46.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_kapan",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Kapan",
+      "en": "Kapan",
+      "slug": "kapan"
+    },
+    "code": {
+      "id": "AM09_kapan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09",
+      "level": 1,
+      "name": {
+        "local": "Սյունիք",
+        "en": "Syunik",
+        "slug": "syunik-am09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 38
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.201",
+      "lon": "46.415"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_meghri",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Meghri",
+      "en": "Meghri",
+      "slug": "meghri"
+    },
+    "code": {
+      "id": "AM09_meghri",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09",
+      "level": 1,
+      "name": {
+        "local": "Սյունիք",
+        "en": "Syunik",
+        "slug": "syunik-am09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.903",
+      "lon": "46.246"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_sisian",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Sisian",
+      "en": "Sisian",
+      "slug": "sisian"
+    },
+    "code": {
+      "id": "AM09_sisian",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09",
+      "level": 1,
+      "name": {
+        "local": "Սյունիք",
+        "en": "Syunik",
+        "slug": "syunik-am09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 31
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.521",
+      "lon": "46.032"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_tatev",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Tatev",
+      "en": "Tatev",
+      "slug": "tatev"
+    },
+    "code": {
+      "id": "AM09_tatev",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09",
+      "level": 1,
+      "name": {
+        "local": "Սյունիք",
+        "en": "Syunik",
+        "slug": "syunik-am09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.382",
+      "lon": "46.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM09_tegh",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Tegh",
+      "en": "Tegh",
+      "slug": "tegh"
+    },
+    "code": {
+      "id": "AM09_tegh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM09",
+      "level": 1,
+      "name": {
+        "local": "Սյունիք",
+        "en": "Syunik",
+        "slug": "syunik-am09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM09",
+        "level": 1,
+        "name": {
+          "local": "Սյունիք",
+          "en": "Syunik",
+          "slug": "syunik-am09"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.555",
+      "lon": "46.476"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

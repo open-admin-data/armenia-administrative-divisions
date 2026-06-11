@@ -1,0 +1,47 @@
+{
+  "id": "AM09_tatev",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Tatev",
+    "en": "Tatev",
+    "slug": "tatev"
+  },
+  "code": {
+    "id": "AM09_tatev",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM09",
+    "level": 1,
+    "name": {
+      "local": "Սյունիք",
+      "en": "Syunik",
+      "slug": "syunik-am09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM09",
+      "level": 1,
+      "name": {
+        "local": "Սյունիք",
+        "en": "Syunik",
+        "slug": "syunik-am09"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "39.382",
+    "lon": "46.24"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "AM02_shamiram_shamiram",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shamiram",
+      "en": "Shamiram",
+      "slug": "shamiram"
+    },
+    "code": {
+      "id": "AM02_shamiram_shamiram",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_shamiram",
+      "level": 2,
+      "name": {
+        "local": "Shamiram",
+        "en": "Shamiram",
+        "slug": "shamiram"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_shamiram",
+        "level": 2,
+        "name": {
+          "local": "Shamiram",
+          "en": "Shamiram",
+          "slug": "shamiram"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.275",
+      "lon": "44.1"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

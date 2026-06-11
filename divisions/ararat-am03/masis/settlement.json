@@ -1,0 +1,1406 @@
+[
+  {
+    "id": "AM03_masis_arbat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Arbat",
+      "en": "Arbat",
+      "slug": "arbat"
+    },
+    "code": {
+      "id": "AM03_masis_arbat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.137",
+      "lon": "44.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis_arevabuyr",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Arevabuyr",
+      "en": "Arevabuyr",
+      "slug": "arevabuyr"
+    },
+    "code": {
+      "id": "AM03_masis_arevabuyr",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.036",
+      "lon": "44.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis_argavand",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Argavand",
+      "en": "Argavand",
+      "slug": "argavand"
+    },
+    "code": {
+      "id": "AM03_masis_argavand",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.158",
+      "lon": "44.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis_ayntap",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Ayntap",
+      "en": "Ayntap",
+      "slug": "ayntap"
+    },
+    "code": {
+      "id": "AM03_masis_ayntap",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.099",
+      "lon": "44.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis_azatashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Azatashen",
+      "en": "Azatashen",
+      "slug": "azatashen"
+    },
+    "code": {
+      "id": "AM03_masis_azatashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.135",
+      "lon": "44.415"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis_darakert",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Darakert",
+      "en": "Darakert",
+      "slug": "darakert"
+    },
+    "code": {
+      "id": "AM03_masis_darakert",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.106",
+      "lon": "44.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis_darbnik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Darbnik",
+      "en": "Darbnik",
+      "slug": "darbnik"
+    },
+    "code": {
+      "id": "AM03_masis_darbnik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.107",
+      "lon": "44.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis_dashtavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Dashtavan",
+      "en": "Dashtavan",
+      "slug": "dashtavan"
+    },
+    "code": {
+      "id": "AM03_masis_dashtavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.102",
+      "lon": "44.391"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis_geghanist",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Geghanist",
+      "en": "Geghanist",
+      "slug": "geghanist"
+    },
+    "code": {
+      "id": "AM03_masis_geghanist",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.685",
+      "lon": "44.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis_getapnya",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Getapnya",
+      "en": "Getapnya",
+      "slug": "getapnya"
+    },
+    "code": {
+      "id": "AM03_masis_getapnya",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.141",
+      "lon": "44.432"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis_ghukasavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Ghukasavan",
+      "en": "Ghukasavan",
+      "slug": "ghukasavan"
+    },
+    "code": {
+      "id": "AM03_masis_ghukasavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.126",
+      "lon": "44.418"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis_hayanist",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hayanist",
+      "en": "Hayanist",
+      "slug": "hayanist"
+    },
+    "code": {
+      "id": "AM03_masis_hayanist",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.12",
+      "lon": "44.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis_hovtashat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hovtashat",
+      "en": "Hovtashat",
+      "slug": "hovtashat"
+    },
+    "code": {
+      "id": "AM03_masis_hovtashat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.102",
+      "lon": "44.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis_jrahovit",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Jrahovit",
+      "en": "Jrahovit",
+      "slug": "jrahovit"
+    },
+    "code": {
+      "id": "AM03_masis_jrahovit",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.045",
+      "lon": "44.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis_khachpar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Khachpar",
+      "en": "Khachpar",
+      "slug": "khachpar"
+    },
+    "code": {
+      "id": "AM03_masis_khachpar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.944",
+      "lon": "44.806"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis_marmarashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Marmarashen",
+      "en": "Marmarashen",
+      "slug": "marmarashen"
+    },
+    "code": {
+      "id": "AM03_masis_marmarashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.057",
+      "lon": "44.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis_nizami",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nizami",
+      "en": "Nizami",
+      "slug": "nizami"
+    },
+    "code": {
+      "id": "AM03_masis_nizami",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.091",
+      "lon": "44.404"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis_nor-kharberd",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nor Kharberd",
+      "en": "Nor Kharberd",
+      "slug": "nor-kharberd"
+    },
+    "code": {
+      "id": "AM03_masis_nor-kharberd",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.089",
+      "lon": "44.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis_nor-kyurin",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nor Kyurin",
+      "en": "Nor Kyurin",
+      "slug": "nor-kyurin"
+    },
+    "code": {
+      "id": "AM03_masis_nor-kyurin",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.091",
+      "lon": "44.464"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis_norabats",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Norabats",
+      "en": "Norabats",
+      "slug": "norabats"
+    },
+    "code": {
+      "id": "AM03_masis_norabats",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.105",
+      "lon": "44.43"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis_noramarg",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Noramarg",
+      "en": "Noramarg",
+      "slug": "noramarg"
+    },
+    "code": {
+      "id": "AM03_masis_noramarg",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.024",
+      "lon": "44.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis_ranchpar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Ranchpar",
+      "en": "Ranchpar",
+      "slug": "ranchpar"
+    },
+    "code": {
+      "id": "AM03_masis_ranchpar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.944",
+      "lon": "44.806"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis_sayat-nova",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Sayat-Nova",
+      "en": "Sayat-Nova",
+      "slug": "sayat-nova"
+    },
+    "code": {
+      "id": "AM03_masis_sayat-nova",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.944",
+      "lon": "44.806"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis_sipanik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Sipanik",
+      "en": "Sipanik",
+      "slug": "sipanik"
+    },
+    "code": {
+      "id": "AM03_masis_sipanik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.107",
+      "lon": "44.352"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis_sis",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Sis",
+      "en": "Sis",
+      "slug": "sis"
+    },
+    "code": {
+      "id": "AM03_masis_sis",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.059",
+      "lon": "44.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis_zorak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Zorak",
+      "en": "Zorak",
+      "slug": "zorak"
+    },
+    "code": {
+      "id": "AM03_masis_zorak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_masis",
+      "level": 2,
+      "name": {
+        "local": "Masis",
+        "en": "Masis",
+        "slug": "masis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_masis",
+        "level": 2,
+        "name": {
+          "local": "Masis",
+          "en": "Masis",
+          "slug": "masis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.093",
+      "lon": "44.392"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

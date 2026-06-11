@@ -1,0 +1,218 @@
+[
+  {
+    "id": "AM07_hrazdan_jrarat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Jrarat",
+      "en": "Jrarat",
+      "slug": "jrarat"
+    },
+    "code": {
+      "id": "AM07_hrazdan_jrarat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_hrazdan",
+      "level": 2,
+      "name": {
+        "local": "Hrazdan",
+        "en": "Hrazdan",
+        "slug": "hrazdan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_hrazdan",
+        "level": 2,
+        "name": {
+          "local": "Hrazdan",
+          "en": "Hrazdan",
+          "slug": "hrazdan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.406",
+      "lon": "44.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_hrazdan_kaghsi",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kaghsi",
+      "en": "Kaghsi",
+      "slug": "kaghsi"
+    },
+    "code": {
+      "id": "AM07_hrazdan_kaghsi",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_hrazdan",
+      "level": 2,
+      "name": {
+        "local": "Hrazdan",
+        "en": "Hrazdan",
+        "slug": "hrazdan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_hrazdan",
+        "level": 2,
+        "name": {
+          "local": "Hrazdan",
+          "en": "Hrazdan",
+          "slug": "hrazdan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.481",
+      "lon": "44.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_hrazdan_lernanist",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lernanist",
+      "en": "Lernanist",
+      "slug": "lernanist"
+    },
+    "code": {
+      "id": "AM07_hrazdan_lernanist",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_hrazdan",
+      "level": 2,
+      "name": {
+        "local": "Hrazdan",
+        "en": "Hrazdan",
+        "slug": "hrazdan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_hrazdan",
+        "level": 2,
+        "name": {
+          "local": "Hrazdan",
+          "en": "Hrazdan",
+          "slug": "hrazdan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.406",
+      "lon": "44.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_hrazdan_solak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Solak",
+      "en": "Solak",
+      "slug": "solak"
+    },
+    "code": {
+      "id": "AM07_hrazdan_solak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_hrazdan",
+      "level": 2,
+      "name": {
+        "local": "Hrazdan",
+        "en": "Hrazdan",
+        "slug": "hrazdan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_hrazdan",
+        "level": 2,
+        "name": {
+          "local": "Hrazdan",
+          "en": "Hrazdan",
+          "slug": "hrazdan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.464",
+      "lon": "44.709"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

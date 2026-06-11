@@ -1,0 +1,47 @@
+{
+  "id": "AM03_artashat",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Artashat",
+    "en": "Artashat",
+    "slug": "artashat"
+  },
+  "code": {
+    "id": "AM03_artashat",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM03",
+    "level": 1,
+    "name": {
+      "local": "Արարատ",
+      "en": "Ararat",
+      "slug": "ararat-am03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM03",
+      "level": 1,
+      "name": {
+        "local": "Արարատ",
+        "en": "Ararat",
+        "slug": "ararat-am03"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 38
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "39.954",
+    "lon": "44.551"
+  },
+  "metadata": {},
+  "source": {}
+}

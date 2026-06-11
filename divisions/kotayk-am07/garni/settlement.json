@@ -1,0 +1,326 @@
+[
+  {
+    "id": "AM07_garni_garni",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Garni",
+      "en": "Garni",
+      "slug": "garni"
+    },
+    "code": {
+      "id": "AM07_garni_garni",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_garni",
+      "level": 2,
+      "name": {
+        "local": "Garni",
+        "en": "Garni",
+        "slug": "garni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_garni",
+        "level": 2,
+        "name": {
+          "local": "Garni",
+          "en": "Garni",
+          "slug": "garni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.406",
+      "lon": "44.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_garni_geghadir",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Geghadir",
+      "en": "Geghadir",
+      "slug": "geghadir"
+    },
+    "code": {
+      "id": "AM07_garni_geghadir",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_garni",
+      "level": 2,
+      "name": {
+        "local": "Garni",
+        "en": "Garni",
+        "slug": "garni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_garni",
+        "level": 2,
+        "name": {
+          "local": "Garni",
+          "en": "Garni",
+          "slug": "garni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.659",
+      "lon": "44.107"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_garni_geghard",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Geghard",
+      "en": "Geghard",
+      "slug": "geghard"
+    },
+    "code": {
+      "id": "AM07_garni_geghard",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_garni",
+      "level": 2,
+      "name": {
+        "local": "Garni",
+        "en": "Garni",
+        "slug": "garni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_garni",
+        "level": 2,
+        "name": {
+          "local": "Garni",
+          "en": "Garni",
+          "slug": "garni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.159",
+      "lon": "44.797"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_garni_goght",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Goght",
+      "en": "Goght",
+      "slug": "goght"
+    },
+    "code": {
+      "id": "AM07_garni_goght",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_garni",
+      "level": 2,
+      "name": {
+        "local": "Garni",
+        "en": "Garni",
+        "slug": "garni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_garni",
+        "level": 2,
+        "name": {
+          "local": "Garni",
+          "en": "Garni",
+          "slug": "garni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.139",
+      "lon": "44.779"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_garni_hatsavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hatsavan",
+      "en": "Hatsavan",
+      "slug": "hatsavan"
+    },
+    "code": {
+      "id": "AM07_garni_hatsavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_garni",
+      "level": 2,
+      "name": {
+        "local": "Garni",
+        "en": "Garni",
+        "slug": "garni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_garni",
+        "level": 2,
+        "name": {
+          "local": "Garni",
+          "en": "Garni",
+          "slug": "garni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.463",
+      "lon": "45.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_garni_voghjaberd",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Voghjaberd",
+      "en": "Voghjaberd",
+      "slug": "voghjaberd"
+    },
+    "code": {
+      "id": "AM07_garni_voghjaberd",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_garni",
+      "level": 2,
+      "name": {
+        "local": "Garni",
+        "en": "Garni",
+        "slug": "garni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_garni",
+        "level": 2,
+        "name": {
+          "local": "Garni",
+          "en": "Garni",
+          "slug": "garni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.166",
+      "lon": "44.648"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "AM08_artik",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Artik",
+    "en": "Artik",
+    "slug": "artik"
+  },
+  "code": {
+    "id": "AM08_artik",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM08",
+    "level": 1,
+    "name": {
+      "local": "Շիրակ",
+      "en": "Shirak",
+      "slug": "shirak-am08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM08",
+      "level": 1,
+      "name": {
+        "local": "Շիրակ",
+        "en": "Shirak",
+        "slug": "shirak-am08"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 24
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.617",
+    "lon": "43.976"
+  },
+  "metadata": {},
+  "source": {}
+}

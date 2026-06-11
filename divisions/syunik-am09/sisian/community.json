@@ -1,0 +1,47 @@
+{
+  "id": "AM09_sisian",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Sisian",
+    "en": "Sisian",
+    "slug": "sisian"
+  },
+  "code": {
+    "id": "AM09_sisian",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM09",
+    "level": 1,
+    "name": {
+      "local": "Սյունիք",
+      "en": "Syunik",
+      "slug": "syunik-am09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM09",
+      "level": 1,
+      "name": {
+        "local": "Սյունիք",
+        "en": "Syunik",
+        "slug": "syunik-am09"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 31
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "39.521",
+    "lon": "46.032"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,47 @@
+{
+  "id": "AM06_fioletovo",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Fioletovo",
+    "en": "Fioletovo",
+    "slug": "fioletovo"
+  },
+  "code": {
+    "id": "AM06_fioletovo",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM06",
+    "level": 1,
+    "name": {
+      "local": "Լոռի",
+      "en": "Lori",
+      "slug": "lori-am06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM06",
+      "level": 1,
+      "name": {
+        "local": "Լոռի",
+        "en": "Lori",
+        "slug": "lori-am06"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.725",
+    "lon": "44.714"
+  },
+  "metadata": {},
+  "source": {}
+}

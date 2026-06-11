@@ -1,0 +1,47 @@
+{
+  "id": "AM04_khoy",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Khoy",
+    "en": "Khoy",
+    "slug": "khoy"
+  },
+  "code": {
+    "id": "AM04_khoy",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM04",
+    "level": 1,
+    "name": {
+      "local": "Արմավիր",
+      "en": "Armavir",
+      "slug": "armavir-am04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM04",
+      "level": 1,
+      "name": {
+        "local": "Արմավիր",
+        "en": "Armavir",
+        "slug": "armavir-am04"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.124",
+    "lon": "45.381"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "AM02_metsadzor_metsadzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Metsadzor",
+      "en": "Metsadzor",
+      "slug": "metsadzor"
+    },
+    "code": {
+      "id": "AM02_metsadzor_metsadzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_metsadzor",
+      "level": 2,
+      "name": {
+        "local": "Metsadzor",
+        "en": "Metsadzor",
+        "slug": "metsadzor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_metsadzor",
+        "level": 2,
+        "name": {
+          "local": "Metsadzor",
+          "en": "Metsadzor",
+          "slug": "metsadzor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.383",
+      "lon": "44.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_metsadzor_otevan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Otevan",
+      "en": "Otevan",
+      "slug": "otevan"
+    },
+    "code": {
+      "id": "AM02_metsadzor_otevan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_metsadzor",
+      "level": 2,
+      "name": {
+        "local": "Metsadzor",
+        "en": "Metsadzor",
+        "slug": "metsadzor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_metsadzor",
+        "level": 2,
+        "name": {
+          "local": "Metsadzor",
+          "en": "Metsadzor",
+          "slug": "metsadzor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.361",
+      "lon": "44.055"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

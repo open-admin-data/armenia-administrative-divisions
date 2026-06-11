@@ -1,0 +1,2054 @@
+[
+  {
+    "id": "AM03_artashat_abovyan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Abovyan",
+      "en": "Abovyan",
+      "slug": "abovyan"
+    },
+    "code": {
+      "id": "AM03_artashat_abovyan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.049",
+      "lon": "44.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_araksavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Araksavan",
+      "en": "Araksavan",
+      "slug": "araksavan"
+    },
+    "code": {
+      "id": "AM03_artashat_araksavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.001",
+      "lon": "44.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_arevshat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Arevshat",
+      "en": "Arevshat",
+      "slug": "arevshat"
+    },
+    "code": {
+      "id": "AM03_artashat_arevshat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.649",
+      "lon": "44.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_aygepat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aygepat",
+      "en": "Aygepat",
+      "slug": "aygepat"
+    },
+    "code": {
+      "id": "AM03_artashat_aygepat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.95",
+      "lon": "44.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_aygestan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aygestan",
+      "en": "Aygestan",
+      "slug": "aygestan"
+    },
+    "code": {
+      "id": "AM03_artashat_aygestan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.002",
+      "lon": "44.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_aygezard",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aygezard",
+      "en": "Aygezard",
+      "slug": "aygezard"
+    },
+    "code": {
+      "id": "AM03_artashat_aygezard",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.946",
+      "lon": "44.609"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_azatavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Azatavan",
+      "en": "Azatavan",
+      "slug": "azatavan"
+    },
+    "code": {
+      "id": "AM03_artashat_azatavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.983",
+      "lon": "44.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_baghramyan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Baghramyan",
+      "en": "Baghramyan",
+      "slug": "baghramyan"
+    },
+    "code": {
+      "id": "AM03_artashat_baghramyan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.191",
+      "lon": "43.849"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_bardzrashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Bardzrashen",
+      "en": "Bardzrashen",
+      "slug": "bardzrashen"
+    },
+    "code": {
+      "id": "AM03_artashat_bardzrashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.085",
+      "lon": "44.579"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_berdik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Berdik",
+      "en": "Berdik",
+      "slug": "berdik"
+    },
+    "code": {
+      "id": "AM03_artashat_berdik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40",
+      "lon": "44.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_berkanush",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Berkanush",
+      "en": "Berkanush",
+      "slug": "berkanush"
+    },
+    "code": {
+      "id": "AM03_artashat_berkanush",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.983",
+      "lon": "44.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_burastan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Burastan",
+      "en": "Burastan",
+      "slug": "burastan"
+    },
+    "code": {
+      "id": "AM03_artashat_burastan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.983",
+      "lon": "44.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_byuravan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Byuravan",
+      "en": "Byuravan",
+      "slug": "byuravan"
+    },
+    "code": {
+      "id": "AM03_artashat_byuravan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.016",
+      "lon": "44.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_dalar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Dalar",
+      "en": "Dalar",
+      "slug": "dalar"
+    },
+    "code": {
+      "id": "AM03_artashat_dalar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.967",
+      "lon": "44.536"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_deghdzut",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Deghdzut",
+      "en": "Deghdzut",
+      "slug": "deghdzut"
+    },
+    "code": {
+      "id": "AM03_artashat_deghdzut",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.026",
+      "lon": "44.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_dimitrov",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Dimitrov",
+      "en": "Dimitrov",
+      "slug": "dimitrov"
+    },
+    "code": {
+      "id": "AM03_artashat_dimitrov",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.008",
+      "lon": "44.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_ditak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Ditak",
+      "en": "Ditak",
+      "slug": "ditak"
+    },
+    "code": {
+      "id": "AM03_artashat_ditak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.045",
+      "lon": "44.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_dvin",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Dvin",
+      "en": "Dvin",
+      "slug": "dvin"
+    },
+    "code": {
+      "id": "AM03_artashat_dvin",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.02",
+      "lon": "44.585"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_getazat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Getazat",
+      "en": "Getazat",
+      "slug": "getazat"
+    },
+    "code": {
+      "id": "AM03_artashat_getazat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.038",
+      "lon": "44.564"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_hnaberd",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hnaberd",
+      "en": "Hnaberd",
+      "slug": "hnaberd"
+    },
+    "code": {
+      "id": "AM03_artashat_hnaberd",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.006",
+      "lon": "44.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_hovtashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hovtashen",
+      "en": "Hovtashen",
+      "slug": "hovtashen"
+    },
+    "code": {
+      "id": "AM03_artashat_hovtashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.667",
+      "lon": "43.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_jrashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Jrashen",
+      "en": "Jrashen",
+      "slug": "jrashen"
+    },
+    "code": {
+      "id": "AM03_artashat_jrashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.083",
+      "lon": "44.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_kaghtsrashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kaghtsrashen",
+      "en": "Kaghtsrashen",
+      "slug": "kaghtsrashen"
+    },
+    "code": {
+      "id": "AM03_artashat_kaghtsrashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.967",
+      "lon": "44.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_kakavaberd",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kakavaberd",
+      "en": "Kakavaberd",
+      "slug": "kakavaberd"
+    },
+    "code": {
+      "id": "AM03_artashat_kakavaberd",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.944",
+      "lon": "44.806"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_kanachut",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kanachut",
+      "en": "Kanachut",
+      "slug": "kanachut"
+    },
+    "code": {
+      "id": "AM03_artashat_kanachut",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.009",
+      "lon": "44.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_lanjazat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lanjazat",
+      "en": "Lanjazat",
+      "slug": "lanjazat"
+    },
+    "code": {
+      "id": "AM03_artashat_lanjazat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.061",
+      "lon": "44.578"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_masis",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Masis",
+      "en": "Masis",
+      "slug": "masis"
+    },
+    "code": {
+      "id": "AM03_artashat_masis",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.997",
+      "lon": "44.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_mkhchyan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Mkhchyan",
+      "en": "Mkhchyan",
+      "slug": "mkhchyan"
+    },
+    "code": {
+      "id": "AM03_artashat_mkhchyan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.02",
+      "lon": "44.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_mrganush",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Mrganush",
+      "en": "Mrganush",
+      "slug": "mrganush"
+    },
+    "code": {
+      "id": "AM03_artashat_mrganush",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.029",
+      "lon": "44.559"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_mrgavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Mrgavan",
+      "en": "Mrgavan",
+      "slug": "mrgavan"
+    },
+    "code": {
+      "id": "AM03_artashat_mrgavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.966",
+      "lon": "44.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_mrgavet",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Mrgavet",
+      "en": "Mrgavet",
+      "slug": "mrgavet"
+    },
+    "code": {
+      "id": "AM03_artashat_mrgavet",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.03",
+      "lon": "44.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_narek",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Narek",
+      "en": "Narek",
+      "slug": "narek"
+    },
+    "code": {
+      "id": "AM03_artashat_narek",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.017",
+      "lon": "44.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_norashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Norashen",
+      "en": "Norashen",
+      "slug": "norashen"
+    },
+    "code": {
+      "id": "AM03_artashat_norashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.504",
+      "lon": "45.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_nshavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nshavan",
+      "en": "Nshavan",
+      "slug": "nshavan"
+    },
+    "code": {
+      "id": "AM03_artashat_nshavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.026",
+      "lon": "44.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_shahumyan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shahumyan",
+      "en": "Shahumyan",
+      "slug": "shahumyan"
+    },
+    "code": {
+      "id": "AM03_artashat_shahumyan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.931",
+      "lon": "44.578"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_vardashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vardashen",
+      "en": "Vardashen",
+      "slug": "vardashen"
+    },
+    "code": {
+      "id": "AM03_artashat_vardashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.034",
+      "lon": "44.556"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_verin-artashat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Verin Artashat",
+      "en": "Verin Artashat",
+      "slug": "verin-artashat"
+    },
+    "code": {
+      "id": "AM03_artashat_verin-artashat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.001",
+      "lon": "44.585"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat_vostan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vostan",
+      "en": "Vostan",
+      "slug": "vostan"
+    },
+    "code": {
+      "id": "AM03_artashat_vostan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_artashat",
+      "level": 2,
+      "name": {
+        "local": "Artashat",
+        "en": "Artashat",
+        "slug": "artashat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_artashat",
+        "level": 2,
+        "name": {
+          "local": "Artashat",
+          "en": "Artashat",
+          "slug": "artashat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.959",
+      "lon": "44.559"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

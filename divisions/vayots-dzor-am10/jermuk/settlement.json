@@ -1,0 +1,164 @@
+[
+  {
+    "id": "AM10_jermuk_gndevaz",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Gndevaz",
+      "en": "Gndevaz",
+      "slug": "gndevaz"
+    },
+    "code": {
+      "id": "AM10_jermuk_gndevaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_jermuk",
+      "level": 2,
+      "name": {
+        "local": "Jermuk",
+        "en": "Jermuk",
+        "slug": "jermuk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_jermuk",
+        "level": 2,
+        "name": {
+          "local": "Jermuk",
+          "en": "Jermuk",
+          "slug": "jermuk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.759",
+      "lon": "45.618"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_jermuk_jermuk",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Jermuk",
+      "en": "Jermuk",
+      "slug": "jermuk"
+    },
+    "code": {
+      "id": "AM10_jermuk_jermuk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_jermuk",
+      "level": 2,
+      "name": {
+        "local": "Jermuk",
+        "en": "Jermuk",
+        "slug": "jermuk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_jermuk",
+        "level": 2,
+        "name": {
+          "local": "Jermuk",
+          "en": "Jermuk",
+          "slug": "jermuk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.842",
+      "lon": "45.669"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_jermuk_kechut",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kechut",
+      "en": "Kechut",
+      "slug": "kechut"
+    },
+    "code": {
+      "id": "AM10_jermuk_kechut",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10_jermuk",
+      "level": 2,
+      "name": {
+        "local": "Jermuk",
+        "en": "Jermuk",
+        "slug": "jermuk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      },
+      {
+        "id": "AM10_jermuk",
+        "level": 2,
+        "name": {
+          "local": "Jermuk",
+          "en": "Jermuk",
+          "slug": "jermuk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.799",
+      "lon": "45.663"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

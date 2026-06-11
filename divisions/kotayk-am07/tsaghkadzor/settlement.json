@@ -1,0 +1,434 @@
+[
+  {
+    "id": "AM07_tsaghkadzor_aghavnadzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aghavnadzor",
+      "en": "Aghavnadzor",
+      "slug": "aghavnadzor"
+    },
+    "code": {
+      "id": "AM07_tsaghkadzor_aghavnadzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_tsaghkadzor",
+      "level": 2,
+      "name": {
+        "local": "Tsaghkadzor",
+        "en": "Tsaghkadzor",
+        "slug": "tsaghkadzor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_tsaghkadzor",
+        "level": 2,
+        "name": {
+          "local": "Tsaghkadzor",
+          "en": "Tsaghkadzor",
+          "slug": "tsaghkadzor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.584",
+      "lon": "44.691"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_tsaghkadzor_artavaz",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Artavaz",
+      "en": "Artavaz",
+      "slug": "artavaz"
+    },
+    "code": {
+      "id": "AM07_tsaghkadzor_artavaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_tsaghkadzor",
+      "level": 2,
+      "name": {
+        "local": "Tsaghkadzor",
+        "en": "Tsaghkadzor",
+        "slug": "tsaghkadzor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_tsaghkadzor",
+        "level": 2,
+        "name": {
+          "local": "Tsaghkadzor",
+          "en": "Tsaghkadzor",
+          "slug": "tsaghkadzor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.619",
+      "lon": "44.575"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_tsaghkadzor_gorgoch",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Gorgoch",
+      "en": "Gorgoch",
+      "slug": "gorgoch"
+    },
+    "code": {
+      "id": "AM07_tsaghkadzor_gorgoch",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_tsaghkadzor",
+      "level": 2,
+      "name": {
+        "local": "Tsaghkadzor",
+        "en": "Tsaghkadzor",
+        "slug": "tsaghkadzor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_tsaghkadzor",
+        "level": 2,
+        "name": {
+          "local": "Tsaghkadzor",
+          "en": "Tsaghkadzor",
+          "slug": "tsaghkadzor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.406",
+      "lon": "44.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_tsaghkadzor_hankavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hankavan",
+      "en": "Hankavan",
+      "slug": "hankavan"
+    },
+    "code": {
+      "id": "AM07_tsaghkadzor_hankavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_tsaghkadzor",
+      "level": 2,
+      "name": {
+        "local": "Tsaghkadzor",
+        "en": "Tsaghkadzor",
+        "slug": "tsaghkadzor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_tsaghkadzor",
+        "level": 2,
+        "name": {
+          "local": "Tsaghkadzor",
+          "en": "Tsaghkadzor",
+          "slug": "tsaghkadzor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.644",
+      "lon": "44.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_tsaghkadzor_marmarik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Marmarik",
+      "en": "Marmarik",
+      "slug": "marmarik"
+    },
+    "code": {
+      "id": "AM07_tsaghkadzor_marmarik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_tsaghkadzor",
+      "level": 2,
+      "name": {
+        "local": "Tsaghkadzor",
+        "en": "Tsaghkadzor",
+        "slug": "tsaghkadzor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_tsaghkadzor",
+        "level": 2,
+        "name": {
+          "local": "Tsaghkadzor",
+          "en": "Tsaghkadzor",
+          "slug": "tsaghkadzor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.583",
+      "lon": "44.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_tsaghkadzor_meghradzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Meghradzor",
+      "en": "Meghradzor",
+      "slug": "meghradzor"
+    },
+    "code": {
+      "id": "AM07_tsaghkadzor_meghradzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_tsaghkadzor",
+      "level": 2,
+      "name": {
+        "local": "Tsaghkadzor",
+        "en": "Tsaghkadzor",
+        "slug": "tsaghkadzor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_tsaghkadzor",
+        "level": 2,
+        "name": {
+          "local": "Tsaghkadzor",
+          "en": "Tsaghkadzor",
+          "slug": "tsaghkadzor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.615",
+      "lon": "44.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_tsaghkadzor_pyunik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Pyunik",
+      "en": "Pyunik",
+      "slug": "pyunik"
+    },
+    "code": {
+      "id": "AM07_tsaghkadzor_pyunik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_tsaghkadzor",
+      "level": 2,
+      "name": {
+        "local": "Tsaghkadzor",
+        "en": "Tsaghkadzor",
+        "slug": "tsaghkadzor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_tsaghkadzor",
+        "level": 2,
+        "name": {
+          "local": "Tsaghkadzor",
+          "en": "Tsaghkadzor",
+          "slug": "tsaghkadzor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.604",
+      "lon": "44.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM07_tsaghkadzor_tsaghkadzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tsaghkadzor",
+      "en": "Tsaghkadzor",
+      "slug": "tsaghkadzor"
+    },
+    "code": {
+      "id": "AM07_tsaghkadzor_tsaghkadzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM07_tsaghkadzor",
+      "level": 2,
+      "name": {
+        "local": "Tsaghkadzor",
+        "en": "Tsaghkadzor",
+        "slug": "tsaghkadzor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM07",
+        "level": 1,
+        "name": {
+          "local": "Կոտայք",
+          "en": "Kotayk",
+          "slug": "kotayk-am07"
+        }
+      },
+      {
+        "id": "AM07_tsaghkadzor",
+        "level": 2,
+        "name": {
+          "local": "Tsaghkadzor",
+          "en": "Tsaghkadzor",
+          "slug": "tsaghkadzor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.533",
+      "lon": "44.72"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

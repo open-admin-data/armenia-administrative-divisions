@@ -1,0 +1,47 @@
+{
+  "id": "AM09_tegh",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Tegh",
+    "en": "Tegh",
+    "slug": "tegh"
+  },
+  "code": {
+    "id": "AM09_tegh",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM09",
+    "level": 1,
+    "name": {
+      "local": "Սյունիք",
+      "en": "Syunik",
+      "slug": "syunik-am09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM09",
+      "level": 1,
+      "name": {
+        "local": "Սյունիք",
+        "en": "Syunik",
+        "slug": "syunik-am09"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "39.555",
+    "lon": "46.476"
+  },
+  "metadata": {},
+  "source": {}
+}

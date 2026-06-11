@@ -1,0 +1,47 @@
+{
+  "id": "AM06_lermontovo",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Lermontovo",
+    "en": "Lermontovo",
+    "slug": "lermontovo"
+  },
+  "code": {
+    "id": "AM06_lermontovo",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM06",
+    "level": 1,
+    "name": {
+      "local": "Լոռի",
+      "en": "Lori",
+      "slug": "lori-am06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM06",
+      "level": 1,
+      "name": {
+        "local": "Լոռի",
+        "en": "Lori",
+        "slug": "lori-am06"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.765",
+    "lon": "44.63"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,331 @@
+[
+  {
+    "id": "AM02_alagyaz",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Alagyaz",
+      "en": "Alagyaz",
+      "slug": "alagyaz"
+    },
+    "code": {
+      "id": "AM02_alagyaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02",
+      "level": 1,
+      "name": {
+        "local": "Արագածոտն",
+        "en": "Aragatsotn",
+        "slug": "aragatsotn-am02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.681",
+      "lon": "44.29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_aparan",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Aparan",
+      "en": "Aparan",
+      "slug": "aparan"
+    },
+    "code": {
+      "id": "AM02_aparan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02",
+      "level": 1,
+      "name": {
+        "local": "Արագածոտն",
+        "en": "Aragatsotn",
+        "slug": "aragatsotn-am02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.589",
+      "lon": "44.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_arevut",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Arevut",
+      "en": "Arevut",
+      "slug": "arevut"
+    },
+    "code": {
+      "id": "AM02_arevut",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02",
+      "level": 1,
+      "name": {
+        "local": "Արագածոտն",
+        "en": "Aragatsotn",
+        "slug": "aragatsotn-am02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.364",
+      "lon": "43.809"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_metsadzor",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Metsadzor",
+      "en": "Metsadzor",
+      "slug": "metsadzor"
+    },
+    "code": {
+      "id": "AM02_metsadzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02",
+      "level": 1,
+      "name": {
+        "local": "Արագածոտն",
+        "en": "Aragatsotn",
+        "slug": "aragatsotn-am02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.383",
+      "lon": "44.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_shamiram",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Shamiram",
+      "en": "Shamiram",
+      "slug": "shamiram"
+    },
+    "code": {
+      "id": "AM02_shamiram",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02",
+      "level": 1,
+      "name": {
+        "local": "Արագածոտն",
+        "en": "Aragatsotn",
+        "slug": "aragatsotn-am02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.276",
+      "lon": "44.101"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Talin",
+      "en": "Talin",
+      "slug": "talin"
+    },
+    "code": {
+      "id": "AM02_talin",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02",
+      "level": 1,
+      "name": {
+        "local": "Արագածոտն",
+        "en": "Aragatsotn",
+        "slug": "aragatsotn-am02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 29
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.384",
+      "lon": "43.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_tsaghkahovit",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Tsaghkahovit",
+      "en": "Tsaghkahovit",
+      "slug": "tsaghkahovit"
+    },
+    "code": {
+      "id": "AM02_tsaghkahovit",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02",
+      "level": 1,
+      "name": {
+        "local": "Արագածոտն",
+        "en": "Aragatsotn",
+        "slug": "aragatsotn-am02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.636",
+      "lon": "44.223"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

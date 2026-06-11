@@ -1,0 +1,866 @@
+[
+  {
+    "id": "AM11_berd_artsvaberd",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Artsvaberd",
+      "en": "Artsvaberd",
+      "slug": "artsvaberd"
+    },
+    "code": {
+      "id": "AM11_berd_artsvaberd",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_berd",
+      "level": 2,
+      "name": {
+        "local": "Berd",
+        "en": "Berd",
+        "slug": "berd"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_berd",
+        "level": 2,
+        "name": {
+          "local": "Berd",
+          "en": "Berd",
+          "slug": "berd"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.834",
+      "lon": "45.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_berd_aygedzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aygedzor",
+      "en": "Aygedzor",
+      "slug": "aygedzor"
+    },
+    "code": {
+      "id": "AM11_berd_aygedzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_berd",
+      "level": 2,
+      "name": {
+        "local": "Berd",
+        "en": "Berd",
+        "slug": "berd"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_berd",
+        "level": 2,
+        "name": {
+          "local": "Berd",
+          "en": "Berd",
+          "slug": "berd"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.979",
+      "lon": "46.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_berd_aygepar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aygepar",
+      "en": "Aygepar",
+      "slug": "aygepar"
+    },
+    "code": {
+      "id": "AM11_berd_aygepar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_berd",
+      "level": 2,
+      "name": {
+        "local": "Berd",
+        "en": "Berd",
+        "slug": "berd"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_berd",
+        "level": 2,
+        "name": {
+          "local": "Berd",
+          "en": "Berd",
+          "slug": "berd"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.942",
+      "lon": "45.462"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_berd_chinari",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Chinari",
+      "en": "Chinari",
+      "slug": "chinari"
+    },
+    "code": {
+      "id": "AM11_berd_chinari",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_berd",
+      "level": 2,
+      "name": {
+        "local": "Berd",
+        "en": "Berd",
+        "slug": "berd"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_berd",
+        "level": 2,
+        "name": {
+          "local": "Berd",
+          "en": "Berd",
+          "slug": "berd"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.85",
+      "lon": "45.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_berd_chinchin",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Chinchin",
+      "en": "Chinchin",
+      "slug": "chinchin"
+    },
+    "code": {
+      "id": "AM11_berd_chinchin",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_berd",
+      "level": 2,
+      "name": {
+        "local": "Berd",
+        "en": "Berd",
+        "slug": "berd"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_berd",
+        "level": 2,
+        "name": {
+          "local": "Berd",
+          "en": "Berd",
+          "slug": "berd"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.912",
+      "lon": "45.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_berd_choratan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Choratan",
+      "en": "Choratan",
+      "slug": "choratan"
+    },
+    "code": {
+      "id": "AM11_berd_choratan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_berd",
+      "level": 2,
+      "name": {
+        "local": "Berd",
+        "en": "Berd",
+        "slug": "berd"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_berd",
+        "level": 2,
+        "name": {
+          "local": "Berd",
+          "en": "Berd",
+          "slug": "berd"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.861",
+      "lon": "45.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_berd_itsakar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Itsakar",
+      "en": "Itsakar",
+      "slug": "itsakar"
+    },
+    "code": {
+      "id": "AM11_berd_itsakar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_berd",
+      "level": 2,
+      "name": {
+        "local": "Berd",
+        "en": "Berd",
+        "slug": "berd"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_berd",
+        "level": 2,
+        "name": {
+          "local": "Berd",
+          "en": "Berd",
+          "slug": "berd"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.867",
+      "lon": "45.3"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_berd_movses",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Movses",
+      "en": "Movses",
+      "slug": "movses"
+    },
+    "code": {
+      "id": "AM11_berd_movses",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_berd",
+      "level": 2,
+      "name": {
+        "local": "Berd",
+        "en": "Berd",
+        "slug": "berd"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_berd",
+        "level": 2,
+        "name": {
+          "local": "Berd",
+          "en": "Berd",
+          "slug": "berd"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.97",
+      "lon": "45.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_berd_navur",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Navur",
+      "en": "Navur",
+      "slug": "navur"
+    },
+    "code": {
+      "id": "AM11_berd_navur",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_berd",
+      "level": 2,
+      "name": {
+        "local": "Berd",
+        "en": "Berd",
+        "slug": "berd"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_berd",
+        "level": 2,
+        "name": {
+          "local": "Berd",
+          "en": "Berd",
+          "slug": "berd"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.861",
+      "lon": "45.318"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_berd_nerkin-karmiraghbyur",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nerkin Karmiraghbyur",
+      "en": "Nerkin Karmiraghbyur",
+      "slug": "nerkin-karmiraghbyur"
+    },
+    "code": {
+      "id": "AM11_berd_nerkin-karmiraghbyur",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_berd",
+      "level": 2,
+      "name": {
+        "local": "Berd",
+        "en": "Berd",
+        "slug": "berd"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_berd",
+        "level": 2,
+        "name": {
+          "local": "Berd",
+          "en": "Berd",
+          "slug": "berd"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.97",
+      "lon": "45.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_berd_norashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Norashen",
+      "en": "Norashen",
+      "slug": "norashen"
+    },
+    "code": {
+      "id": "AM11_berd_norashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_berd",
+      "level": 2,
+      "name": {
+        "local": "Berd",
+        "en": "Berd",
+        "slug": "berd"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_berd",
+        "level": 2,
+        "name": {
+          "local": "Berd",
+          "en": "Berd",
+          "slug": "berd"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.504",
+      "lon": "45.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_berd_paravakar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Paravakar",
+      "en": "Paravakar",
+      "slug": "paravakar"
+    },
+    "code": {
+      "id": "AM11_berd_paravakar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_berd",
+      "level": 2,
+      "name": {
+        "local": "Berd",
+        "en": "Berd",
+        "slug": "berd"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_berd",
+        "level": 2,
+        "name": {
+          "local": "Berd",
+          "en": "Berd",
+          "slug": "berd"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.97",
+      "lon": "45.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_berd_tavush",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tavush",
+      "en": "Tavush",
+      "slug": "tavush"
+    },
+    "code": {
+      "id": "AM11_berd_tavush",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_berd",
+      "level": 2,
+      "name": {
+        "local": "Berd",
+        "en": "Berd",
+        "slug": "berd"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_berd",
+        "level": 2,
+        "name": {
+          "local": "Berd",
+          "en": "Berd",
+          "slug": "berd"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.914",
+      "lon": "45.401"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_berd_varagavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Varagavan",
+      "en": "Varagavan",
+      "slug": "varagavan"
+    },
+    "code": {
+      "id": "AM11_berd_varagavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_berd",
+      "level": 2,
+      "name": {
+        "local": "Berd",
+        "en": "Berd",
+        "slug": "berd"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_berd",
+        "level": 2,
+        "name": {
+          "local": "Berd",
+          "en": "Berd",
+          "slug": "berd"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.962",
+      "lon": "45.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_berd_verin-karmiraghbyur",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Verin Karmiraghbyur",
+      "en": "Verin Karmiraghbyur",
+      "slug": "verin-karmiraghbyur"
+    },
+    "code": {
+      "id": "AM11_berd_verin-karmiraghbyur",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_berd",
+      "level": 2,
+      "name": {
+        "local": "Berd",
+        "en": "Berd",
+        "slug": "berd"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_berd",
+        "level": 2,
+        "name": {
+          "local": "Berd",
+          "en": "Berd",
+          "slug": "berd"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.884",
+      "lon": "45.441"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM11_berd_verin-tsaghkavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Verin Tsaghkavan",
+      "en": "Verin Tsaghkavan",
+      "slug": "verin-tsaghkavan"
+    },
+    "code": {
+      "id": "AM11_berd_verin-tsaghkavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM11_berd",
+      "level": 2,
+      "name": {
+        "local": "Berd",
+        "en": "Berd",
+        "slug": "berd"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM11",
+        "level": 1,
+        "name": {
+          "local": "Տավուշ",
+          "en": "Tavush",
+          "slug": "tavush-am11"
+        }
+      },
+      {
+        "id": "AM11_berd",
+        "level": 2,
+        "name": {
+          "local": "Berd",
+          "en": "Berd",
+          "slug": "berd"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.97",
+      "lon": "45.111"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

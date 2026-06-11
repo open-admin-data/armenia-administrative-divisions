@@ -1,0 +1,47 @@
+{
+  "id": "AM11_ijevan",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Ijevan",
+    "en": "Ijevan",
+    "slug": "ijevan"
+  },
+  "code": {
+    "id": "AM11_ijevan",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM11",
+    "level": 1,
+    "name": {
+      "local": "Տավուշ",
+      "en": "Tavush",
+      "slug": "tavush-am11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM11",
+      "level": 1,
+      "name": {
+        "local": "Տավուշ",
+        "en": "Tavush",
+        "slug": "tavush-am11"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 19
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.879",
+    "lon": "45.147"
+  },
+  "metadata": {},
+  "source": {}
+}

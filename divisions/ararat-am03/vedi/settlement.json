@@ -1,0 +1,974 @@
+[
+  {
+    "id": "AM03_vedi_aralez",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aralez",
+      "en": "Aralez",
+      "slug": "aralez"
+    },
+    "code": {
+      "id": "AM03_vedi_aralez",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_vedi",
+      "level": 2,
+      "name": {
+        "local": "Vedi",
+        "en": "Vedi",
+        "slug": "vedi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_vedi",
+        "level": 2,
+        "name": {
+          "local": "Vedi",
+          "en": "Vedi",
+          "slug": "vedi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.9",
+      "lon": "44.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_vedi_aygavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aygavan",
+      "en": "Aygavan",
+      "slug": "aygavan"
+    },
+    "code": {
+      "id": "AM03_vedi_aygavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_vedi",
+      "level": 2,
+      "name": {
+        "local": "Vedi",
+        "en": "Vedi",
+        "slug": "vedi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_vedi",
+        "level": 2,
+        "name": {
+          "local": "Vedi",
+          "en": "Vedi",
+          "slug": "vedi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.865",
+      "lon": "44.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_vedi_dashtakar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Dashtakar",
+      "en": "Dashtakar",
+      "slug": "dashtakar"
+    },
+    "code": {
+      "id": "AM03_vedi_dashtakar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_vedi",
+      "level": 2,
+      "name": {
+        "local": "Vedi",
+        "en": "Vedi",
+        "slug": "vedi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_vedi",
+        "level": 2,
+        "name": {
+          "local": "Vedi",
+          "en": "Vedi",
+          "slug": "vedi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.917",
+      "lon": "44.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_vedi_ginevet",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Ginevet",
+      "en": "Ginevet",
+      "slug": "ginevet"
+    },
+    "code": {
+      "id": "AM03_vedi_ginevet",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_vedi",
+      "level": 2,
+      "name": {
+        "local": "Vedi",
+        "en": "Vedi",
+        "slug": "vedi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_vedi",
+        "level": 2,
+        "name": {
+          "local": "Vedi",
+          "en": "Vedi",
+          "slug": "vedi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.933",
+      "lon": "44.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_vedi_goravan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Goravan",
+      "en": "Goravan",
+      "slug": "goravan"
+    },
+    "code": {
+      "id": "AM03_vedi_goravan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_vedi",
+      "level": 2,
+      "name": {
+        "local": "Vedi",
+        "en": "Vedi",
+        "slug": "vedi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_vedi",
+        "level": 2,
+        "name": {
+          "local": "Vedi",
+          "en": "Vedi",
+          "slug": "vedi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.9",
+      "lon": "44.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_vedi_lanjanist",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lanjanist",
+      "en": "Lanjanist",
+      "slug": "lanjanist"
+    },
+    "code": {
+      "id": "AM03_vedi_lanjanist",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_vedi",
+      "level": 2,
+      "name": {
+        "local": "Vedi",
+        "en": "Vedi",
+        "slug": "vedi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_vedi",
+        "level": 2,
+        "name": {
+          "local": "Vedi",
+          "en": "Vedi",
+          "slug": "vedi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.944",
+      "lon": "44.806"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_vedi_lusarat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lusarat",
+      "en": "Lusarat",
+      "slug": "lusarat"
+    },
+    "code": {
+      "id": "AM03_vedi_lusarat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_vedi",
+      "level": 2,
+      "name": {
+        "local": "Vedi",
+        "en": "Vedi",
+        "slug": "vedi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_vedi",
+        "level": 2,
+        "name": {
+          "local": "Vedi",
+          "en": "Vedi",
+          "slug": "vedi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.944",
+      "lon": "44.806"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_vedi_lusashogh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lusashogh",
+      "en": "Lusashogh",
+      "slug": "lusashogh"
+    },
+    "code": {
+      "id": "AM03_vedi_lusashogh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_vedi",
+      "level": 2,
+      "name": {
+        "local": "Vedi",
+        "en": "Vedi",
+        "slug": "vedi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_vedi",
+        "level": 2,
+        "name": {
+          "local": "Vedi",
+          "en": "Vedi",
+          "slug": "vedi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.85",
+      "lon": "44.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_vedi_nor-kyank",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nor Kyank",
+      "en": "Nor Kyank",
+      "slug": "nor-kyank"
+    },
+    "code": {
+      "id": "AM03_vedi_nor-kyank",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_vedi",
+      "level": 2,
+      "name": {
+        "local": "Vedi",
+        "en": "Vedi",
+        "slug": "vedi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_vedi",
+        "level": 2,
+        "name": {
+          "local": "Vedi",
+          "en": "Vedi",
+          "slug": "vedi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.944",
+      "lon": "44.806"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_vedi_nor-ughi",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nor Ughi",
+      "en": "Nor Ughi",
+      "slug": "nor-ughi"
+    },
+    "code": {
+      "id": "AM03_vedi_nor-ughi",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_vedi",
+      "level": 2,
+      "name": {
+        "local": "Vedi",
+        "en": "Vedi",
+        "slug": "vedi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_vedi",
+        "level": 2,
+        "name": {
+          "local": "Vedi",
+          "en": "Vedi",
+          "slug": "vedi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.926",
+      "lon": "44.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_vedi_pokr-vedi",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Pokr Vedi",
+      "en": "Pokr Vedi",
+      "slug": "pokr-vedi"
+    },
+    "code": {
+      "id": "AM03_vedi_pokr-vedi",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_vedi",
+      "level": 2,
+      "name": {
+        "local": "Vedi",
+        "en": "Vedi",
+        "slug": "vedi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_vedi",
+        "level": 2,
+        "name": {
+          "local": "Vedi",
+          "en": "Vedi",
+          "slug": "vedi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.944",
+      "lon": "44.806"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_vedi_shaghap",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shaghap",
+      "en": "Shaghap",
+      "slug": "shaghap"
+    },
+    "code": {
+      "id": "AM03_vedi_shaghap",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_vedi",
+      "level": 2,
+      "name": {
+        "local": "Vedi",
+        "en": "Vedi",
+        "slug": "vedi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_vedi",
+        "level": 2,
+        "name": {
+          "local": "Vedi",
+          "en": "Vedi",
+          "slug": "vedi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.867",
+      "lon": "44.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_vedi_sisavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Sisavan",
+      "en": "Sisavan",
+      "slug": "sisavan"
+    },
+    "code": {
+      "id": "AM03_vedi_sisavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_vedi",
+      "level": 2,
+      "name": {
+        "local": "Vedi",
+        "en": "Vedi",
+        "slug": "vedi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_vedi",
+        "level": 2,
+        "name": {
+          "local": "Vedi",
+          "en": "Vedi",
+          "slug": "vedi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.9",
+      "lon": "44.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_vedi_taperakan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Taperakan",
+      "en": "Taperakan",
+      "slug": "taperakan"
+    },
+    "code": {
+      "id": "AM03_vedi_taperakan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_vedi",
+      "level": 2,
+      "name": {
+        "local": "Vedi",
+        "en": "Vedi",
+        "slug": "vedi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_vedi",
+        "level": 2,
+        "name": {
+          "local": "Vedi",
+          "en": "Vedi",
+          "slug": "vedi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.919",
+      "lon": "44.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_vedi_urtsadzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Urtsadzor",
+      "en": "Urtsadzor",
+      "slug": "urtsadzor"
+    },
+    "code": {
+      "id": "AM03_vedi_urtsadzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_vedi",
+      "level": 2,
+      "name": {
+        "local": "Vedi",
+        "en": "Vedi",
+        "slug": "vedi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_vedi",
+        "level": 2,
+        "name": {
+          "local": "Vedi",
+          "en": "Vedi",
+          "slug": "vedi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.913",
+      "lon": "44.818"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_vedi_vanashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vanashen",
+      "en": "Vanashen",
+      "slug": "vanashen"
+    },
+    "code": {
+      "id": "AM03_vedi_vanashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_vedi",
+      "level": 2,
+      "name": {
+        "local": "Vedi",
+        "en": "Vedi",
+        "slug": "vedi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_vedi",
+        "level": 2,
+        "name": {
+          "local": "Vedi",
+          "en": "Vedi",
+          "slug": "vedi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.9",
+      "lon": "44.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_vedi_vosketap",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vosketap",
+      "en": "Vosketap",
+      "slug": "vosketap"
+    },
+    "code": {
+      "id": "AM03_vedi_vosketap",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_vedi",
+      "level": 2,
+      "name": {
+        "local": "Vedi",
+        "en": "Vedi",
+        "slug": "vedi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_vedi",
+        "level": 2,
+        "name": {
+          "local": "Vedi",
+          "en": "Vedi",
+          "slug": "vedi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.873",
+      "lon": "44.654"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_vedi_yeghegnavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Yeghegnavan",
+      "en": "Yeghegnavan",
+      "slug": "yeghegnavan"
+    },
+    "code": {
+      "id": "AM03_vedi_yeghegnavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_vedi",
+      "level": 2,
+      "name": {
+        "local": "Vedi",
+        "en": "Vedi",
+        "slug": "vedi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_vedi",
+        "level": 2,
+        "name": {
+          "local": "Vedi",
+          "en": "Vedi",
+          "slug": "vedi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.828",
+      "lon": "44.637"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

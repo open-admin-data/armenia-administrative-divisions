@@ -1,0 +1,7 @@
+id,name.local,name.en,name.slug,code.id,children_count.settlement,geo.lat,geo.lon
+AM04_araks,Araks,Araks,araks,AM04_araks,13,40.055,44.303
+AM04_armavir,Armavir,Armavir,armavir,AM04_armavir,10,40.09,44.048
+AM04_baghramyan,Baghramyan,Baghramyan,baghramyan,AM04_baghramyan,14,40.191,43.849
+AM04_ferik,Ferik,Ferik,ferik,AM04_ferik,1,40.186,44.209
+AM04_khoy,Khoy,Khoy,khoy,AM04_khoy,17,40.124,45.381
+AM04_metsamor,Metsamor,Metsamor,metsamor,AM04_metsamor,30,40.071,44.289

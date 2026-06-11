@@ -1,0 +1,1568 @@
+[
+  {
+    "id": "AM02_talin_agarakavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Agarakavan",
+      "en": "Agarakavan",
+      "slug": "agarakavan"
+    },
+    "code": {
+      "id": "AM02_talin_agarakavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.333",
+      "lon": "44.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_akunk",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Akunk",
+      "en": "Akunk",
+      "slug": "akunk"
+    },
+    "code": {
+      "id": "AM02_talin_akunk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.427",
+      "lon": "43.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_ashnak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Ashnak",
+      "en": "Ashnak",
+      "slug": "ashnak"
+    },
+    "code": {
+      "id": "AM02_talin_ashnak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.328",
+      "lon": "43.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_dashtadem",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Dashtadem",
+      "en": "Dashtadem",
+      "slug": "dashtadem"
+    },
+    "code": {
+      "id": "AM02_talin_dashtadem",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.137",
+      "lon": "44.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_davtashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Davtashen",
+      "en": "Davtashen",
+      "slug": "davtashen"
+    },
+    "code": {
+      "id": "AM02_talin_davtashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.367",
+      "lon": "43.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_dian",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Dian",
+      "en": "Dian",
+      "slug": "dian"
+    },
+    "code": {
+      "id": "AM02_talin_dian",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.353",
+      "lon": "44.076"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_dzoragyugh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Dzoragyugh",
+      "en": "Dzoragyugh",
+      "slug": "dzoragyugh"
+    },
+    "code": {
+      "id": "AM02_talin_dzoragyugh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.467",
+      "lon": "43.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_garnahovit",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Garnahovit",
+      "en": "Garnahovit",
+      "slug": "garnahovit"
+    },
+    "code": {
+      "id": "AM02_talin_garnahovit",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.472",
+      "lon": "44.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_hatsashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hatsashen",
+      "en": "Hatsashen",
+      "slug": "hatsashen"
+    },
+    "code": {
+      "id": "AM02_talin_hatsashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.433",
+      "lon": "43.767"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_irind",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Irind",
+      "en": "Irind",
+      "slug": "irind"
+    },
+    "code": {
+      "id": "AM02_talin_irind",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.383",
+      "lon": "43.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_kakavadzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kakavadzor",
+      "en": "Kakavadzor",
+      "slug": "kakavadzor"
+    },
+    "code": {
+      "id": "AM02_talin_kakavadzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.344",
+      "lon": "44.012"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_karmrashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Karmrashen",
+      "en": "Karmrashen",
+      "slug": "karmrashen"
+    },
+    "code": {
+      "id": "AM02_talin_karmrashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.816",
+      "lon": "45.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_katnaghbyur",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Katnaghbyur",
+      "en": "Katnaghbyur",
+      "slug": "katnaghbyur"
+    },
+    "code": {
+      "id": "AM02_talin_katnaghbyur",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.256",
+      "lon": "44.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_mastara",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Mastara",
+      "en": "Mastara",
+      "slug": "mastara"
+    },
+    "code": {
+      "id": "AM02_talin_mastara",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.448",
+      "lon": "43.882"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_nerkin-bazmaberd",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nerkin Bazmaberd",
+      "en": "Nerkin Bazmaberd",
+      "slug": "nerkin-bazmaberd"
+    },
+    "code": {
+      "id": "AM02_talin_nerkin-bazmaberd",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.472",
+      "lon": "44.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_nerkin-sasnashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nerkin Sasnashen",
+      "en": "Nerkin Sasnashen",
+      "slug": "nerkin-sasnashen"
+    },
+    "code": {
+      "id": "AM02_talin_nerkin-sasnashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.472",
+      "lon": "44.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_nor-artik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nor Artik",
+      "en": "Nor Artik",
+      "slug": "nor-artik"
+    },
+    "code": {
+      "id": "AM02_talin_nor-artik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.472",
+      "lon": "44.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_partizak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Partizak",
+      "en": "Partizak",
+      "slug": "partizak"
+    },
+    "code": {
+      "id": "AM02_talin_partizak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.283",
+      "lon": "44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_shgharshik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shgharshik",
+      "en": "Shgharshik",
+      "slug": "shgharshik"
+    },
+    "code": {
+      "id": "AM02_talin_shgharshik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.226",
+      "lon": "46.336"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_suser",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Suser",
+      "en": "Suser",
+      "slug": "suser"
+    },
+    "code": {
+      "id": "AM02_talin_suser",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.467",
+      "lon": "43.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_tatul",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tatul",
+      "en": "Tatul",
+      "slug": "tatul"
+    },
+    "code": {
+      "id": "AM02_talin_tatul",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.389",
+      "lon": "43.814"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_tsaghkasar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tsaghkasar",
+      "en": "Tsaghkasar",
+      "slug": "tsaghkasar"
+    },
+    "code": {
+      "id": "AM02_talin_tsaghkasar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.466",
+      "lon": "43.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_tsamakasar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tsamakasar",
+      "en": "Tsamakasar",
+      "slug": "tsamakasar"
+    },
+    "code": {
+      "id": "AM02_talin_tsamakasar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.466",
+      "lon": "43.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_verin-bazmaberd",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Verin Bazmaberd",
+      "en": "Verin Bazmaberd",
+      "slug": "verin-bazmaberd"
+    },
+    "code": {
+      "id": "AM02_talin_verin-bazmaberd",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.367",
+      "lon": "44.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_verin-sasnashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Verin Sasnashen",
+      "en": "Verin Sasnashen",
+      "slug": "verin-sasnashen"
+    },
+    "code": {
+      "id": "AM02_talin_verin-sasnashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.368",
+      "lon": "43.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_vosketas",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vosketas",
+      "en": "Vosketas",
+      "slug": "vosketas"
+    },
+    "code": {
+      "id": "AM02_talin_vosketas",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.45",
+      "lon": "43.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_yeghnik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Yeghnik",
+      "en": "Yeghnik",
+      "slug": "yeghnik"
+    },
+    "code": {
+      "id": "AM02_talin_yeghnik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.4",
+      "lon": "43.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_zarinja",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Zarinja",
+      "en": "Zarinja",
+      "slug": "zarinja"
+    },
+    "code": {
+      "id": "AM02_talin_zarinja",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.467",
+      "lon": "43.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_talin_zovasar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Zovasar",
+      "en": "Zovasar",
+      "slug": "zovasar"
+    },
+    "code": {
+      "id": "AM02_talin_zovasar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_talin",
+      "level": 2,
+      "name": {
+        "local": "Talin",
+        "en": "Talin",
+        "slug": "talin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_talin",
+        "level": 2,
+        "name": {
+          "local": "Talin",
+          "en": "Talin",
+          "slug": "talin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.472",
+      "lon": "44.305"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

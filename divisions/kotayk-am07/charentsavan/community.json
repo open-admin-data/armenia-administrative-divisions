@@ -1,0 +1,47 @@
+{
+  "id": "AM07_charentsavan",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Charentsavan",
+    "en": "Charentsavan",
+    "slug": "charentsavan"
+  },
+  "code": {
+    "id": "AM07_charentsavan",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM07",
+    "level": 1,
+    "name": {
+      "local": "Կոտայք",
+      "en": "Kotayk",
+      "slug": "kotayk-am07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM07",
+      "level": 1,
+      "name": {
+        "local": "Կոտայք",
+        "en": "Kotayk",
+        "slug": "kotayk-am07"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.41",
+    "lon": "44.643"
+  },
+  "metadata": {},
+  "source": {}
+}

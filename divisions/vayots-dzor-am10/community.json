@@ -1,0 +1,190 @@
+[
+  {
+    "id": "AM10_areni",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Areni",
+      "en": "Areni",
+      "slug": "areni"
+    },
+    "code": {
+      "id": "AM10_areni",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10",
+      "level": 1,
+      "name": {
+        "local": "Վայոց Ձոր",
+        "en": "Vayots Dzor",
+        "slug": "vayots-dzor-am10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.721",
+      "lon": "45.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_jermuk",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Jermuk",
+      "en": "Jermuk",
+      "slug": "jermuk"
+    },
+    "code": {
+      "id": "AM10_jermuk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10",
+      "level": 1,
+      "name": {
+        "local": "Վայոց Ձոր",
+        "en": "Vayots Dzor",
+        "slug": "vayots-dzor-am10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.842",
+      "lon": "45.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_yeghegis",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Yeghegis",
+      "en": "Yeghegis",
+      "slug": "yeghegis"
+    },
+    "code": {
+      "id": "AM10_yeghegis",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10",
+      "level": 1,
+      "name": {
+        "local": "Վայոց Ձոր",
+        "en": "Vayots Dzor",
+        "slug": "vayots-dzor-am10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.872",
+      "lon": "45.36"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM10_yeghegnadzor",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Yeghegnadzor",
+      "en": "Yeghegnadzor",
+      "slug": "yeghegnadzor"
+    },
+    "code": {
+      "id": "AM10_yeghegnadzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM10",
+      "level": 1,
+      "name": {
+        "local": "Վայոց Ձոր",
+        "en": "Vayots Dzor",
+        "slug": "vayots-dzor-am10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM10",
+        "level": 1,
+        "name": {
+          "local": "Վայոց Ձոր",
+          "en": "Vayots Dzor",
+          "slug": "vayots-dzor-am10"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.761",
+      "lon": "45.333"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

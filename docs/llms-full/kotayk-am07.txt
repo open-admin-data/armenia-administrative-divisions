@@ -1,0 +1,266 @@
+# Kotayk — Armenia Administrative Divisions
+
+> 9 communitys, 53 settlements
+> Code: AM07
+> Coordinates: 40.406, 44.699
+> Last updated: 2026-06-11. License: CC-BY-4.0.
+
+## Communitys
+
+### Abovyan
+
+Code: AM07_abovyan, Coordinates: 40.049, 44.547
+Settlements: 10
+
+#### Aramus
+
+Code: AM07_abovyan_aramus, Coordinates: 40.251, 44.663
+
+#### Arinj
+
+Code: AM07_abovyan_arinj, Coordinates: 40.406, 44.699
+
+#### Balahovit
+
+Code: AM07_abovyan_balahovit, Coordinates: 40.254, 44.604
+
+#### Geghashen
+
+Code: AM07_abovyan_geghashen, Coordinates: 40.234, 44.727
+
+#### Getargel
+
+Code: AM07_abovyan_getargel, Coordinates: 40.242, 44.596
+
+#### Kamaris
+
+Code: AM07_abovyan_kamaris, Coordinates: 40.236, 44.694
+
+#### Katnaghbyur
+
+Code: AM07_abovyan_katnaghbyur, Coordinates: 40.256, 44.677
+
+#### Mayakovski
+
+Code: AM07_abovyan_mayakovski, Coordinates: 40.252, 44.638
+
+#### Ptghni
+
+Code: AM07_abovyan_ptghni, Coordinates: 40.257, 44.585
+
+#### Verin Ptghni
+
+Code: AM07_abovyan_verin-ptghni, Coordinates: 40.27, 44.601
+
+### Arzni
+
+Code: AM07_arzni, Coordinates: 40.296, 44.596
+Settlements: 1
+
+#### Arzni
+
+Code: AM07_arzni_arzni, Coordinates: 40.297, 44.599
+
+### Byureghavan
+
+Code: AM07_byureghavan, Coordinates: 40.315, 44.594
+Settlements: 3
+
+#### Byureghavan
+
+Code: AM07_byureghavan_byureghavan, Coordinates: 40.314, 44.593
+
+#### Jraber
+
+Code: AM07_byureghavan_jraber, Coordinates: 40.352, 44.645
+
+#### Nurnus
+
+Code: AM07_byureghavan_nurnus, Coordinates: 40.406, 44.699
+
+### Charentsavan
+
+Code: AM07_charentsavan, Coordinates: 40.41, 44.643
+Settlements: 5
+
+#### Alapars
+
+Code: AM07_charentsavan_alapars, Coordinates: 40.421, 44.635
+
+#### Arzakan
+
+Code: AM07_charentsavan_arzakan, Coordinates: 40.449, 44.606
+
+#### Bjni
+
+Code: AM07_charentsavan_bjni, Coordinates: 40.459, 44.649
+
+#### Fantan
+
+Code: AM07_charentsavan_fantan, Coordinates: 40.394, 44.685
+
+#### Karenis
+
+Code: AM07_charentsavan_karenis, Coordinates: 40.392, 44.607
+
+### Garni
+
+Code: AM07_garni, Coordinates: 40.119, 44.734
+Settlements: 6
+
+#### Garni
+
+Code: AM07_garni_garni, Coordinates: 40.406, 44.699
+
+#### Geghadir
+
+Code: AM07_garni_geghadir, Coordinates: 40.659, 44.107
+
+#### Geghard
+
+Code: AM07_garni_geghard, Coordinates: 40.159, 44.797
+
+#### Goght
+
+Code: AM07_garni_goght, Coordinates: 40.139, 44.779
+
+#### Hatsavan
+
+Code: AM07_garni_hatsavan, Coordinates: 39.463, 45.973
+
+#### Voghjaberd
+
+Code: AM07_garni_voghjaberd, Coordinates: 40.166, 44.648
+
+### Hrazdan
+
+Code: AM07_hrazdan, Coordinates: 40.5, 44.767
+Settlements: 4
+
+#### Jrarat
+
+Code: AM07_hrazdan_jrarat, Coordinates: 40.406, 44.699
+
+#### Kaghsi
+
+Code: AM07_hrazdan_kaghsi, Coordinates: 40.481, 44.741
+
+#### Lernanist
+
+Code: AM07_hrazdan_lernanist, Coordinates: 40.406, 44.699
+
+#### Solak
+
+Code: AM07_hrazdan_solak, Coordinates: 40.464, 44.709
+
+### Nairi
+
+Code: AM07_nairi, Coordinates: 40.154, 44.477
+Settlements: 7
+
+#### Aragyugh
+
+Code: AM07_nairi_aragyugh, Coordinates: 40.403, 44.544
+
+#### Buzhakan
+
+Code: AM07_nairi_buzhakan, Coordinates: 40.455, 44.521
+
+#### Kasakh
+
+Code: AM07_nairi_kasakh, Coordinates: 40.234, 44.453
+
+#### Proshyan
+
+Code: AM07_nairi_proshyan, Coordinates: 40.248, 44.415
+
+#### Saralanj
+
+Code: AM07_nairi_saralanj, Coordinates: 40.603, 44.393
+
+#### Zoravan
+
+Code: AM07_nairi_zoravan, Coordinates: 40.357, 44.523
+
+#### Zovuni
+
+Code: AM07_nairi_zovuni, Coordinates: 40.236, 44.504
+
+### Nor Hachn
+
+Code: AM07_nor-hachn, Coordinates: 40.302, 44.583
+Settlements: 9
+
+#### Argel
+
+Code: AM07_nor-hachn_argel, Coordinates: 40.379, 44.599
+
+#### Getamej
+
+Code: AM07_nor-hachn_getamej, Coordinates: 40.275, 44.585
+
+#### Kanakeravan
+
+Code: AM07_nor-hachn_kanakeravan, Coordinates: 40.406, 44.699
+
+#### Karashamb
+
+Code: AM07_nor-hachn_karashamb, Coordinates: 40.405, 44.576
+
+#### Mrgashen
+
+Code: AM07_nor-hachn_mrgashen, Coordinates: 40.285, 44.542
+
+#### Nor Artamet
+
+Code: AM07_nor-hachn_nor-artamet, Coordinates: 40.299, 44.554
+
+#### Nor Geghi
+
+Code: AM07_nor-hachn_nor-geghi, Coordinates: 40.321, 44.58
+
+#### Nor Hachn
+
+Code: AM07_nor-hachn_nor-hachn, Coordinates: 40.302, 44.584
+
+#### Teghenik
+
+Code: AM07_nor-hachn_teghenik, Coordinates: 40.424, 44.576
+
+### Tsaghkadzor
+
+Code: AM07_tsaghkadzor, Coordinates: 40.531, 44.725
+Settlements: 8
+
+#### Aghavnadzor
+
+Code: AM07_tsaghkadzor_aghavnadzor, Coordinates: 40.584, 44.691
+
+#### Artavaz
+
+Code: AM07_tsaghkadzor_artavaz, Coordinates: 40.619, 44.575
+
+#### Gorgoch
+
+Code: AM07_tsaghkadzor_gorgoch, Coordinates: 40.406, 44.699
+
+#### Hankavan
+
+Code: AM07_tsaghkadzor_hankavan, Coordinates: 40.644, 44.481
+
+#### Marmarik
+
+Code: AM07_tsaghkadzor_marmarik, Coordinates: 40.583, 44.668
+
+#### Meghradzor
+
+Code: AM07_tsaghkadzor_meghradzor, Coordinates: 40.615, 44.65
+
+#### Pyunik
+
+Code: AM07_tsaghkadzor_pyunik, Coordinates: 40.604, 44.614
+
+#### Tsaghkadzor
+
+Code: AM07_tsaghkadzor_tsaghkadzor, Coordinates: 40.533, 44.72
+

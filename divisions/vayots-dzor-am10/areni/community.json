@@ -1,0 +1,47 @@
+{
+  "id": "AM10_areni",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Areni",
+    "en": "Areni",
+    "slug": "areni"
+  },
+  "code": {
+    "id": "AM10_areni",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM10",
+    "level": 1,
+    "name": {
+      "local": "Վայոց Ձոր",
+      "en": "Vayots Dzor",
+      "slug": "vayots-dzor-am10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM10",
+      "level": 1,
+      "name": {
+        "local": "Վայոց Ձոր",
+        "en": "Vayots Dzor",
+        "slug": "vayots-dzor-am10"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "39.721",
+    "lon": "45.184"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,542 @@
+[
+  {
+    "id": "AM04_armavir_araks",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Araks",
+      "en": "Araks",
+      "slug": "araks"
+    },
+    "code": {
+      "id": "AM04_armavir_araks",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_armavir",
+      "level": 2,
+      "name": {
+        "local": "Armavir",
+        "en": "Armavir",
+        "slug": "armavir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_armavir",
+        "level": 2,
+        "name": {
+          "local": "Armavir",
+          "en": "Armavir",
+          "slug": "armavir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.055",
+      "lon": "44.303"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_armavir_aygevan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aygevan",
+      "en": "Aygevan",
+      "slug": "aygevan"
+    },
+    "code": {
+      "id": "AM04_armavir_aygevan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_armavir",
+      "level": 2,
+      "name": {
+        "local": "Armavir",
+        "en": "Armavir",
+        "slug": "armavir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_armavir",
+        "level": 2,
+        "name": {
+          "local": "Armavir",
+          "en": "Armavir",
+          "slug": "armavir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.167",
+      "lon": "43.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_armavir_hatsik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hatsik",
+      "en": "Hatsik",
+      "slug": "hatsik"
+    },
+    "code": {
+      "id": "AM04_armavir_hatsik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_armavir",
+      "level": 2,
+      "name": {
+        "local": "Armavir",
+        "en": "Armavir",
+        "slug": "armavir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_armavir",
+        "level": 2,
+        "name": {
+          "local": "Armavir",
+          "en": "Armavir",
+          "slug": "armavir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.847",
+      "lon": "43.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_armavir_khanjyan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Khanjyan",
+      "en": "Khanjyan",
+      "slug": "khanjyan"
+    },
+    "code": {
+      "id": "AM04_armavir_khanjyan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_armavir",
+      "level": 2,
+      "name": {
+        "local": "Armavir",
+        "en": "Armavir",
+        "slug": "armavir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_armavir",
+        "level": 2,
+        "name": {
+          "local": "Armavir",
+          "en": "Armavir",
+          "slug": "armavir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.167",
+      "lon": "44.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_armavir_lenughi",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lenughi",
+      "en": "Lenughi",
+      "slug": "lenughi"
+    },
+    "code": {
+      "id": "AM04_armavir_lenughi",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_armavir",
+      "level": 2,
+      "name": {
+        "local": "Armavir",
+        "en": "Armavir",
+        "slug": "armavir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_armavir",
+        "level": 2,
+        "name": {
+          "local": "Armavir",
+          "en": "Armavir",
+          "slug": "armavir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.124",
+      "lon": "43.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_armavir_lukashin",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lukashin",
+      "en": "Lukashin",
+      "slug": "lukashin"
+    },
+    "code": {
+      "id": "AM04_armavir_lukashin",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_armavir",
+      "level": 2,
+      "name": {
+        "local": "Armavir",
+        "en": "Armavir",
+        "slug": "armavir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_armavir",
+        "level": 2,
+        "name": {
+          "local": "Armavir",
+          "en": "Armavir",
+          "slug": "armavir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.176",
+      "lon": "44.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_armavir_mayisyan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Mayisyan",
+      "en": "Mayisyan",
+      "slug": "mayisyan"
+    },
+    "code": {
+      "id": "AM04_armavir_mayisyan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_armavir",
+      "level": 2,
+      "name": {
+        "local": "Armavir",
+        "en": "Armavir",
+        "slug": "armavir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_armavir",
+        "level": 2,
+        "name": {
+          "local": "Armavir",
+          "en": "Armavir",
+          "slug": "armavir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.162",
+      "lon": "44.088"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_armavir_myasnikyan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Myasnikyan",
+      "en": "Myasnikyan",
+      "slug": "myasnikyan"
+    },
+    "code": {
+      "id": "AM04_armavir_myasnikyan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_armavir",
+      "level": 2,
+      "name": {
+        "local": "Armavir",
+        "en": "Armavir",
+        "slug": "armavir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_armavir",
+        "level": 2,
+        "name": {
+          "local": "Armavir",
+          "en": "Armavir",
+          "slug": "armavir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.178",
+      "lon": "43.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_armavir_noravan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Noravan",
+      "en": "Noravan",
+      "slug": "noravan"
+    },
+    "code": {
+      "id": "AM04_armavir_noravan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_armavir",
+      "level": 2,
+      "name": {
+        "local": "Armavir",
+        "en": "Armavir",
+        "slug": "armavir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_armavir",
+        "level": 2,
+        "name": {
+          "local": "Armavir",
+          "en": "Armavir",
+          "slug": "armavir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.167",
+      "lon": "44.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_armavir_sardarapat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Sardarapat",
+      "en": "Sardarapat",
+      "slug": "sardarapat"
+    },
+    "code": {
+      "id": "AM04_armavir_sardarapat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_armavir",
+      "level": 2,
+      "name": {
+        "local": "Armavir",
+        "en": "Armavir",
+        "slug": "armavir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_armavir",
+        "level": 2,
+        "name": {
+          "local": "Armavir",
+          "en": "Armavir",
+          "slug": "armavir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.136",
+      "lon": "44.014"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

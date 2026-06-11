@@ -1,0 +1,34 @@
+{
+  "id": "AM02",
+  "level": 1,
+  "level_name": {
+    "local": "Մարզ",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Արագածոտն",
+    "en": "Aragatsotn",
+    "slug": "aragatsotn-am02"
+  },
+  "code": {
+    "id": "AM02",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "community": 7,
+    "settlement": 80
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.472",
+    "lon": "44.305"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/am/regions/aragatsotn-am02/",
+    "api": "https://openadmindata.org/api/am/"
+  }
+}

@@ -1,0 +1,329 @@
+# Gegharkunik — Armenia Administrative Divisions
+
+> 4 communitys, 75 settlements
+> Code: AM05
+> Coordinates: 40.307, 45.406
+> Last updated: 2026-06-11. License: CC-BY-4.0.
+
+## Communitys
+
+### Gavar
+
+Code: AM05_gavar, Coordinates: 40.354, 45.124
+Settlements: 11
+
+#### Berdkunk
+
+Code: AM05_gavar_berdkunk, Coordinates: 40.444, 45.101
+
+#### Gandzak
+
+Code: AM05_gavar_gandzak, Coordinates: 40.324, 45.115
+
+#### Gegharkunik
+
+Code: AM05_gavar_gegharkunik, Coordinates: 40.251, 45.148
+
+#### Hayravank
+
+Code: AM05_gavar_hayravank, Coordinates: 40.434, 45.097
+
+#### Karmirgyugh
+
+Code: AM05_gavar_karmirgyugh, Coordinates: 40.307, 45.406
+
+#### Lanjaghbyur
+
+Code: AM05_gavar_lanjaghbyur, Coordinates: 40.273, 45.144
+
+#### Lchap
+
+Code: AM05_gavar_lchap, Coordinates: 40.461, 45.065
+
+#### Noratus
+
+Code: AM05_gavar_noratus, Coordinates: 40.38, 45.18
+
+#### Sarukhan
+
+Code: AM05_gavar_sarukhan, Coordinates: 40.289, 45.134
+
+#### Tsaghkashen
+
+Code: AM05_gavar_tsaghkashen, Coordinates: 40.305, 45.055
+
+#### Tsovazard
+
+Code: AM05_gavar_tsovazard, Coordinates: 40.477, 45.038
+
+### Martuni
+
+Code: AM05_martuni, Coordinates: 40.667, 45.254
+Settlements: 18
+
+#### Artsvanist
+
+Code: AM05_martuni_artsvanist, Coordinates: 40.155, 45.508
+
+#### Astghadzor
+
+Code: AM05_martuni_astghadzor, Coordinates: 40.124, 45.357
+
+#### Dzoragyugh
+
+Code: AM05_martuni_dzoragyugh, Coordinates: 40.467, 43.9
+
+#### Geghhovit
+
+Code: AM05_martuni_geghhovit, Coordinates: 40.307, 45.406
+
+#### Lernakert
+
+Code: AM05_martuni_lernakert, Coordinates: 40.307, 45.406
+
+#### Lichk
+
+Code: AM05_martuni_lichk, Coordinates: 39.056, 46.174
+
+#### Madina
+
+Code: AM05_martuni_madina, Coordinates: 40.08, 45.251
+
+#### Nerkin Getashen
+
+Code: AM05_martuni_nerkin-getashen, Coordinates: 40.307, 45.406
+
+#### Nshkhark
+
+Code: AM05_martuni_nshkhark, Coordinates: 40.307, 45.406
+
+#### Tsakkar
+
+Code: AM05_martuni_tsakkar, Coordinates: 40.168, 45.217
+
+#### Tsovasar
+
+Code: AM05_martuni_tsovasar, Coordinates: 40.14, 45.19
+
+#### Tsovinar
+
+Code: AM05_martuni_tsovinar, Coordinates: 40.16, 45.466
+
+#### Vaghashen
+
+Code: AM05_martuni_vaghashen, Coordinates: 40.135, 45.329
+
+#### Vardadzor
+
+Code: AM05_martuni_vardadzor, Coordinates: 40.189, 45.194
+
+#### Vardenik
+
+Code: AM05_martuni_vardenik, Coordinates: 40.133, 45.437
+
+#### Verin Getashen
+
+Code: AM05_martuni_verin-getashen, Coordinates: 40.133, 45.249
+
+#### Yeranos
+
+Code: AM05_martuni_yeranos, Coordinates: 40.204, 45.188
+
+#### Zolakar
+
+Code: AM05_martuni_zolakar, Coordinates: 40.125, 45.375
+
+### Sevan
+
+Code: AM05_sevan, Coordinates: 40.555, 44.954
+Settlements: 11
+
+#### Chkalovka
+
+Code: AM05_sevan_chkalovka, Coordinates: 40.508, 44.979
+
+#### Ddmashen
+
+Code: AM05_sevan_ddmashen, Coordinates: 40.571, 44.818
+
+#### Gagarin
+
+Code: AM05_sevan_gagarin, Coordinates: 40.537, 44.858
+
+#### Geghamavan
+
+Code: AM05_sevan_geghamavan, Coordinates: 40.562, 44.888
+
+#### Lchashen
+
+Code: AM05_sevan_lchashen, Coordinates: 40.52, 44.931
+
+#### Norashen
+
+Code: AM05_sevan_norashen, Coordinates: 40.504, 45.023
+
+#### Semyonovka
+
+Code: AM05_sevan_semyonovka, Coordinates: 40.653, 44.91
+
+#### Tsaghkunk
+
+Code: AM05_sevan_tsaghkunk, Coordinates: 40.583, 44.869
+
+#### Tsovagyugh
+
+Code: AM05_sevan_tsovagyugh, Coordinates: 40.633, 44.952
+
+#### Varser
+
+Code: AM05_sevan_varser, Coordinates: 40.554, 44.908
+
+#### Zovaber
+
+Code: AM05_sevan_zovaber, Coordinates: 40.567, 44.789
+
+### Vardenis
+
+Code: AM05_vardenis, Coordinates: 40.572, 44.403
+Settlements: 35
+
+#### Akhpradzor
+
+Code: AM05_vardenis_akhpradzor, Coordinates: 40.096, 45.64
+
+#### Akunk
+
+Code: AM05_vardenis_akunk, Coordinates: 40.427, 43.907
+
+#### Areguni
+
+Code: AM05_vardenis_areguni, Coordinates: 40.338, 45.609
+
+#### Arpunk
+
+Code: AM05_vardenis_arpunk, Coordinates: 40.289, 45.737
+
+#### Avazan
+
+Code: AM05_vardenis_avazan, Coordinates: 40.302, 45.704
+
+#### Ayrk
+
+Code: AM05_vardenis_ayrk, Coordinates: 40.124, 45.791
+
+#### Azat
+
+Code: AM05_vardenis_azat, Coordinates: 40.178, 45.872
+
+#### Daranak
+
+Code: AM05_vardenis_daranak, Coordinates: 40.367, 45.571
+
+#### Geghakar
+
+Code: AM05_vardenis_geghakar, Coordinates: 40.117, 45.683
+
+#### Geghamabak
+
+Code: AM05_vardenis_geghamabak, Coordinates: 40.164, 45.805
+
+#### Geghamasar
+
+Code: AM05_vardenis_geghamasar, Coordinates: 40.311, 45.679
+
+#### Jaghatsadzor
+
+Code: AM05_vardenis_jaghatsadzor, Coordinates: 40.147, 45.816
+
+#### Kakhakn
+
+Code: AM05_vardenis_kakhakn, Coordinates: 40.283, 45.783
+
+#### Karchaghbyur
+
+Code: AM05_vardenis_karchaghbyur, Coordinates: 40.164, 45.572
+
+#### Khachaghbyur
+
+Code: AM05_vardenis_khachaghbyur, Coordinates: 40.172, 45.689
+
+#### Kut
+
+Code: AM05_vardenis_kut, Coordinates: 40.181, 45.902
+
+#### Kutakan
+
+Code: AM05_vardenis_kutakan, Coordinates: 40.268, 45.839
+
+#### Lchavan
+
+Code: AM05_vardenis_lchavan, Coordinates: 40.152, 45.614
+
+#### Lusakunk
+
+Code: AM05_vardenis_lusakunk, Coordinates: 40.167, 45.683
+
+#### Makenis
+
+Code: AM05_vardenis_makenis, Coordinates: 40.124, 45.611
+
+#### Mets Masrik
+
+Code: AM05_vardenis_mets-masrik, Coordinates: 40.219, 45.769
+
+#### Nerkin Shorzha
+
+Code: AM05_vardenis_nerkin-shorzha, Coordinates: 40.307, 45.406
+
+#### Norabak
+
+Code: AM05_vardenis_norabak, Coordinates: 40.15, 45.867
+
+#### Norakert
+
+Code: AM05_vardenis_norakert, Coordinates: 40.267, 45.683
+
+#### Pambak
+
+Code: AM05_vardenis_pambak, Coordinates: 40.836, 44.556
+
+#### Pokr Masrik
+
+Code: AM05_vardenis_pokr-masrik, Coordinates: 40.307, 45.406
+
+#### Shatjrek
+
+Code: AM05_vardenis_shatjrek, Coordinates: 40.164, 45.803
+
+#### Shatvan
+
+Code: AM05_vardenis_shatvan, Coordinates: 40.183, 45.826
+
+#### Sotk
+
+Code: AM05_vardenis_sotk, Coordinates: 40.203, 45.865
+
+#### Torfavan
+
+Code: AM05_vardenis_torfavan, Coordinates: 40.183, 45.633
+
+#### Tretuk
+
+Code: AM05_vardenis_tretuk, Coordinates: 40.233, 45.85
+
+#### Tsovak
+
+Code: AM05_vardenis_tsovak, Coordinates: 40.183, 45.634
+
+#### Vanevan
+
+Code: AM05_vardenis_vanevan, Coordinates: 40.191, 45.675
+
+#### Verin Shorzha
+
+Code: AM05_vardenis_verin-shorzha, Coordinates: 40.087, 45.833
+
+#### Zariver
+
+Code: AM05_vardenis_zariver, Coordinates: 40.307, 45.406
+

@@ -1,0 +1,47 @@
+{
+  "id": "AM07_garni",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Garni",
+    "en": "Garni",
+    "slug": "garni"
+  },
+  "code": {
+    "id": "AM07_garni",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM07",
+    "level": 1,
+    "name": {
+      "local": "Կոտայք",
+      "en": "Kotayk",
+      "slug": "kotayk-am07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM07",
+      "level": 1,
+      "name": {
+        "local": "Կոտայք",
+        "en": "Kotayk",
+        "slug": "kotayk-am07"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.119",
+    "lon": "44.734"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,34 @@
+{
+  "id": "AM04",
+  "level": 1,
+  "level_name": {
+    "local": "Մարզ",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Արմավիր",
+    "en": "Armavir",
+    "slug": "armavir-am04"
+  },
+  "code": {
+    "id": "AM04",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "community": 6,
+    "settlement": 85
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.154",
+    "lon": "44.04"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/am/regions/armavir-am04/",
+    "api": "https://openadmindata.org/api/am/"
+  }
+}

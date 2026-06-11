@@ -1,0 +1,920 @@
+[
+  {
+    "id": "AM04_khoy_aghavnatun",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aghavnatun",
+      "en": "Aghavnatun",
+      "slug": "aghavnatun"
+    },
+    "code": {
+      "id": "AM04_khoy_aghavnatun",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_khoy",
+      "level": 2,
+      "name": {
+        "local": "Khoy",
+        "en": "Khoy",
+        "slug": "khoy"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_khoy",
+        "level": 2,
+        "name": {
+          "local": "Khoy",
+          "en": "Khoy",
+          "slug": "khoy"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.233",
+      "lon": "44.251"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_khoy_amberd",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Amberd",
+      "en": "Amberd",
+      "slug": "amberd"
+    },
+    "code": {
+      "id": "AM04_khoy_amberd",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_khoy",
+      "level": 2,
+      "name": {
+        "local": "Khoy",
+        "en": "Khoy",
+        "slug": "khoy"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_khoy",
+        "level": 2,
+        "name": {
+          "local": "Khoy",
+          "en": "Khoy",
+          "slug": "khoy"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.242",
+      "lon": "44.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_khoy_aragats",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aragats",
+      "en": "Aragats",
+      "slug": "aragats"
+    },
+    "code": {
+      "id": "AM04_khoy_aragats",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_khoy",
+      "level": 2,
+      "name": {
+        "local": "Khoy",
+        "en": "Khoy",
+        "slug": "khoy"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_khoy",
+        "level": 2,
+        "name": {
+          "local": "Khoy",
+          "en": "Khoy",
+          "slug": "khoy"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.218",
+      "lon": "44.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_khoy_arshaluys",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Arshaluys",
+      "en": "Arshaluys",
+      "slug": "arshaluys"
+    },
+    "code": {
+      "id": "AM04_khoy_arshaluys",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_khoy",
+      "level": 2,
+      "name": {
+        "local": "Khoy",
+        "en": "Khoy",
+        "slug": "khoy"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_khoy",
+        "level": 2,
+        "name": {
+          "local": "Khoy",
+          "en": "Khoy",
+          "slug": "khoy"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.169",
+      "lon": "44.214"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_khoy_aygeshat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aygeshat",
+      "en": "Aygeshat",
+      "slug": "aygeshat"
+    },
+    "code": {
+      "id": "AM04_khoy_aygeshat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_khoy",
+      "level": 2,
+      "name": {
+        "local": "Khoy",
+        "en": "Khoy",
+        "slug": "khoy"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_khoy",
+        "level": 2,
+        "name": {
+          "local": "Khoy",
+          "en": "Khoy",
+          "slug": "khoy"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.236",
+      "lon": "44.287"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_khoy_dasht",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Dasht",
+      "en": "Dasht",
+      "slug": "dasht"
+    },
+    "code": {
+      "id": "AM04_khoy_dasht",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_khoy",
+      "level": 2,
+      "name": {
+        "local": "Khoy",
+        "en": "Khoy",
+        "slug": "khoy"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_khoy",
+        "level": 2,
+        "name": {
+          "local": "Khoy",
+          "en": "Khoy",
+          "slug": "khoy"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.228",
+      "lon": "44.301"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_khoy_doghs",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Doghs",
+      "en": "Doghs",
+      "slug": "doghs"
+    },
+    "code": {
+      "id": "AM04_khoy_doghs",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_khoy",
+      "level": 2,
+      "name": {
+        "local": "Khoy",
+        "en": "Khoy",
+        "slug": "khoy"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_khoy",
+        "level": 2,
+        "name": {
+          "local": "Khoy",
+          "en": "Khoy",
+          "slug": "khoy"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.223",
+      "lon": "44.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_khoy_geghakert",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Geghakert",
+      "en": "Geghakert",
+      "slug": "geghakert"
+    },
+    "code": {
+      "id": "AM04_khoy_geghakert",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_khoy",
+      "level": 2,
+      "name": {
+        "local": "Khoy",
+        "en": "Khoy",
+        "slug": "khoy"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_khoy",
+        "level": 2,
+        "name": {
+          "local": "Khoy",
+          "en": "Khoy",
+          "slug": "khoy"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.185",
+      "lon": "44.242"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_khoy_haytagh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Haytagh",
+      "en": "Haytagh",
+      "slug": "haytagh"
+    },
+    "code": {
+      "id": "AM04_khoy_haytagh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_khoy",
+      "level": 2,
+      "name": {
+        "local": "Khoy",
+        "en": "Khoy",
+        "slug": "khoy"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_khoy",
+        "level": 2,
+        "name": {
+          "local": "Khoy",
+          "en": "Khoy",
+          "slug": "khoy"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.181",
+      "lon": "44.23"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_khoy_hovtamej",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hovtamej",
+      "en": "Hovtamej",
+      "slug": "hovtamej"
+    },
+    "code": {
+      "id": "AM04_khoy_hovtamej",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_khoy",
+      "level": 2,
+      "name": {
+        "local": "Khoy",
+        "en": "Khoy",
+        "slug": "khoy"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_khoy",
+        "level": 2,
+        "name": {
+          "local": "Khoy",
+          "en": "Khoy",
+          "slug": "khoy"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.184",
+      "lon": "44.257"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_khoy_lernamerdz",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lernamerdz",
+      "en": "Lernamerdz",
+      "slug": "lernamerdz"
+    },
+    "code": {
+      "id": "AM04_khoy_lernamerdz",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_khoy",
+      "level": 2,
+      "name": {
+        "local": "Khoy",
+        "en": "Khoy",
+        "slug": "khoy"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_khoy",
+        "level": 2,
+        "name": {
+          "local": "Khoy",
+          "en": "Khoy",
+          "slug": "khoy"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.154",
+      "lon": "44.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_khoy_monteavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Monteavan",
+      "en": "Monteavan",
+      "slug": "monteavan"
+    },
+    "code": {
+      "id": "AM04_khoy_monteavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_khoy",
+      "level": 2,
+      "name": {
+        "local": "Khoy",
+        "en": "Khoy",
+        "slug": "khoy"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_khoy",
+        "level": 2,
+        "name": {
+          "local": "Khoy",
+          "en": "Khoy",
+          "slug": "khoy"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.154",
+      "lon": "44.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_khoy_mrgastan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Mrgastan",
+      "en": "Mrgastan",
+      "slug": "mrgastan"
+    },
+    "code": {
+      "id": "AM04_khoy_mrgastan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_khoy",
+      "level": 2,
+      "name": {
+        "local": "Khoy",
+        "en": "Khoy",
+        "slug": "khoy"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_khoy",
+        "level": 2,
+        "name": {
+          "local": "Khoy",
+          "en": "Khoy",
+          "slug": "khoy"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.201",
+      "lon": "44.277"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_khoy_shahumyan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shahumyan",
+      "en": "Shahumyan",
+      "slug": "shahumyan"
+    },
+    "code": {
+      "id": "AM04_khoy_shahumyan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_khoy",
+      "level": 2,
+      "name": {
+        "local": "Khoy",
+        "en": "Khoy",
+        "slug": "khoy"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_khoy",
+        "level": 2,
+        "name": {
+          "local": "Khoy",
+          "en": "Khoy",
+          "slug": "khoy"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.931",
+      "lon": "44.578"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_khoy_tsaghkalanj",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tsaghkalanj",
+      "en": "Tsaghkalanj",
+      "slug": "tsaghkalanj"
+    },
+    "code": {
+      "id": "AM04_khoy_tsaghkalanj",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_khoy",
+      "level": 2,
+      "name": {
+        "local": "Khoy",
+        "en": "Khoy",
+        "slug": "khoy"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_khoy",
+        "level": 2,
+        "name": {
+          "local": "Khoy",
+          "en": "Khoy",
+          "slug": "khoy"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.2",
+      "lon": "44.227"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_khoy_tsaghkunk",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tsaghkunk",
+      "en": "Tsaghkunk",
+      "slug": "tsaghkunk"
+    },
+    "code": {
+      "id": "AM04_khoy_tsaghkunk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_khoy",
+      "level": 2,
+      "name": {
+        "local": "Khoy",
+        "en": "Khoy",
+        "slug": "khoy"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_khoy",
+        "level": 2,
+        "name": {
+          "local": "Khoy",
+          "en": "Khoy",
+          "slug": "khoy"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.583",
+      "lon": "44.869"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_khoy_tsiatsan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tsiatsan",
+      "en": "Tsiatsan",
+      "slug": "tsiatsan"
+    },
+    "code": {
+      "id": "AM04_khoy_tsiatsan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_khoy",
+      "level": 2,
+      "name": {
+        "local": "Khoy",
+        "en": "Khoy",
+        "slug": "khoy"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_khoy",
+        "level": 2,
+        "name": {
+          "local": "Khoy",
+          "en": "Khoy",
+          "slug": "khoy"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.187",
+      "lon": "44.267"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

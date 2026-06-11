@@ -1,0 +1,414 @@
+# Ararat — Armenia Administrative Divisions
+
+> 5 communitys, 95 settlements
+> Code: AM03
+> Coordinates: 39.944, 44.806
+> Last updated: 2026-06-11. License: CC-BY-4.0.
+
+## Communitys
+
+### Ararat
+
+Code: AM03_ararat, Coordinates: 39.83, 44.703
+Settlements: 12
+
+#### Ararat
+
+Code: AM03_ararat_ararat, Coordinates: 39.855, 44.695
+
+#### Armash
+
+Code: AM03_ararat_armash, Coordinates: 39.767, 44.808
+
+#### Avshar
+
+Code: AM03_ararat_avshar, Coordinates: 39.841, 44.684
+
+#### Lanjar
+
+Code: AM03_ararat_lanjar, Coordinates: 39.944, 44.806
+
+#### Noyakert
+
+Code: AM03_ararat_noyakert, Coordinates: 39.817, 44.667
+
+#### Paruyr Sevak
+
+Code: AM03_ararat_paruyr-sevak, Coordinates: 39.767, 44.933
+
+#### Surenavan
+
+Code: AM03_ararat_surenavan, Coordinates: 39.75, 44.8
+
+#### Tigranashen
+
+Code: AM03_ararat_tigranashen, Coordinates: 39.944, 44.806
+
+#### Urtsalanj
+
+Code: AM03_ararat_urtsalanj, Coordinates: 39.853, 44.985
+
+#### Vardashat
+
+Code: AM03_ararat_vardashat, Coordinates: 39.833, 45.026
+
+#### Yeraskh
+
+Code: AM03_ararat_yeraskh, Coordinates: 39.741, 44.829
+
+#### Zangakatun
+
+Code: AM03_ararat_zangakatun, Coordinates: 39.809, 45.051
+
+### Artashat
+
+Code: AM03_artashat, Coordinates: 39.954, 44.551
+Settlements: 38
+
+#### Abovyan
+
+Code: AM03_artashat_abovyan, Coordinates: 40.049, 44.547
+
+#### Araksavan
+
+Code: AM03_artashat_araksavan, Coordinates: 40.001, 44.47
+
+#### Arevshat
+
+Code: AM03_artashat_arevshat, Coordinates: 40.649, 44.044
+
+#### Aygepat
+
+Code: AM03_artashat_aygepat, Coordinates: 39.95, 44.6
+
+#### Aygestan
+
+Code: AM03_artashat_aygestan, Coordinates: 40.002, 44.558
+
+#### Aygezard
+
+Code: AM03_artashat_aygezard, Coordinates: 39.946, 44.609
+
+#### Azatavan
+
+Code: AM03_artashat_azatavan, Coordinates: 39.983, 44.5
+
+#### Baghramyan
+
+Code: AM03_artashat_baghramyan, Coordinates: 40.191, 43.849
+
+#### Bardzrashen
+
+Code: AM03_artashat_bardzrashen, Coordinates: 40.085, 44.579
+
+#### Berdik
+
+Code: AM03_artashat_berdik, Coordinates: 40, 44.567
+
+#### Berkanush
+
+Code: AM03_artashat_berkanush, Coordinates: 39.983, 44.517
+
+#### Burastan
+
+Code: AM03_artashat_burastan, Coordinates: 39.983, 44.5
+
+#### Byuravan
+
+Code: AM03_artashat_byuravan, Coordinates: 40.016, 44.519
+
+#### Dalar
+
+Code: AM03_artashat_dalar, Coordinates: 39.967, 44.536
+
+#### Deghdzut
+
+Code: AM03_artashat_deghdzut, Coordinates: 40.026, 44.549
+
+#### Dimitrov
+
+Code: AM03_artashat_dimitrov, Coordinates: 40.008, 44.488
+
+#### Ditak
+
+Code: AM03_artashat_ditak, Coordinates: 40.045, 44.519
+
+#### Dvin
+
+Code: AM03_artashat_dvin, Coordinates: 40.02, 44.585
+
+#### Getazat
+
+Code: AM03_artashat_getazat, Coordinates: 40.038, 44.564
+
+#### Hnaberd
+
+Code: AM03_artashat_hnaberd, Coordinates: 40.006, 44.574
+
+#### Hovtashen
+
+Code: AM03_artashat_hovtashen, Coordinates: 40.667, 43.9
+
+#### Jrashen
+
+Code: AM03_artashat_jrashen, Coordinates: 40.083, 44.017
+
+#### Kaghtsrashen
+
+Code: AM03_artashat_kaghtsrashen, Coordinates: 39.967, 44.617
+
+#### Kakavaberd
+
+Code: AM03_artashat_kakavaberd, Coordinates: 39.944, 44.806
+
+#### Kanachut
+
+Code: AM03_artashat_kanachut, Coordinates: 40.009, 44.544
+
+#### Lanjazat
+
+Code: AM03_artashat_lanjazat, Coordinates: 40.061, 44.578
+
+#### Masis
+
+Code: AM03_artashat_masis, Coordinates: 39.997, 44.494
+
+#### Mkhchyan
+
+Code: AM03_artashat_mkhchyan, Coordinates: 40.02, 44.491
+
+#### Mrganush
+
+Code: AM03_artashat_mrganush, Coordinates: 40.029, 44.559
+
+#### Mrgavan
+
+Code: AM03_artashat_mrgavan, Coordinates: 39.966, 44.533
+
+#### Mrgavet
+
+Code: AM03_artashat_mrgavet, Coordinates: 40.03, 44.48
+
+#### Narek
+
+Code: AM03_artashat_narek, Coordinates: 40.017, 44.617
+
+#### Norashen
+
+Code: AM03_artashat_norashen, Coordinates: 40.504, 45.023
+
+#### Nshavan
+
+Code: AM03_artashat_nshavan, Coordinates: 40.026, 44.525
+
+#### Shahumyan
+
+Code: AM03_artashat_shahumyan, Coordinates: 39.931, 44.578
+
+#### Vardashen
+
+Code: AM03_artashat_vardashen, Coordinates: 40.034, 44.556
+
+#### Verin Artashat
+
+Code: AM03_artashat_verin-artashat, Coordinates: 40.001, 44.585
+
+#### Vostan
+
+Code: AM03_artashat_vostan, Coordinates: 39.959, 44.559
+
+### Masis
+
+Code: AM03_masis, Coordinates: 39.997, 44.494
+Settlements: 26
+
+#### Arbat
+
+Code: AM03_masis_arbat, Coordinates: 40.137, 44.398
+
+#### Arevabuyr
+
+Code: AM03_masis_arevabuyr, Coordinates: 40.036, 44.469
+
+#### Argavand
+
+Code: AM03_masis_argavand, Coordinates: 40.158, 44.44
+
+#### Ayntap
+
+Code: AM03_masis_ayntap, Coordinates: 40.099, 44.468
+
+#### Azatashen
+
+Code: AM03_masis_azatashen, Coordinates: 40.135, 44.415
+
+#### Darakert
+
+Code: AM03_masis_darakert, Coordinates: 40.106, 44.414
+
+#### Darbnik
+
+Code: AM03_masis_darbnik, Coordinates: 40.107, 44.376
+
+#### Dashtavan
+
+Code: AM03_masis_dashtavan, Coordinates: 40.102, 44.391
+
+#### Geghanist
+
+Code: AM03_masis_geghanist, Coordinates: 40.685, 44.024
+
+#### Getapnya
+
+Code: AM03_masis_getapnya, Coordinates: 40.141, 44.432
+
+#### Ghukasavan
+
+Code: AM03_masis_ghukasavan, Coordinates: 40.126, 44.418
+
+#### Hayanist
+
+Code: AM03_masis_hayanist, Coordinates: 40.12, 44.377
+
+#### Hovtashat
+
+Code: AM03_masis_hovtashat, Coordinates: 40.102, 44.343
+
+#### Jrahovit
+
+Code: AM03_masis_jrahovit, Coordinates: 40.045, 44.474
+
+#### Khachpar
+
+Code: AM03_masis_khachpar, Coordinates: 39.944, 44.806
+
+#### Marmarashen
+
+Code: AM03_masis_marmarashen, Coordinates: 40.057, 44.471
+
+#### Nizami
+
+Code: AM03_masis_nizami, Coordinates: 40.091, 44.404
+
+#### Nor Kharberd
+
+Code: AM03_masis_nor-kharberd, Coordinates: 40.089, 44.478
+
+#### Nor Kyurin
+
+Code: AM03_masis_nor-kyurin, Coordinates: 40.091, 44.464
+
+#### Norabats
+
+Code: AM03_masis_norabats, Coordinates: 40.105, 44.43
+
+#### Noramarg
+
+Code: AM03_masis_noramarg, Coordinates: 40.024, 44.424
+
+#### Ranchpar
+
+Code: AM03_masis_ranchpar, Coordinates: 39.944, 44.806
+
+#### Sayat-Nova
+
+Code: AM03_masis_sayat-nova, Coordinates: 39.944, 44.806
+
+#### Sipanik
+
+Code: AM03_masis_sipanik, Coordinates: 40.107, 44.352
+
+#### Sis
+
+Code: AM03_masis_sis, Coordinates: 40.059, 44.386
+
+#### Zorak
+
+Code: AM03_masis_zorak, Coordinates: 40.093, 44.392
+
+### Vedi
+
+Code: AM03_vedi, Coordinates: 39.911, 44.728
+Settlements: 18
+
+#### Aralez
+
+Code: AM03_vedi_aralez, Coordinates: 39.9, 44.653
+
+#### Aygavan
+
+Code: AM03_vedi_aygavan, Coordinates: 39.865, 44.67
+
+#### Dashtakar
+
+Code: AM03_vedi_dashtakar, Coordinates: 39.917, 44.75
+
+#### Ginevet
+
+Code: AM03_vedi_ginevet, Coordinates: 39.933, 44.624
+
+#### Goravan
+
+Code: AM03_vedi_goravan, Coordinates: 39.9, 44.733
+
+#### Lanjanist
+
+Code: AM03_vedi_lanjanist, Coordinates: 39.944, 44.806
+
+#### Lusarat
+
+Code: AM03_vedi_lusarat, Coordinates: 39.944, 44.806
+
+#### Lusashogh
+
+Code: AM03_vedi_lusashogh, Coordinates: 39.85, 44.983
+
+#### Nor Kyank
+
+Code: AM03_vedi_nor-kyank, Coordinates: 39.944, 44.806
+
+#### Nor Ughi
+
+Code: AM03_vedi_nor-ughi, Coordinates: 39.926, 44.636
+
+#### Pokr Vedi
+
+Code: AM03_vedi_pokr-vedi, Coordinates: 39.944, 44.806
+
+#### Shaghap
+
+Code: AM03_vedi_shaghap, Coordinates: 39.867, 44.9
+
+#### Sisavan
+
+Code: AM03_vedi_sisavan, Coordinates: 39.9, 44.667
+
+#### Taperakan
+
+Code: AM03_vedi_taperakan, Coordinates: 39.919, 44.606
+
+#### Urtsadzor
+
+Code: AM03_vedi_urtsadzor, Coordinates: 39.913, 44.818
+
+#### Vanashen
+
+Code: AM03_vedi_vanashen, Coordinates: 39.9, 44.683
+
+#### Vosketap
+
+Code: AM03_vedi_vosketap, Coordinates: 39.873, 44.654
+
+#### Yeghegnavan
+
+Code: AM03_vedi_yeghegnavan, Coordinates: 39.828, 44.637
+
+### Verin Dvin
+
+Code: AM03_verin-dvin, Coordinates: 40.025, 44.591
+Settlements: 1
+
+#### Verin Dvin
+
+Code: AM03_verin-dvin_verin-dvin, Coordinates: 40.024, 44.59
+

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "AM06_gyulagarak_amrakits",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Amrakits",
+      "en": "Amrakits",
+      "slug": "amrakits"
+    },
+    "code": {
+      "id": "AM06_gyulagarak_amrakits",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_gyulagarak",
+      "level": 2,
+      "name": {
+        "local": "Gyulagarak",
+        "en": "Gyulagarak",
+        "slug": "gyulagarak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_gyulagarak",
+        "level": 2,
+        "name": {
+          "local": "Gyulagarak",
+          "en": "Gyulagarak",
+          "slug": "gyulagarak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.997",
+      "lon": "44.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_gyulagarak_gargar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Gargar",
+      "en": "Gargar",
+      "slug": "gargar"
+    },
+    "code": {
+      "id": "AM06_gyulagarak_gargar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_gyulagarak",
+      "level": 2,
+      "name": {
+        "local": "Gyulagarak",
+        "en": "Gyulagarak",
+        "slug": "gyulagarak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_gyulagarak",
+        "level": 2,
+        "name": {
+          "local": "Gyulagarak",
+          "en": "Gyulagarak",
+          "slug": "gyulagarak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.96",
+      "lon": "44.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_gyulagarak_gyulagarak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Gyulagarak",
+      "en": "Gyulagarak",
+      "slug": "gyulagarak"
+    },
+    "code": {
+      "id": "AM06_gyulagarak_gyulagarak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_gyulagarak",
+      "level": 2,
+      "name": {
+        "local": "Gyulagarak",
+        "en": "Gyulagarak",
+        "slug": "gyulagarak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_gyulagarak",
+        "level": 2,
+        "name": {
+          "local": "Gyulagarak",
+          "en": "Gyulagarak",
+          "slug": "gyulagarak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.967",
+      "lon": "44.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_gyulagarak_hobardzi",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hobardzi",
+      "en": "Hobardzi",
+      "slug": "hobardzi"
+    },
+    "code": {
+      "id": "AM06_gyulagarak_hobardzi",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_gyulagarak",
+      "level": 2,
+      "name": {
+        "local": "Gyulagarak",
+        "en": "Gyulagarak",
+        "slug": "gyulagarak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_gyulagarak",
+        "level": 2,
+        "name": {
+          "local": "Gyulagarak",
+          "en": "Gyulagarak",
+          "slug": "gyulagarak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.96",
+      "lon": "44.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_gyulagarak_kurtan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kurtan",
+      "en": "Kurtan",
+      "slug": "kurtan"
+    },
+    "code": {
+      "id": "AM06_gyulagarak_kurtan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_gyulagarak",
+      "level": 2,
+      "name": {
+        "local": "Gyulagarak",
+        "en": "Gyulagarak",
+        "slug": "gyulagarak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_gyulagarak",
+        "level": 2,
+        "name": {
+          "local": "Gyulagarak",
+          "en": "Gyulagarak",
+          "slug": "gyulagarak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.962",
+      "lon": "44.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_gyulagarak_pushkino",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Pushkino",
+      "en": "Pushkino",
+      "slug": "pushkino"
+    },
+    "code": {
+      "id": "AM06_gyulagarak_pushkino",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_gyulagarak",
+      "level": 2,
+      "name": {
+        "local": "Gyulagarak",
+        "en": "Gyulagarak",
+        "slug": "gyulagarak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_gyulagarak",
+        "level": 2,
+        "name": {
+          "local": "Gyulagarak",
+          "en": "Gyulagarak",
+          "slug": "gyulagarak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.958",
+      "lon": "44.409"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_gyulagarak_vardablur",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vardablur",
+      "en": "Vardablur",
+      "slug": "vardablur"
+    },
+    "code": {
+      "id": "AM06_gyulagarak_vardablur",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_gyulagarak",
+      "level": 2,
+      "name": {
+        "local": "Gyulagarak",
+        "en": "Gyulagarak",
+        "slug": "gyulagarak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_gyulagarak",
+        "level": 2,
+        "name": {
+          "local": "Gyulagarak",
+          "en": "Gyulagarak",
+          "slug": "gyulagarak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.696",
+      "lon": "44.23"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

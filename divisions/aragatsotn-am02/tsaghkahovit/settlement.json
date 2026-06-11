@@ -1,0 +1,542 @@
+[
+  {
+    "id": "AM02_tsaghkahovit_berkarat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Berkarat",
+      "en": "Berkarat",
+      "slug": "berkarat"
+    },
+    "code": {
+      "id": "AM02_tsaghkahovit_berkarat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_tsaghkahovit",
+      "level": 2,
+      "name": {
+        "local": "Tsaghkahovit",
+        "en": "Tsaghkahovit",
+        "slug": "tsaghkahovit"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_tsaghkahovit",
+        "level": 2,
+        "name": {
+          "local": "Tsaghkahovit",
+          "en": "Tsaghkahovit",
+          "slug": "tsaghkahovit"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.472",
+      "lon": "44.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_tsaghkahovit_geghadir",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Geghadir",
+      "en": "Geghadir",
+      "slug": "geghadir"
+    },
+    "code": {
+      "id": "AM02_tsaghkahovit_geghadir",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_tsaghkahovit",
+      "level": 2,
+      "name": {
+        "local": "Tsaghkahovit",
+        "en": "Tsaghkahovit",
+        "slug": "tsaghkahovit"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_tsaghkahovit",
+        "level": 2,
+        "name": {
+          "local": "Tsaghkahovit",
+          "en": "Tsaghkahovit",
+          "slug": "tsaghkahovit"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.659",
+      "lon": "44.107"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_tsaghkahovit_geghadzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Geghadzor",
+      "en": "Geghadzor",
+      "slug": "geghadzor"
+    },
+    "code": {
+      "id": "AM02_tsaghkahovit_geghadzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_tsaghkahovit",
+      "level": 2,
+      "name": {
+        "local": "Tsaghkahovit",
+        "en": "Tsaghkahovit",
+        "slug": "tsaghkahovit"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_tsaghkahovit",
+        "level": 2,
+        "name": {
+          "local": "Tsaghkahovit",
+          "en": "Tsaghkahovit",
+          "slug": "tsaghkahovit"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.633",
+      "lon": "44.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_tsaghkahovit_gegharot",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Gegharot",
+      "en": "Gegharot",
+      "slug": "gegharot"
+    },
+    "code": {
+      "id": "AM02_tsaghkahovit_gegharot",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_tsaghkahovit",
+      "level": 2,
+      "name": {
+        "local": "Tsaghkahovit",
+        "en": "Tsaghkahovit",
+        "slug": "tsaghkahovit"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_tsaghkahovit",
+        "level": 2,
+        "name": {
+          "local": "Tsaghkahovit",
+          "en": "Tsaghkahovit",
+          "slug": "tsaghkahovit"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.706",
+      "lon": "44.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_tsaghkahovit_hnaberd",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Hnaberd",
+      "en": "Hnaberd",
+      "slug": "hnaberd"
+    },
+    "code": {
+      "id": "AM02_tsaghkahovit_hnaberd",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_tsaghkahovit",
+      "level": 2,
+      "name": {
+        "local": "Tsaghkahovit",
+        "en": "Tsaghkahovit",
+        "slug": "tsaghkahovit"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_tsaghkahovit",
+        "level": 2,
+        "name": {
+          "local": "Tsaghkahovit",
+          "en": "Tsaghkahovit",
+          "slug": "tsaghkahovit"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.006",
+      "lon": "44.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_tsaghkahovit_lernapar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lernapar",
+      "en": "Lernapar",
+      "slug": "lernapar"
+    },
+    "code": {
+      "id": "AM02_tsaghkahovit_lernapar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_tsaghkahovit",
+      "level": 2,
+      "name": {
+        "local": "Tsaghkahovit",
+        "en": "Tsaghkahovit",
+        "slug": "tsaghkahovit"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_tsaghkahovit",
+        "level": 2,
+        "name": {
+          "local": "Tsaghkahovit",
+          "en": "Tsaghkahovit",
+          "slug": "tsaghkahovit"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.472",
+      "lon": "44.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_tsaghkahovit_norashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Norashen",
+      "en": "Norashen",
+      "slug": "norashen"
+    },
+    "code": {
+      "id": "AM02_tsaghkahovit_norashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_tsaghkahovit",
+      "level": 2,
+      "name": {
+        "local": "Tsaghkahovit",
+        "en": "Tsaghkahovit",
+        "slug": "tsaghkahovit"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_tsaghkahovit",
+        "level": 2,
+        "name": {
+          "local": "Tsaghkahovit",
+          "en": "Tsaghkahovit",
+          "slug": "tsaghkahovit"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.504",
+      "lon": "45.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_tsaghkahovit_tsaghkahovit",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tsaghkahovit",
+      "en": "Tsaghkahovit",
+      "slug": "tsaghkahovit"
+    },
+    "code": {
+      "id": "AM02_tsaghkahovit_tsaghkahovit",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_tsaghkahovit",
+      "level": 2,
+      "name": {
+        "local": "Tsaghkahovit",
+        "en": "Tsaghkahovit",
+        "slug": "tsaghkahovit"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_tsaghkahovit",
+        "level": 2,
+        "name": {
+          "local": "Tsaghkahovit",
+          "en": "Tsaghkahovit",
+          "slug": "tsaghkahovit"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.634",
+      "lon": "44.222"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_tsaghkahovit_tsilkar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tsilkar",
+      "en": "Tsilkar",
+      "slug": "tsilkar"
+    },
+    "code": {
+      "id": "AM02_tsaghkahovit_tsilkar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_tsaghkahovit",
+      "level": 2,
+      "name": {
+        "local": "Tsaghkahovit",
+        "en": "Tsaghkahovit",
+        "slug": "tsaghkahovit"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_tsaghkahovit",
+        "level": 2,
+        "name": {
+          "local": "Tsaghkahovit",
+          "en": "Tsaghkahovit",
+          "slug": "tsaghkahovit"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.721",
+      "lon": "44.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM02_tsaghkahovit_vardablur",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vardablur",
+      "en": "Vardablur",
+      "slug": "vardablur"
+    },
+    "code": {
+      "id": "AM02_tsaghkahovit_vardablur",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM02_tsaghkahovit",
+      "level": 2,
+      "name": {
+        "local": "Tsaghkahovit",
+        "en": "Tsaghkahovit",
+        "slug": "tsaghkahovit"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM02",
+        "level": 1,
+        "name": {
+          "local": "Արագածոտն",
+          "en": "Aragatsotn",
+          "slug": "aragatsotn-am02"
+        }
+      },
+      {
+        "id": "AM02_tsaghkahovit",
+        "level": 2,
+        "name": {
+          "local": "Tsaghkahovit",
+          "en": "Tsaghkahovit",
+          "slug": "tsaghkahovit"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.696",
+      "lon": "44.23"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

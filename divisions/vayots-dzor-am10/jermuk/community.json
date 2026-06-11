@@ -1,0 +1,47 @@
+{
+  "id": "AM10_jermuk",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Jermuk",
+    "en": "Jermuk",
+    "slug": "jermuk"
+  },
+  "code": {
+    "id": "AM10_jermuk",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM10",
+    "level": 1,
+    "name": {
+      "local": "Վայոց Ձոր",
+      "en": "Vayots Dzor",
+      "slug": "vayots-dzor-am10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM10",
+      "level": 1,
+      "name": {
+        "local": "Վայոց Ձոր",
+        "en": "Vayots Dzor",
+        "slug": "vayots-dzor-am10"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "39.842",
+    "lon": "45.672"
+  },
+  "metadata": {},
+  "source": {}
+}

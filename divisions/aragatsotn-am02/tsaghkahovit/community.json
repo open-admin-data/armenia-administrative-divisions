@@ -1,0 +1,47 @@
+{
+  "id": "AM02_tsaghkahovit",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Tsaghkahovit",
+    "en": "Tsaghkahovit",
+    "slug": "tsaghkahovit"
+  },
+  "code": {
+    "id": "AM02_tsaghkahovit",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM02",
+    "level": 1,
+    "name": {
+      "local": "Արագածոտն",
+      "en": "Aragatsotn",
+      "slug": "aragatsotn-am02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM02",
+      "level": 1,
+      "name": {
+        "local": "Արագածոտն",
+        "en": "Aragatsotn",
+        "slug": "aragatsotn-am02"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.636",
+    "lon": "44.223"
+  },
+  "metadata": {},
+  "source": {}
+}

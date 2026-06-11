@@ -1,0 +1,1892 @@
+[
+  {
+    "id": "AM05_vardenis_akhpradzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Akhpradzor",
+      "en": "Akhpradzor",
+      "slug": "akhpradzor"
+    },
+    "code": {
+      "id": "AM05_vardenis_akhpradzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.096",
+      "lon": "45.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_akunk",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Akunk",
+      "en": "Akunk",
+      "slug": "akunk"
+    },
+    "code": {
+      "id": "AM05_vardenis_akunk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.427",
+      "lon": "43.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_areguni",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Areguni",
+      "en": "Areguni",
+      "slug": "areguni"
+    },
+    "code": {
+      "id": "AM05_vardenis_areguni",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.338",
+      "lon": "45.609"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_arpunk",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Arpunk",
+      "en": "Arpunk",
+      "slug": "arpunk"
+    },
+    "code": {
+      "id": "AM05_vardenis_arpunk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.289",
+      "lon": "45.737"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_avazan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Avazan",
+      "en": "Avazan",
+      "slug": "avazan"
+    },
+    "code": {
+      "id": "AM05_vardenis_avazan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.302",
+      "lon": "45.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_ayrk",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Ayrk",
+      "en": "Ayrk",
+      "slug": "ayrk"
+    },
+    "code": {
+      "id": "AM05_vardenis_ayrk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.124",
+      "lon": "45.791"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_azat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Azat",
+      "en": "Azat",
+      "slug": "azat"
+    },
+    "code": {
+      "id": "AM05_vardenis_azat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.178",
+      "lon": "45.872"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_daranak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Daranak",
+      "en": "Daranak",
+      "slug": "daranak"
+    },
+    "code": {
+      "id": "AM05_vardenis_daranak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.367",
+      "lon": "45.571"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_geghakar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Geghakar",
+      "en": "Geghakar",
+      "slug": "geghakar"
+    },
+    "code": {
+      "id": "AM05_vardenis_geghakar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.117",
+      "lon": "45.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_geghamabak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Geghamabak",
+      "en": "Geghamabak",
+      "slug": "geghamabak"
+    },
+    "code": {
+      "id": "AM05_vardenis_geghamabak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.164",
+      "lon": "45.805"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_geghamasar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Geghamasar",
+      "en": "Geghamasar",
+      "slug": "geghamasar"
+    },
+    "code": {
+      "id": "AM05_vardenis_geghamasar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.311",
+      "lon": "45.679"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_jaghatsadzor",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Jaghatsadzor",
+      "en": "Jaghatsadzor",
+      "slug": "jaghatsadzor"
+    },
+    "code": {
+      "id": "AM05_vardenis_jaghatsadzor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.147",
+      "lon": "45.816"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_kakhakn",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kakhakn",
+      "en": "Kakhakn",
+      "slug": "kakhakn"
+    },
+    "code": {
+      "id": "AM05_vardenis_kakhakn",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.283",
+      "lon": "45.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_karchaghbyur",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Karchaghbyur",
+      "en": "Karchaghbyur",
+      "slug": "karchaghbyur"
+    },
+    "code": {
+      "id": "AM05_vardenis_karchaghbyur",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.164",
+      "lon": "45.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_khachaghbyur",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Khachaghbyur",
+      "en": "Khachaghbyur",
+      "slug": "khachaghbyur"
+    },
+    "code": {
+      "id": "AM05_vardenis_khachaghbyur",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.172",
+      "lon": "45.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_kut",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kut",
+      "en": "Kut",
+      "slug": "kut"
+    },
+    "code": {
+      "id": "AM05_vardenis_kut",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.181",
+      "lon": "45.902"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_kutakan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Kutakan",
+      "en": "Kutakan",
+      "slug": "kutakan"
+    },
+    "code": {
+      "id": "AM05_vardenis_kutakan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.268",
+      "lon": "45.839"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_lchavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lchavan",
+      "en": "Lchavan",
+      "slug": "lchavan"
+    },
+    "code": {
+      "id": "AM05_vardenis_lchavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.152",
+      "lon": "45.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_lusakunk",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lusakunk",
+      "en": "Lusakunk",
+      "slug": "lusakunk"
+    },
+    "code": {
+      "id": "AM05_vardenis_lusakunk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.167",
+      "lon": "45.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_makenis",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Makenis",
+      "en": "Makenis",
+      "slug": "makenis"
+    },
+    "code": {
+      "id": "AM05_vardenis_makenis",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.124",
+      "lon": "45.611"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_mets-masrik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Mets Masrik",
+      "en": "Mets Masrik",
+      "slug": "mets-masrik"
+    },
+    "code": {
+      "id": "AM05_vardenis_mets-masrik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.219",
+      "lon": "45.769"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_nerkin-shorzha",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nerkin Shorzha",
+      "en": "Nerkin Shorzha",
+      "slug": "nerkin-shorzha"
+    },
+    "code": {
+      "id": "AM05_vardenis_nerkin-shorzha",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.307",
+      "lon": "45.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_norabak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Norabak",
+      "en": "Norabak",
+      "slug": "norabak"
+    },
+    "code": {
+      "id": "AM05_vardenis_norabak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.15",
+      "lon": "45.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_norakert",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Norakert",
+      "en": "Norakert",
+      "slug": "norakert"
+    },
+    "code": {
+      "id": "AM05_vardenis_norakert",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.267",
+      "lon": "45.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_pambak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Pambak",
+      "en": "Pambak",
+      "slug": "pambak"
+    },
+    "code": {
+      "id": "AM05_vardenis_pambak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.836",
+      "lon": "44.556"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_pokr-masrik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Pokr Masrik",
+      "en": "Pokr Masrik",
+      "slug": "pokr-masrik"
+    },
+    "code": {
+      "id": "AM05_vardenis_pokr-masrik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.307",
+      "lon": "45.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_shatjrek",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shatjrek",
+      "en": "Shatjrek",
+      "slug": "shatjrek"
+    },
+    "code": {
+      "id": "AM05_vardenis_shatjrek",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.164",
+      "lon": "45.803"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_shatvan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shatvan",
+      "en": "Shatvan",
+      "slug": "shatvan"
+    },
+    "code": {
+      "id": "AM05_vardenis_shatvan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.183",
+      "lon": "45.826"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_sotk",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Sotk",
+      "en": "Sotk",
+      "slug": "sotk"
+    },
+    "code": {
+      "id": "AM05_vardenis_sotk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.203",
+      "lon": "45.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_torfavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Torfavan",
+      "en": "Torfavan",
+      "slug": "torfavan"
+    },
+    "code": {
+      "id": "AM05_vardenis_torfavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.183",
+      "lon": "45.633"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_tretuk",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tretuk",
+      "en": "Tretuk",
+      "slug": "tretuk"
+    },
+    "code": {
+      "id": "AM05_vardenis_tretuk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.233",
+      "lon": "45.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_tsovak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tsovak",
+      "en": "Tsovak",
+      "slug": "tsovak"
+    },
+    "code": {
+      "id": "AM05_vardenis_tsovak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.183",
+      "lon": "45.634"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_vanevan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vanevan",
+      "en": "Vanevan",
+      "slug": "vanevan"
+    },
+    "code": {
+      "id": "AM05_vardenis_vanevan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.191",
+      "lon": "45.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_verin-shorzha",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Verin Shorzha",
+      "en": "Verin Shorzha",
+      "slug": "verin-shorzha"
+    },
+    "code": {
+      "id": "AM05_vardenis_verin-shorzha",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.087",
+      "lon": "45.833"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis_zariver",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Zariver",
+      "en": "Zariver",
+      "slug": "zariver"
+    },
+    "code": {
+      "id": "AM05_vardenis_zariver",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05_vardenis",
+      "level": 2,
+      "name": {
+        "local": "Vardenis",
+        "en": "Vardenis",
+        "slug": "vardenis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      },
+      {
+        "id": "AM05_vardenis",
+        "level": 2,
+        "name": {
+          "local": "Vardenis",
+          "en": "Vardenis",
+          "slug": "vardenis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.307",
+      "lon": "45.406"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

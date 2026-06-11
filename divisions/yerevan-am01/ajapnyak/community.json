@@ -1,0 +1,47 @@
+{
+  "id": "AM01_ajapnyak",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Ajapnyak",
+    "en": "Ajapnyak",
+    "slug": "ajapnyak"
+  },
+  "code": {
+    "id": "AM01_ajapnyak",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM01",
+    "level": 1,
+    "name": {
+      "local": "Երևան",
+      "en": "Yerevan",
+      "slug": "yerevan-am01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM01",
+      "level": 1,
+      "name": {
+        "local": "Երևան",
+        "en": "Yerevan",
+        "slug": "yerevan-am01"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.199",
+    "lon": "44.471"
+  },
+  "metadata": {},
+  "source": {}
+}

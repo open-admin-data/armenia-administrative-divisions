@@ -1,0 +1,6 @@
+id,name.local,name.en,name.slug,code.id,children_count.settlement,geo.lat,geo.lon
+AM03_ararat,Ararat,Ararat,ararat,AM03_ararat,12,39.83,44.703
+AM03_artashat,Artashat,Artashat,artashat,AM03_artashat,38,39.954,44.551
+AM03_masis,Masis,Masis,masis,AM03_masis,26,39.997,44.494
+AM03_vedi,Vedi,Vedi,vedi,AM03_vedi,18,39.911,44.728
+AM03_verin-dvin,Verin Dvin,Verin Dvin,verin-dvin,AM03_verin-dvin,1,40.025,44.591

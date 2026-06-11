@@ -1,0 +1,47 @@
+{
+  "id": "AM04_baghramyan",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Baghramyan",
+    "en": "Baghramyan",
+    "slug": "baghramyan"
+  },
+  "code": {
+    "id": "AM04_baghramyan",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM04",
+    "level": 1,
+    "name": {
+      "local": "Արմավիր",
+      "en": "Armavir",
+      "slug": "armavir-am04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM04",
+      "level": 1,
+      "name": {
+        "local": "Արմավիր",
+        "en": "Armavir",
+        "slug": "armavir-am04"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.191",
+    "lon": "43.849"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,47 @@
+{
+  "id": "AM02_metsadzor",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Metsadzor",
+    "en": "Metsadzor",
+    "slug": "metsadzor"
+  },
+  "code": {
+    "id": "AM02_metsadzor",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM02",
+    "level": 1,
+    "name": {
+      "local": "Արագածոտն",
+      "en": "Aragatsotn",
+      "slug": "aragatsotn-am02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM02",
+      "level": 1,
+      "name": {
+        "local": "Արագածոտն",
+        "en": "Aragatsotn",
+        "slug": "aragatsotn-am02"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.383",
+    "lon": "44.05"
+  },
+  "metadata": {},
+  "source": {}
+}

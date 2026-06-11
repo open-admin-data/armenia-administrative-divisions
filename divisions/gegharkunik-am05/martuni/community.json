@@ -1,0 +1,47 @@
+{
+  "id": "AM05_martuni",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Martuni",
+    "en": "Martuni",
+    "slug": "martuni"
+  },
+  "code": {
+    "id": "AM05_martuni",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM05",
+    "level": 1,
+    "name": {
+      "local": "Գեղարքունիք",
+      "en": "Gegharkunik",
+      "slug": "gegharkunik-am05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM05",
+      "level": 1,
+      "name": {
+        "local": "Գեղարքունիք",
+        "en": "Gegharkunik",
+        "slug": "gegharkunik-am05"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 18
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.667",
+    "lon": "45.254"
+  },
+  "metadata": {},
+  "source": {}
+}

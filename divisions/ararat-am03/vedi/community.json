@@ -1,0 +1,47 @@
+{
+  "id": "AM03_vedi",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Vedi",
+    "en": "Vedi",
+    "slug": "vedi"
+  },
+  "code": {
+    "id": "AM03_vedi",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM03",
+    "level": 1,
+    "name": {
+      "local": "Արարատ",
+      "en": "Ararat",
+      "slug": "ararat-am03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM03",
+      "level": 1,
+      "name": {
+        "local": "Արարատ",
+        "en": "Ararat",
+        "slug": "ararat-am03"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 18
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "39.911",
+    "lon": "44.728"
+  },
+  "metadata": {},
+  "source": {}
+}

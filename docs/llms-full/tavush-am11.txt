@@ -1,0 +1,273 @@
+# Tavush — Armenia Administrative Divisions
+
+> 4 communitys, 61 settlements
+> Code: AM11
+> Coordinates: 40.97, 45.111
+> Last updated: 2026-06-11. License: CC-BY-4.0.
+
+## Communitys
+
+### Berd
+
+Code: AM11_berd, Coordinates: 40.881, 45.392
+Settlements: 16
+
+#### Artsvaberd
+
+Code: AM11_berd_artsvaberd, Coordinates: 40.834, 45.471
+
+#### Aygedzor
+
+Code: AM11_berd_aygedzor, Coordinates: 38.979, 46.207
+
+#### Aygepar
+
+Code: AM11_berd_aygepar, Coordinates: 40.942, 45.462
+
+#### Chinari
+
+Code: AM11_berd_chinari, Coordinates: 40.85, 45.572
+
+#### Chinchin
+
+Code: AM11_berd_chinchin, Coordinates: 40.912, 45.354
+
+#### Choratan
+
+Code: AM11_berd_choratan, Coordinates: 40.861, 45.48
+
+#### Itsakar
+
+Code: AM11_berd_itsakar, Coordinates: 40.867, 45.3
+
+#### Movses
+
+Code: AM11_berd_movses, Coordinates: 40.97, 45.111
+
+#### Navur
+
+Code: AM11_berd_navur, Coordinates: 40.861, 45.318
+
+#### Nerkin Karmiraghbyur
+
+Code: AM11_berd_nerkin-karmiraghbyur, Coordinates: 40.97, 45.111
+
+#### Norashen
+
+Code: AM11_berd_norashen, Coordinates: 40.504, 45.023
+
+#### Paravakar
+
+Code: AM11_berd_paravakar, Coordinates: 40.97, 45.111
+
+#### Tavush
+
+Code: AM11_berd_tavush, Coordinates: 40.914, 45.401
+
+#### Varagavan
+
+Code: AM11_berd_varagavan, Coordinates: 40.962, 45.351
+
+#### Verin Karmiraghbyur
+
+Code: AM11_berd_verin-karmiraghbyur, Coordinates: 40.884, 45.441
+
+#### Verin Tsaghkavan
+
+Code: AM11_berd_verin-tsaghkavan, Coordinates: 40.97, 45.111
+
+### Dilijan
+
+Code: AM11_dilijan, Coordinates: 40.741, 44.863
+Settlements: 8
+
+#### Aghavnavank
+
+Code: AM11_dilijan_aghavnavank, Coordinates: 40.731, 45.093
+
+#### Chermakavan
+
+Code: AM11_dilijan_chermakavan, Coordinates: 40.97, 45.111
+
+#### Geghatap
+
+Code: AM11_dilijan_geghatap, Coordinates: 40.97, 45.111
+
+#### Gosh
+
+Code: AM11_dilijan_gosh, Coordinates: 40.729, 44.997
+
+#### Haghartsin
+
+Code: AM11_dilijan_haghartsin, Coordinates: 40.778, 44.962
+
+#### Hovk
+
+Code: AM11_dilijan_hovk, Coordinates: 40.97, 45.111
+
+#### Khachardzan
+
+Code: AM11_dilijan_khachardzan, Coordinates: 40.719, 45.058
+
+#### Teghut
+
+Code: AM11_dilijan_teghut, Coordinates: 41.118, 44.846
+
+### Ijevan
+
+Code: AM11_ijevan, Coordinates: 40.879, 45.147
+Settlements: 19
+
+#### Achajur
+
+Code: AM11_ijevan_achajur, Coordinates: 40.99, 45.145
+
+#### Acharkut
+
+Code: AM11_ijevan_acharkut, Coordinates: 41.036, 45.085
+
+#### Aknaghbyur
+
+Code: AM11_ijevan_aknaghbyur, Coordinates: 40.958, 45.156
+
+#### Aygehovit
+
+Code: AM11_ijevan_aygehovit, Coordinates: 40.974, 45.252
+
+#### Azatamut
+
+Code: AM11_ijevan_azatamut, Coordinates: 40.976, 45.198
+
+#### Berkaber
+
+Code: AM11_ijevan_berkaber, Coordinates: 41.067, 45.15
+
+#### Ditavan
+
+Code: AM11_ijevan_ditavan, Coordinates: 40.959, 45.202
+
+#### Gandzakar
+
+Code: AM11_ijevan_gandzakar, Coordinates: 40.84, 45.163
+
+#### Getahovit
+
+Code: AM11_ijevan_getahovit, Coordinates: 40.896, 45.131
+
+#### Kayan
+
+Code: AM11_ijevan_kayan, Coordinates: 40.983, 45.233
+
+#### Khashtarak
+
+Code: AM11_ijevan_khashtarak, Coordinates: 40.97, 45.111
+
+#### Kirants
+
+Code: AM11_ijevan_kirants, Coordinates: 41.047, 45.098
+
+#### Lusadzor
+
+Code: AM11_ijevan_lusadzor, Coordinates: 40.933, 45.133
+
+#### Lusahovit
+
+Code: AM11_ijevan_lusahovit, Coordinates: 40.95, 45.183
+
+#### Sarigyugh
+
+Code: AM11_ijevan_sarigyugh, Coordinates: 41.056, 45.146
+
+#### Sevkar
+
+Code: AM11_ijevan_sevkar, Coordinates: 41.02, 45.142
+
+#### Tsaghkavan
+
+Code: AM11_ijevan_tsaghkavan, Coordinates: 41.034, 45.118
+
+#### Vazashen
+
+Code: AM11_ijevan_vazashen, Coordinates: 40.992, 45.284
+
+#### Yenokavan
+
+Code: AM11_ijevan_yenokavan, Coordinates: 40.914, 45.099
+
+### Noyemberyan
+
+Code: AM11_noyemberyan, Coordinates: 41.172, 44.994
+Settlements: 18
+
+#### Archis
+
+Code: AM11_noyemberyan_archis, Coordinates: 41.164, 44.873
+
+#### Ayrum
+
+Code: AM11_noyemberyan_ayrum, Coordinates: 41.195, 44.892
+
+#### Baghanis
+
+Code: AM11_noyemberyan_baghanis, Coordinates: 41.117, 45.067
+
+#### Bagratashen
+
+Code: AM11_noyemberyan_bagratashen, Coordinates: 41.246, 44.821
+
+#### Barekamavan
+
+Code: AM11_noyemberyan_barekamavan, Coordinates: 41.179, 45.11
+
+#### Berdavan
+
+Code: AM11_noyemberyan_berdavan, Coordinates: 41.203, 45.003
+
+#### Debedavan
+
+Code: AM11_noyemberyan_debedavan, Coordinates: 40.97, 45.111
+
+#### Deghdzavan
+
+Code: AM11_noyemberyan_deghdzavan, Coordinates: 41.233, 44.933
+
+#### Dovegh
+
+Code: AM11_noyemberyan_dovegh, Coordinates: 41.183, 45.033
+
+#### Haghtanak
+
+Code: AM11_noyemberyan_haghtanak, Coordinates: 41.224, 44.938
+
+#### Jujevan
+
+Code: AM11_noyemberyan_jujevan, Coordinates: 41.132, 45.011
+
+#### Koghb
+
+Code: AM11_noyemberyan_koghb, Coordinates: 41.183, 44.973
+
+#### Koti
+
+Code: AM11_noyemberyan_koti, Coordinates: 41.136, 45.125
+
+#### Lchkadzor
+
+Code: AM11_noyemberyan_lchkadzor, Coordinates: 41.167, 44.917
+
+#### Ptghavan
+
+Code: AM11_noyemberyan_ptghavan, Coordinates: 41.217, 44.917
+
+#### Voskepar
+
+Code: AM11_noyemberyan_voskepar, Coordinates: 41.065, 45.057
+
+#### Voskevan
+
+Code: AM11_noyemberyan_voskevan, Coordinates: 41.119, 45.065
+
+#### Zorakan
+
+Code: AM11_noyemberyan_zorakan, Coordinates: 41.217, 44.933
+

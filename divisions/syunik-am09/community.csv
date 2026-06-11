@@ -1,0 +1,7 @@
+id,name.local,name.en,name.slug,code.id,children_count.settlement,geo.lat,geo.lon
+AM09_goris,Goris,Goris,goris,AM09_goris,12,39.508,46.339
+AM09_kapan,Kapan,Kapan,kapan,AM09_kapan,38,39.201,46.415
+AM09_meghri,Meghri,Meghri,meghri,AM09_meghri,15,38.903,46.246
+AM09_sisian,Sisian,Sisian,sisian,AM09_sisian,31,39.521,46.032
+AM09_tatev,Tatev,Tatev,tatev,AM09_tatev,8,39.382,46.24
+AM09_tegh,Tegh,Tegh,tegh,AM09_tegh,7,39.555,46.476

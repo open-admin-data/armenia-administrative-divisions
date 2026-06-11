@@ -1,0 +1,34 @@
+{
+  "id": "AM01",
+  "level": 1,
+  "level_name": {
+    "local": "Մարզ",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Երևան",
+    "en": "Yerevan",
+    "slug": "yerevan-am01"
+  },
+  "code": {
+    "id": "AM01",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "community": 12,
+    "settlement": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.165",
+    "lon": "44.505"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/am/regions/yerevan-am01/",
+    "api": "https://openadmindata.org/api/am/"
+  }
+}

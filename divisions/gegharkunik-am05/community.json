@@ -1,0 +1,190 @@
+[
+  {
+    "id": "AM05_gavar",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Gavar",
+      "en": "Gavar",
+      "slug": "gavar"
+    },
+    "code": {
+      "id": "AM05_gavar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05",
+      "level": 1,
+      "name": {
+        "local": "Գեղարքունիք",
+        "en": "Gegharkunik",
+        "slug": "gegharkunik-am05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.354",
+      "lon": "45.124"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_martuni",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Martuni",
+      "en": "Martuni",
+      "slug": "martuni"
+    },
+    "code": {
+      "id": "AM05_martuni",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05",
+      "level": 1,
+      "name": {
+        "local": "Գեղարքունիք",
+        "en": "Gegharkunik",
+        "slug": "gegharkunik-am05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 18
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.667",
+      "lon": "45.254"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_sevan",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Sevan",
+      "en": "Sevan",
+      "slug": "sevan"
+    },
+    "code": {
+      "id": "AM05_sevan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05",
+      "level": 1,
+      "name": {
+        "local": "Գեղարքունիք",
+        "en": "Gegharkunik",
+        "slug": "gegharkunik-am05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.555",
+      "lon": "44.954"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM05_vardenis",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Vardenis",
+      "en": "Vardenis",
+      "slug": "vardenis"
+    },
+    "code": {
+      "id": "AM05_vardenis",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM05",
+      "level": 1,
+      "name": {
+        "local": "Գեղարքունիք",
+        "en": "Gegharkunik",
+        "slug": "gegharkunik-am05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM05",
+        "level": 1,
+        "name": {
+          "local": "Գեղարքունիք",
+          "en": "Gegharkunik",
+          "slug": "gegharkunik-am05"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 35
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.572",
+      "lon": "44.403"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

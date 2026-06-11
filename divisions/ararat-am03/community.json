@@ -1,0 +1,237 @@
+[
+  {
+    "id": "AM03_ararat",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Ararat",
+      "en": "Ararat",
+      "slug": "ararat"
+    },
+    "code": {
+      "id": "AM03_ararat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03",
+      "level": 1,
+      "name": {
+        "local": "Արարատ",
+        "en": "Ararat",
+        "slug": "ararat-am03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.83",
+      "lon": "44.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_artashat",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Artashat",
+      "en": "Artashat",
+      "slug": "artashat"
+    },
+    "code": {
+      "id": "AM03_artashat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03",
+      "level": 1,
+      "name": {
+        "local": "Արարատ",
+        "en": "Ararat",
+        "slug": "ararat-am03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 38
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.954",
+      "lon": "44.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_masis",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Masis",
+      "en": "Masis",
+      "slug": "masis"
+    },
+    "code": {
+      "id": "AM03_masis",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03",
+      "level": 1,
+      "name": {
+        "local": "Արարատ",
+        "en": "Ararat",
+        "slug": "ararat-am03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 26
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.997",
+      "lon": "44.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_vedi",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Vedi",
+      "en": "Vedi",
+      "slug": "vedi"
+    },
+    "code": {
+      "id": "AM03_vedi",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03",
+      "level": 1,
+      "name": {
+        "local": "Արարատ",
+        "en": "Ararat",
+        "slug": "ararat-am03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 18
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.911",
+      "lon": "44.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_verin-dvin",
+    "level": 2,
+    "level_name": {
+      "local": "Համայնք",
+      "en": "Community"
+    },
+    "name": {
+      "local": "Verin Dvin",
+      "en": "Verin Dvin",
+      "slug": "verin-dvin"
+    },
+    "code": {
+      "id": "AM03_verin-dvin",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03",
+      "level": 1,
+      "name": {
+        "local": "Արարատ",
+        "en": "Ararat",
+        "slug": "ararat-am03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      }
+    ],
+    "children_count": {
+      "settlement": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.025",
+      "lon": "44.591"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

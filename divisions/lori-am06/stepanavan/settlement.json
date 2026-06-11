@@ -1,0 +1,218 @@
+[
+  {
+    "id": "AM06_stepanavan_armanis",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Armanis",
+      "en": "Armanis",
+      "slug": "armanis"
+    },
+    "code": {
+      "id": "AM06_stepanavan_armanis",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_stepanavan",
+      "level": 2,
+      "name": {
+        "local": "Stepanavan",
+        "en": "Stepanavan",
+        "slug": "stepanavan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_stepanavan",
+        "level": 2,
+        "name": {
+          "local": "Stepanavan",
+          "en": "Stepanavan",
+          "slug": "stepanavan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.008",
+      "lon": "44.329"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_stepanavan_katnaghbyur",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Katnaghbyur",
+      "en": "Katnaghbyur",
+      "slug": "katnaghbyur"
+    },
+    "code": {
+      "id": "AM06_stepanavan_katnaghbyur",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_stepanavan",
+      "level": 2,
+      "name": {
+        "local": "Stepanavan",
+        "en": "Stepanavan",
+        "slug": "stepanavan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_stepanavan",
+        "level": 2,
+        "name": {
+          "local": "Stepanavan",
+          "en": "Stepanavan",
+          "slug": "stepanavan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.256",
+      "lon": "44.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_stepanavan_stepanavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Stepanavan",
+      "en": "Stepanavan",
+      "slug": "stepanavan"
+    },
+    "code": {
+      "id": "AM06_stepanavan_stepanavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_stepanavan",
+      "level": 2,
+      "name": {
+        "local": "Stepanavan",
+        "en": "Stepanavan",
+        "slug": "stepanavan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_stepanavan",
+        "level": 2,
+        "name": {
+          "local": "Stepanavan",
+          "en": "Stepanavan",
+          "slug": "stepanavan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.01",
+      "lon": "44.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM06_stepanavan_urasar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Urasar",
+      "en": "Urasar",
+      "slug": "urasar"
+    },
+    "code": {
+      "id": "AM06_stepanavan_urasar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM06_stepanavan",
+      "level": 2,
+      "name": {
+        "local": "Stepanavan",
+        "en": "Stepanavan",
+        "slug": "stepanavan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM06",
+        "level": 1,
+        "name": {
+          "local": "Լոռի",
+          "en": "Lori",
+          "slug": "lori-am06"
+        }
+      },
+      {
+        "id": "AM06_stepanavan",
+        "level": 2,
+        "name": {
+          "local": "Stepanavan",
+          "en": "Stepanavan",
+          "slug": "stepanavan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.015",
+      "lon": "44.28"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

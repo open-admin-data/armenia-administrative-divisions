@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "AM04_metsamor_aknalich",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aknalich",
+      "en": "Aknalich",
+      "slug": "aknalich"
+    },
+    "code": {
+      "id": "AM04_metsamor_aknalich",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.141",
+      "lon": "44.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_alashkert",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Alashkert",
+      "en": "Alashkert",
+      "slug": "alashkert"
+    },
+    "code": {
+      "id": "AM04_metsamor_alashkert",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.113",
+      "lon": "44.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_amasia",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Amasia",
+      "en": "Amasia",
+      "slug": "amasia"
+    },
+    "code": {
+      "id": "AM04_metsamor_amasia",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.083",
+      "lon": "43.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_arazap",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Arazap",
+      "en": "Arazap",
+      "slug": "arazap"
+    },
+    "code": {
+      "id": "AM04_metsamor_arazap",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.043",
+      "lon": "44.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_arevik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Arevik",
+      "en": "Arevik",
+      "slug": "arevik"
+    },
+    "code": {
+      "id": "AM04_metsamor_arevik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.736",
+      "lon": "43.893"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_argavand",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Argavand",
+      "en": "Argavand",
+      "slug": "argavand"
+    },
+    "code": {
+      "id": "AM04_metsamor_argavand",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.158",
+      "lon": "44.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_armavir",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Armavir",
+      "en": "Armavir",
+      "slug": "armavir"
+    },
+    "code": {
+      "id": "AM04_metsamor_armavir",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.09",
+      "lon": "44.048"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_artashar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Artashar",
+      "en": "Artashar",
+      "slug": "artashar"
+    },
+    "code": {
+      "id": "AM04_metsamor_artashar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.109",
+      "lon": "44.181"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_aygeshat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Aygeshat",
+      "en": "Aygeshat",
+      "slug": "aygeshat"
+    },
+    "code": {
+      "id": "AM04_metsamor_aygeshat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.236",
+      "lon": "44.287"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_bambakashat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Bambakashat",
+      "en": "Bambakashat",
+      "slug": "bambakashat"
+    },
+    "code": {
+      "id": "AM04_metsamor_bambakashat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.114",
+      "lon": "44.012"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_berkashat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Berkashat",
+      "en": "Berkashat",
+      "slug": "berkashat"
+    },
+    "code": {
+      "id": "AM04_metsamor_berkashat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.05",
+      "lon": "43.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_getashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Getashen",
+      "en": "Getashen",
+      "slug": "getashen"
+    },
+    "code": {
+      "id": "AM04_metsamor_getashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.043",
+      "lon": "43.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_haykavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Haykavan",
+      "en": "Haykavan",
+      "slug": "haykavan"
+    },
+    "code": {
+      "id": "AM04_metsamor_haykavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.756",
+      "lon": "43.77"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_janfida",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Janfida",
+      "en": "Janfida",
+      "slug": "janfida"
+    },
+    "code": {
+      "id": "AM04_metsamor_janfida",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.046",
+      "lon": "44.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_jrashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Jrashen",
+      "en": "Jrashen",
+      "slug": "jrashen"
+    },
+    "code": {
+      "id": "AM04_metsamor_jrashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.083",
+      "lon": "44.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_margara",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Margara",
+      "en": "Margara",
+      "slug": "margara"
+    },
+    "code": {
+      "id": "AM04_metsamor_margara",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.034",
+      "lon": "44.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_mrgashat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Mrgashat",
+      "en": "Mrgashat",
+      "slug": "mrgashat"
+    },
+    "code": {
+      "id": "AM04_metsamor_mrgashat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.13",
+      "lon": "44.071"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_nalbandyan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nalbandyan",
+      "en": "Nalbandyan",
+      "slug": "nalbandyan"
+    },
+    "code": {
+      "id": "AM04_metsamor_nalbandyan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.068",
+      "lon": "43.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_nor-armavir",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nor Armavir",
+      "en": "Nor Armavir",
+      "slug": "nor-armavir"
+    },
+    "code": {
+      "id": "AM04_metsamor_nor-armavir",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.087",
+      "lon": "43.99"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_nor-artagers",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nor Artagers",
+      "en": "Nor Artagers",
+      "slug": "nor-artagers"
+    },
+    "code": {
+      "id": "AM04_metsamor_nor-artagers",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.069",
+      "lon": "44.006"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_nor-kesaria",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Nor Kesaria",
+      "en": "Nor Kesaria",
+      "slug": "nor-kesaria"
+    },
+    "code": {
+      "id": "AM04_metsamor_nor-kesaria",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.067",
+      "lon": "43.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_norapat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Norapat",
+      "en": "Norapat",
+      "slug": "norapat"
+    },
+    "code": {
+      "id": "AM04_metsamor_norapat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.133",
+      "lon": "44.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_pshatavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Pshatavan",
+      "en": "Pshatavan",
+      "slug": "pshatavan"
+    },
+    "code": {
+      "id": "AM04_metsamor_pshatavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.041",
+      "lon": "44.068"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_shenavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Shenavan",
+      "en": "Shenavan",
+      "slug": "shenavan"
+    },
+    "code": {
+      "id": "AM04_metsamor_shenavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.867",
+      "lon": "44.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_tandzut",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tandzut",
+      "en": "Tandzut",
+      "slug": "tandzut"
+    },
+    "code": {
+      "id": "AM04_metsamor_tandzut",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.077",
+      "lon": "44.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_taronik",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Taronik",
+      "en": "Taronik",
+      "slug": "taronik"
+    },
+    "code": {
+      "id": "AM04_metsamor_taronik",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.133",
+      "lon": "44.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_vardanashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vardanashen",
+      "en": "Vardanashen",
+      "slug": "vardanashen"
+    },
+    "code": {
+      "id": "AM04_metsamor_vardanashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.052",
+      "lon": "44.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_yeghegnut",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Yeghegnut",
+      "en": "Yeghegnut",
+      "slug": "yeghegnut"
+    },
+    "code": {
+      "id": "AM04_metsamor_yeghegnut",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.904",
+      "lon": "44.633"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_yeraskhahun",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Yeraskhahun",
+      "en": "Yeraskhahun",
+      "slug": "yeraskhahun"
+    },
+    "code": {
+      "id": "AM04_metsamor_yeraskhahun",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.072",
+      "lon": "44.216"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM04_metsamor_zartonk",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Zartonk",
+      "en": "Zartonk",
+      "slug": "zartonk"
+    },
+    "code": {
+      "id": "AM04_metsamor_zartonk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM04_metsamor",
+      "level": 2,
+      "name": {
+        "local": "Metsamor",
+        "en": "Metsamor",
+        "slug": "metsamor"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM04",
+        "level": 1,
+        "name": {
+          "local": "Արմավիր",
+          "en": "Armavir",
+          "slug": "armavir-am04"
+        }
+      },
+      {
+        "id": "AM04_metsamor",
+        "level": 2,
+        "name": {
+          "local": "Metsamor",
+          "en": "Metsamor",
+          "slug": "metsamor"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.109",
+      "lon": "44.161"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

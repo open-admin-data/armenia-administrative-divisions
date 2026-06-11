@@ -1,0 +1,34 @@
+{
+  "id": "AM09",
+  "level": 1,
+  "level_name": {
+    "local": "Մարզ",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Սյունիք",
+    "en": "Syunik",
+    "slug": "syunik-am09"
+  },
+  "code": {
+    "id": "AM09",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "community": 6,
+    "settlement": 111
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "39.353",
+    "lon": "46.151"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/am/regions/syunik-am09/",
+    "api": "https://openadmindata.org/api/am/"
+  }
+}

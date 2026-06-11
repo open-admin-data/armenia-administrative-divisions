@@ -1,0 +1,650 @@
+[
+  {
+    "id": "AM03_ararat_ararat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Ararat",
+      "en": "Ararat",
+      "slug": "ararat"
+    },
+    "code": {
+      "id": "AM03_ararat_ararat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_ararat",
+      "level": 2,
+      "name": {
+        "local": "Ararat",
+        "en": "Ararat",
+        "slug": "ararat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_ararat",
+        "level": 2,
+        "name": {
+          "local": "Ararat",
+          "en": "Ararat",
+          "slug": "ararat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.855",
+      "lon": "44.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_ararat_armash",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Armash",
+      "en": "Armash",
+      "slug": "armash"
+    },
+    "code": {
+      "id": "AM03_ararat_armash",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_ararat",
+      "level": 2,
+      "name": {
+        "local": "Ararat",
+        "en": "Ararat",
+        "slug": "ararat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_ararat",
+        "level": 2,
+        "name": {
+          "local": "Ararat",
+          "en": "Ararat",
+          "slug": "ararat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.767",
+      "lon": "44.808"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_ararat_avshar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Avshar",
+      "en": "Avshar",
+      "slug": "avshar"
+    },
+    "code": {
+      "id": "AM03_ararat_avshar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_ararat",
+      "level": 2,
+      "name": {
+        "local": "Ararat",
+        "en": "Ararat",
+        "slug": "ararat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_ararat",
+        "level": 2,
+        "name": {
+          "local": "Ararat",
+          "en": "Ararat",
+          "slug": "ararat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.841",
+      "lon": "44.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_ararat_lanjar",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Lanjar",
+      "en": "Lanjar",
+      "slug": "lanjar"
+    },
+    "code": {
+      "id": "AM03_ararat_lanjar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_ararat",
+      "level": 2,
+      "name": {
+        "local": "Ararat",
+        "en": "Ararat",
+        "slug": "ararat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_ararat",
+        "level": 2,
+        "name": {
+          "local": "Ararat",
+          "en": "Ararat",
+          "slug": "ararat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.944",
+      "lon": "44.806"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_ararat_noyakert",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Noyakert",
+      "en": "Noyakert",
+      "slug": "noyakert"
+    },
+    "code": {
+      "id": "AM03_ararat_noyakert",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_ararat",
+      "level": 2,
+      "name": {
+        "local": "Ararat",
+        "en": "Ararat",
+        "slug": "ararat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_ararat",
+        "level": 2,
+        "name": {
+          "local": "Ararat",
+          "en": "Ararat",
+          "slug": "ararat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.817",
+      "lon": "44.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_ararat_paruyr-sevak",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Paruyr Sevak",
+      "en": "Paruyr Sevak",
+      "slug": "paruyr-sevak"
+    },
+    "code": {
+      "id": "AM03_ararat_paruyr-sevak",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_ararat",
+      "level": 2,
+      "name": {
+        "local": "Ararat",
+        "en": "Ararat",
+        "slug": "ararat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_ararat",
+        "level": 2,
+        "name": {
+          "local": "Ararat",
+          "en": "Ararat",
+          "slug": "ararat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.767",
+      "lon": "44.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_ararat_surenavan",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Surenavan",
+      "en": "Surenavan",
+      "slug": "surenavan"
+    },
+    "code": {
+      "id": "AM03_ararat_surenavan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_ararat",
+      "level": 2,
+      "name": {
+        "local": "Ararat",
+        "en": "Ararat",
+        "slug": "ararat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_ararat",
+        "level": 2,
+        "name": {
+          "local": "Ararat",
+          "en": "Ararat",
+          "slug": "ararat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.75",
+      "lon": "44.8"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_ararat_tigranashen",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Tigranashen",
+      "en": "Tigranashen",
+      "slug": "tigranashen"
+    },
+    "code": {
+      "id": "AM03_ararat_tigranashen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_ararat",
+      "level": 2,
+      "name": {
+        "local": "Ararat",
+        "en": "Ararat",
+        "slug": "ararat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_ararat",
+        "level": 2,
+        "name": {
+          "local": "Ararat",
+          "en": "Ararat",
+          "slug": "ararat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.944",
+      "lon": "44.806"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_ararat_urtsalanj",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Urtsalanj",
+      "en": "Urtsalanj",
+      "slug": "urtsalanj"
+    },
+    "code": {
+      "id": "AM03_ararat_urtsalanj",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_ararat",
+      "level": 2,
+      "name": {
+        "local": "Ararat",
+        "en": "Ararat",
+        "slug": "ararat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_ararat",
+        "level": 2,
+        "name": {
+          "local": "Ararat",
+          "en": "Ararat",
+          "slug": "ararat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.853",
+      "lon": "44.985"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_ararat_vardashat",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Vardashat",
+      "en": "Vardashat",
+      "slug": "vardashat"
+    },
+    "code": {
+      "id": "AM03_ararat_vardashat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_ararat",
+      "level": 2,
+      "name": {
+        "local": "Ararat",
+        "en": "Ararat",
+        "slug": "ararat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_ararat",
+        "level": 2,
+        "name": {
+          "local": "Ararat",
+          "en": "Ararat",
+          "slug": "ararat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.833",
+      "lon": "45.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_ararat_yeraskh",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Yeraskh",
+      "en": "Yeraskh",
+      "slug": "yeraskh"
+    },
+    "code": {
+      "id": "AM03_ararat_yeraskh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_ararat",
+      "level": 2,
+      "name": {
+        "local": "Ararat",
+        "en": "Ararat",
+        "slug": "ararat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_ararat",
+        "level": 2,
+        "name": {
+          "local": "Ararat",
+          "en": "Ararat",
+          "slug": "ararat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.741",
+      "lon": "44.829"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AM03_ararat_zangakatun",
+    "level": 3,
+    "level_name": {
+      "local": "Բdelays",
+      "en": "Settlement"
+    },
+    "name": {
+      "local": "Zangakatun",
+      "en": "Zangakatun",
+      "slug": "zangakatun"
+    },
+    "code": {
+      "id": "AM03_ararat_zangakatun",
+      "iso": null
+    },
+    "parent": {
+      "id": "AM03_ararat",
+      "level": 2,
+      "name": {
+        "local": "Ararat",
+        "en": "Ararat",
+        "slug": "ararat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AM03",
+        "level": 1,
+        "name": {
+          "local": "Արարատ",
+          "en": "Ararat",
+          "slug": "ararat-am03"
+        }
+      },
+      {
+        "id": "AM03_ararat",
+        "level": 2,
+        "name": {
+          "local": "Ararat",
+          "en": "Ararat",
+          "slug": "ararat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.809",
+      "lon": "45.051"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

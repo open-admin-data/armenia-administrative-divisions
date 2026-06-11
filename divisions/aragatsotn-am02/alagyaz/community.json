@@ -1,0 +1,47 @@
+{
+  "id": "AM02_alagyaz",
+  "level": 2,
+  "level_name": {
+    "local": "Համայնք",
+    "en": "Community"
+  },
+  "name": {
+    "local": "Alagyaz",
+    "en": "Alagyaz",
+    "slug": "alagyaz"
+  },
+  "code": {
+    "id": "AM02_alagyaz",
+    "iso": null
+  },
+  "parent": {
+    "id": "AM02",
+    "level": 1,
+    "name": {
+      "local": "Արագածոտն",
+      "en": "Aragatsotn",
+      "slug": "aragatsotn-am02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AM02",
+      "level": 1,
+      "name": {
+        "local": "Արագածոտն",
+        "en": "Aragatsotn",
+        "slug": "aragatsotn-am02"
+      }
+    }
+  ],
+  "children_count": {
+    "settlement": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.681",
+    "lon": "44.29"
+  },
+  "metadata": {},
+  "source": {}
+}

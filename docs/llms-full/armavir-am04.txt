@@ -3,7 +3,7 @@
 > 6 communitys, 85 settlements
 > Code: AM04
 > Coordinates: 40.154, 44.04
-> Last updated: 2026-06-11. License: CC-BY-4.0.
+> Last updated: 2026-08-19. License: CC-BY-4.0.
 
 ## Communitys
 

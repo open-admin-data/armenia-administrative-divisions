@@ -3,7 +3,7 @@
 > 4 communitys, 75 settlements
 > Code: AM05
 > Coordinates: 40.307, 45.406
-> Last updated: 2026-06-11. License: CC-BY-4.0.
+> Last updated: 2026-08-19. License: CC-BY-4.0.
 
 ## Communitys
 

@@ -3,7 +3,7 @@
 > 12 communitys, 0 settlements
 > Code: AM01
 > Coordinates: 40.165, 44.505
-> Last updated: 2026-06-11. License: CC-BY-4.0.
+> Last updated: 2026-08-19. License: CC-BY-4.0.
 
 ## Communitys
 

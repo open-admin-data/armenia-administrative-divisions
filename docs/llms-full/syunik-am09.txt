@@ -3,7 +3,7 @@
 > 6 communitys, 111 settlements
 > Code: AM09
 > Coordinates: 39.353, 46.151
-> Last updated: 2026-06-11. License: CC-BY-4.0.
+> Last updated: 2026-08-19. License: CC-BY-4.0.
 
 ## Communitys
 

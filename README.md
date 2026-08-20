@@ -12,9 +12,10 @@
 | Coordinates | ✅ Included (all levels) |
 | Formats | JSON, NDJSON, CSV |
 | License | CC-BY-4.0 |
-| Last Updated | 2026-08-19 |
+| Last Updated | 2026-08-20 |
 | Website | [openadmindata.org/am](https://openadmindata.org/am/) |
 | API | [openadmindata.org/api/am](https://openadmindata.org/api/am/) |
+| Flag | [PNG](https://onlygames.me/flags-png/am/) · [SVG](https://onlygames.me/flags-svg/am/) · [PDF](https://onlygames.me/flags-pdf/am/) |
 | National Anthem | [🎵 Listen & Download Armenia National Anthem MP3](https://onlygames.me/national-anthems/am/) |
 
 ## Browse by Region

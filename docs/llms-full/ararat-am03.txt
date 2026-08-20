@@ -3,7 +3,7 @@
 > 5 communitys, 95 settlements
 > Code: AM03
 > Coordinates: 39.944, 44.806
-> Last updated: 2026-08-19. License: CC-BY-4.0.
+> Last updated: 2026-08-20. License: CC-BY-4.0.
 
 ## Communitys
 

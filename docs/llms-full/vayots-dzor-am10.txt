@@ -3,7 +3,7 @@
 > 4 communitys, 35 settlements
 > Code: AM10
 > Coordinates: 39.753, 45.416
-> Last updated: 2026-08-20. License: CC-BY-4.0.
+> Last updated: 2026-09-02. License: CC-BY-4.0.
 
 ## Communitys
 

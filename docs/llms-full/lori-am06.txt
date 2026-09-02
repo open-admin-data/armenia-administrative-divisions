@@ -3,7 +3,7 @@
 > 9 communitys, 67 settlements
 > Code: AM06
 > Coordinates: 40.96, 44.467
-> Last updated: 2026-08-20. License: CC-BY-4.0.
+> Last updated: 2026-09-02. License: CC-BY-4.0.
 
 ## Communitys
 
